@@ -378,6 +378,18 @@ class MPVClient:
 		"""
 		return self._track_aid(path or self._audio_src)
 
+	def _set_graph(self, graph):
+		"""
+		Set lavfi-complex mid-song. Every change to it (set, modify, clear) makes mpv deselect the subtitle track while
+		the 'sid' property still reports it, so setting the same sid again is a no-op: toggle it off and back on.
+		"""
+		sid = self.get('sid', False)
+		ok = self.set('lavfi-complex', graph)
+		if sid not in (False, None, 'no'):
+			self.set('sid', 'no')
+			self.set('sid', sid)
+		return ok
+
 	def set_blend(self, parts):
 		"""
 		Play several audio tracks at once, live (no restart, no seek): parts = [(path, weight), ...] where path ''
@@ -399,14 +411,14 @@ class MPVClient:
 		else:
 			graph = ';'.join(f"[aid{a}]volume={w:.6f}[b{i}]" for i, (a, w) in enumerate(aids))
 			graph += ';' + ''.join(f"[b{i}]" for i in range(len(aids))) + f"amix=inputs={len(aids)}:normalize=0:duration=longest[ao]"
-		ok = self.set('lavfi-complex', graph)
+		ok = self._set_graph(graph)
 		self._blend_on = bool(ok)
 		return ok
 
 	def set_slave(self, path):
 		"""Switch the audio track live: '' = the file's own audio (mixed), otherwise an external audio file (vocal/nonvocal)."""
 		if self._blend_on:
-			self.set('lavfi-complex', '')
+			self._set_graph('')
 			self._blend_on = False
 			# the track that fed the graph still counts as selected, so selecting it again would be ignored (silence)
 			self.set('aid', 'no')

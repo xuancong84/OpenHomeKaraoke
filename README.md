@@ -36,7 +36,7 @@ See a demo on YouTube: [![Img alt text](https://img.youtube.com/vi/kmQax0EhAxE/0
   <img width="400" alt="OpenHomeKaraoke-tv1" src="https://raw.githubusercontent.com/xuancong84/OpenHomeKaraoke/master/.readme/TV.jpg">
   <img width="400" alt="OpenHomeKaraoke-tv1" src="https://raw.githubusercontent.com/xuancong84/OpenHomeKaraoke/master/.readme/TV-web.jpg">
   <img width="400" alt="OpenHomeKaraoke-tv2" src="https://raw.githubusercontent.com/xuancong84/OpenHomeKaraoke/master/.readme/TV2.jpg">
-  <img width="400" alt="OpenHomeKaraoke-sc1" src="https://raw.githubusercontent.com/xuancong84/OpenHomeKaraoke/master/.readme/screen.png">
+  <img width="400" alt="OpenHomeKaraoke-sc1" src="https://raw.githubusercontent.com/xuancong84/OpenHomeKaraoke/master/.readme/screen.jpg">
 </p>
 
 ### Web interface
