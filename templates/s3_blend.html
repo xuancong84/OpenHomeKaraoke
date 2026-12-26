@@ -1,0 +1,184 @@
+// Vocal/mixed/nonvocal slider. With mpv the red dot can be dragged to blend two tracks live
+// (log-scale weights are computed on the server); clicking a label snaps to a single track.
+var s3 = {can: false, span: false, drag: false, lo: 0, hi: 2, pos: 1, hold: 0, timer: null, lastSent: 0, noClick: 0};
+
+// blend weights [first, second] of the two tracks that pos interpolates (same log-scale formula as the server, BLEND_DB = 30)
+function s3_weights(x) {
+	var t;
+	if(s3.span) t = x / 2;
+	else t = x <= 1 ? x : x - 1;
+	if(t <= 0.004) t = 0; else if(t >= 0.996) t = 1;
+	if(t <= 0) return [1, 0];
+	if(t >= 1) return [0, 1];
+	var r = Math.pow(10, -30 * (1 - 2*t) / 20);
+	var wb = r / (1 + r);
+	return [1 - wb, wb];
+}
+
+function s3_tip(show) {
+	var tip = document.getElementById('s3-tip');
+	if(!tip) {
+		var outer = document.getElementById('s3-outer');
+		if(!outer) return;
+		tip = document.createElement('div');
+		tip.id = 's3-tip';
+		tip.style.cssText = 'position:absolute; width:64px; top:26px; text-align:center; font-size:8pt; font-family:monospace; color:#9fb0cc; pointer-events:none; white-space:nowrap; z-index:5';
+		outer.appendChild(tip);
+	}
+	if(!show) { tip.style.display = 'none'; return; }
+	var w = s3_weights(s3.pos);
+	tip.textContent = '[' + w[0].toFixed(2) + ', ' + w[1].toFixed(2) + ']';
+	tip.style.left = (s3.pos < 1 ? 80 : 4) + 'px';	// inside the track, on the side away from the dot
+	tip.style.display = 'block';
+}
+
+function s3_set_dot(x, anim) {
+	if(!toggleSwitch) return;
+	for(var i=1; i<=3; i++) toggleSwitch.classList.remove('horizTranslate'+i);
+	toggleSwitch.style.transition = anim ? 'transform 0.1s linear' : 'none';
+	toggleSwitch.style.transform = 'translateX(' + (x*60) + 'px)';
+	s3.pos = x;
+	s3_bold(x);
+}
+
+// bold only the tracks that currently have non-zero weight (the single track, or the two being interpolated)
+function s3_bold(x) {
+	var on = [];
+	if(!s3.can) on = [Math.round(x)+1];
+	else if(s3.span) on = x <= 0.008 ? [1] : (x >= 1.992 ? [3] : [1, 3]);
+	else if(x <= 0.004) on = [1];
+	else if(x < 0.996) on = [1, 2];
+	else if(x <= 1.004) on = [2];
+	else if(x < 1.996) on = [2, 3];
+	else on = [3];
+	for(var i=1; i<=3; i++) {
+		var t = document.getElementById('s3t'+i);
+		if(!t) continue;
+		var act = on.indexOf(i) >= 0;
+		t.style.fontWeight = act ? 'bold' : 'normal';
+		// active tracks are red like the dot, others white (or grey when that track is unavailable)
+		t.style.color = act ? '#DB3D2B' : (t.dataset.enabled ? '#ffffff' : '#444444');
+	}
+}
+
+function s3_set_span(span) {
+	s3.span = !!span;
+	var t = document.getElementById('s3t2');
+	if(!t) return;
+	// in nonvocal<->vocal blending mode the "mixed" label is demoted to a small superscript
+	t.style.fontSize = s3.span ? '8pt' : '';
+	t.style.position = 'relative';
+	t.style.top = s3.span ? '-8px' : '0';
+	s3_bold(s3.pos);
+}
+
+function s3_send(pos, final) {
+	cutoffTime = Date.now();
+	if(!s3.can) {
+		$.get("/play_vocal/" + ['nonvocal','mixed','vocal'][Math.round(pos)]);
+		return;
+	}
+	$.get("/vocal_blend/" + pos.toFixed(3));
+}
+
+function s3_go_to(n, do_action) {	// n = 1 (nonvocal) / 2 (mixed) / 3 (vocal)
+	if(n<1 || n>3) n=2;
+	var pos = n-1;
+	if(do_action) pos = Math.min(s3.hi, Math.max(s3.lo, pos));
+	s3_set_dot(pos, true);
+	if(do_action) {
+		s3.hold = Date.now() + 1500;
+		s3_send(pos, true);
+	}
+}
+
+function s3_enable(n, val) {
+	var s3t = document.getElementById("s3t"+n);
+	s3t.onclick = null;	// clicks are handled by s3_init() on the whole control
+	s3t.dataset.enabled = val!=0 ? '1' : '';
+	s3t.style.cursor = val!=0 ? 'pointer' : 'default';
+	s3_bold(s3.pos);
+}
+
+function s3_update(obj) {
+	var vi = obj.vocal_info, vb = obj.vocal_blend;
+	var use_DNN = vi & 0x40;
+	var non = use_DNN ? (vi&1) : (vi&4), voc = use_DNN ? (vi&2) : (vi&8);
+	s3.lo = non ? 0 : 1;
+	s3.hi = voc ? 2 : 1;
+	s3.can = !!(vb && vb.can_blend);
+	if(s3.drag || Date.now() < s3.hold) return;
+	if(s3.can) {
+		s3_set_span(vb.span);
+		s3_set_dot(vb.pos, true);
+	} else {
+		s3_set_span(false);
+		s3_set_dot(Math.max(1, (vi>>4)&3) - 1, true);
+	}
+}
+
+function s3_init() {
+	var outer = document.getElementById('s3-outer');
+	if(!outer) return;
+	outer.style.touchAction = 'none';
+	document.getElementById('s3t2').dataset.enabled = '1';	// the mixed track always exists
+	var startX = null, moved = false;
+	function posOf(e) {
+		var r = outer.getBoundingClientRect();
+		return Math.min(s3.hi, Math.max(s3.lo, (e.clientX - r.left - 14) / 60));
+	}
+	outer.addEventListener('pointerdown', function(e) {
+		if(!s3.can) return;
+		startX = e.clientX; moved = false;
+		s3_tip(true);
+	});
+	outer.addEventListener('pointermove', function(e) {
+		if(startX === null) return;
+		if(!moved && Math.abs(e.clientX - startX) < 5) return;
+		if(!moved) { try { outer.setPointerCapture(e.pointerId); } catch(_) {} }
+		moved = true; s3.drag = true;
+		s3_set_dot(posOf(e), false);	// only follow the pointer; the blend is sent on release
+		s3_tip(true);
+	});
+	function end(e) {
+		if(startX === null) return;
+		startX = null;
+		s3_tip(false);
+		if(moved) {
+			s3.drag = false;
+			s3.hold = Date.now() + 1500;
+			s3.noClick = Date.now() + 300;	// swallow the click that follows a drag
+			s3_send(s3.pos, true);
+		}
+	}
+	outer.addEventListener('pointerup', end);
+	outer.addEventListener('pointercancel', end);
+	// plain click: on the label text row -> snap to that single track; anywhere else -> that exact position
+	outer.addEventListener('click', function(e) {
+		if(Date.now() < s3.noClick) return;
+		var r = outer.getBoundingClientRect();
+		var x = e.clientX - r.left, y = e.clientY - r.top;
+		var pos;
+		if(y < 22) {
+			var n = Math.min(3, Math.max(1, Math.floor(x / 50) + 1));
+			if(!document.getElementById('s3t'+n).dataset.enabled) return;
+			pos = n - 1;
+		} else {
+			pos = s3.can ? (x - 14) / 60 : Math.round((x - 14) / 60);
+		}
+		pos = Math.min(s3.hi, Math.max(s3.lo, pos));
+		s3_set_dot(pos, true);
+		s3.hold = Date.now() + 1500;
+		s3_send(pos, true);
+	});
+	$("#pytorch-logo").off('click').click(function () {
+		if(s3.can) {
+			s3.hold = Date.now() + 1500;
+			cutoffTime = Date.now();
+			$.get("/vocal_blend_span/t", function(res){var vb = JSON.parse(res); s3_set_span(vb.span); s3_set_dot(vb.pos, true)});
+		} else {
+			showNotification("{{getString1(63)}}","is-info",12000);
+		}
+	});
+	$("#pytorch-logo").css('cursor', 'pointer');
+}

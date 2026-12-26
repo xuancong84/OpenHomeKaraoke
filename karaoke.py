@@ -15,9 +15,10 @@ import arabic_reshaper
 from bidi.algorithm import get_display
 from unidecode import unidecode
 from flask import request
-from lib import omxclient, vlcclient
+from lib import omxclient, vlcclient, mpvclient
 from lib.get_platform import *
 from lib.NLP import *
+from lib.wm import get_native_window_id
 from app import getString
 
 if get_platform() != "windows":
@@ -67,6 +68,10 @@ class Karaoke:
 	vocal_process = None
 	vocal_device = None
 	vocal_mode = 'mixed'
+	blend_pos = 1.0		# desired position of the vocal slider: 0=nonvocal, 1=mixed, 2=vocal (fractions = blends)
+	blend_span = False	# False: blend between adjacent tracks; True: blend nonvocal<->vocal directly
+	blend_applied = None
+	BLEND_DB = 30.0		# level difference at the extreme ends of a blend (log scale)
 	is_paused = True
 	firstSongStarted = False
 	switchingSong = False
@@ -90,6 +95,8 @@ class Karaoke:
 		# other initializations
 		self.platform = get_platform()
 		self.vlcclient = None
+		self.mpvclient = None
+		self.player = None
 		self.omxclient = None
 		self.screen = None
 		self.player_state = {}
@@ -141,8 +148,12 @@ class Karaoke:
 
 		self.generate_qr_code()
 		if self.use_vlc:
-			self.vlcclient = vlcclient.VLCClient(port = self.vlc_port, path = self.vlc_path,
-			                                     qrcode = (self.qr_code_path if self.show_overlay else None), url = self.url)
+			qr = self.qr_code_path if self.show_overlay else None
+			if os.path.isfile(self.vlc_path) or shutil.which(self.vlc_path):
+				self.vlcclient = vlcclient.VLCClient(port = self.vlc_port, path = self.vlc_path, qrcode = qr, url = self.url)
+			if self.player_pref != 'vlc' and (os.path.isfile(self.mpv_path) or shutil.which(self.mpv_path)):
+				self.mpvclient = mpvclient.MPVClient(path = self.mpv_path, qrcode = qr, url = self.url, extra_args = self.mpv_extra_args)
+			self.select_player()
 		else:
 			self.omxclient = omxclient.OMXClient(path = self.omxplayer_path, adev = self.omxplayer_adev,
 			                                     dual_screen = self.dual_screen, volume_offset = self.volume_offset)
@@ -292,10 +303,18 @@ class Karaoke:
 				self.screen = pygame.display.set_mode([self.WIDTH, self.HEIGHT], self.get_default_display_mode())
 			else:
 				self.screen = pygame.display.set_mode([self.WIDTH*3//4, self.HEIGHT*3//4], pygame.RESIZABLE)
+			self.restrict_events()
 			if self.is_file_playing():
 				self.play_transposed(self.now_playing_transpose)
 			else:
 				self.render_splash_screen()
+
+	def restrict_events(self):
+		# A video player embedded into our window (mpv --wid / VLC --drawable-xid) makes X11 send events about its child
+		# window; converting those in pygame.event.get() randomly segfaults the whole app (seen on aarch64, pygame 2.5/2.6).
+		# We only need QUIT and KEYDOWN, so let SDL drop every other event type before pygame ever converts it.
+		pygame.event.set_blocked(None)
+		pygame.event.set_allowed([pygame.QUIT, pygame.KEYDOWN])
 
 	def normalize(self, v):
 		r = self.screen.get_width()/self.ref_W
@@ -606,17 +625,54 @@ class Karaoke:
 		rc = rc.split("---")[0]  # removes youtube id if present
 		return rc
 
+	def select_player(self):
+		# Choose the backend for the NEXT song according to the AUTO/MPV/VLC preference; never called mid-song
+		old = self.player
+		if self.player_pref == 'mpv' and self.mpvclient:
+			self.player = self.mpvclient
+		elif self.player_pref == 'vlc' and self.vlcclient:
+			self.player = self.vlcclient
+		else:
+			self.player = self.mpvclient or self.vlcclient
+		if old is not None and old is not self.player and not old.is_running():
+			old.kill()	# release the idle process of the backend that is no longer used
+		return self.player
+
+	def set_player_pref(self, pref):
+		if pref not in ('auto', 'mpv', 'vlc'):
+			return False
+		self.player_pref = pref
+		if self.player_pref != 'vlc' and self.mpvclient is None and (os.path.isfile(self.mpv_path) or shutil.which(self.mpv_path)):
+			self.mpvclient = mpvclient.MPVClient(path = self.mpv_path, qrcode = (self.qr_code_path if self.show_overlay else None),
+			                                     url = self.url, extra_args = self.mpv_extra_args)
+		if not self.is_file_playing():
+			self.select_player()  # otherwise it takes effect from the next song
+		return True
+
+	@property
+	def is_mpv(self):
+		return self.player is not None and self.player is self.mpvclient
+
+	@property
+	def can_transpose(self):
+		return bool(self.use_vlc and (not self.is_mpv or self.mpvclient.can_transpose))
+
 	def kill_player(self):
 		if self.use_vlc:
-			logging.debug("Killing old VLC processes")
-			if self.vlcclient != None:
-				self.vlcclient.kill()
+			logging.debug("Killing old player processes")
+			for c in (self.vlcclient, self.mpvclient):
+				if c != None:
+					c.kill()
 		elif self.omxclient != None:
 				self.omxclient.kill()
 
 	def play_file(self, file_path, extra_params = []):
 		self.switchingSong = True
-		if self.use_vlc:
+		if self.use_vlc and not extra_params:  # extra_params is non-empty only when VLC is respawned mid-song
+			self.select_player()
+		if self.use_vlc and self.is_mpv:
+			self._play_file_mpv(file_path)
+		elif self.use_vlc:
 			if self.save_delays:
 				saved_delays = self.delays.get(os.path.basename(file_path), {})
 				self.audio_delay = self.audio_delay if self.audio_delay else saved_delays.get('audio_delay', 0)
@@ -624,9 +680,9 @@ class Karaoke:
 				self.show_subtitle = False if self.show_subtitle==False else saved_delays.get('show_subtitle', True)
 			extra_params1 = []
 			logging.info("Playing video in VLC: " + file_path)
-			if self.platform != 'osx':
-				extra_params1 += ['--drawable-hwnd' if self.platform == 'windows' else '--drawable-xid',
-				                  hex(pygame.display.get_wm_info()['window'])]
+			wid = get_native_window_id() if self.platform != 'osx' else None
+			if wid:
+				extra_params1 += ['--drawable-hwnd' if self.platform == 'windows' else '--drawable-xid', hex(wid)]
 			self.now_playing_slave = self.try_set_vocal_mode(self.vocal_mode, file_path)
 			if os.path.isfile(self.now_playing_slave):
 				extra_params1 += [f'--input-slave={self.now_playing_slave}', '--audio-track=1']
@@ -644,12 +700,12 @@ class Karaoke:
 			if self.normalize_vol and self.logical_volume is not None:
 				self.volume = self.logical_volume / np.sqrt(self.get_mp3_volume(file_path))
 			if self.now_playing_transpose == 0:
-				xml = self.vlcclient.play_file(file_path, self.volume, extra_params + extra_params1)
+				xml = self.player.play_file(file_path, self.volume, extra_params + extra_params1)
 			else:
-				xml = self.vlcclient.play_file_transpose(file_path, self.now_playing_transpose, self.volume, extra_params + extra_params1)
+				xml = self.player.play_file_transpose(file_path, self.now_playing_transpose, self.volume, extra_params + extra_params1)
 			self.has_subtitle = "<info name='Type'>Subtitle</info>" in xml
 			self.has_video = "<info name='Type'>Video</info>" in xml
-			self.volume = round(float(self.vlcclient.get_val_xml(xml, 'volume')))
+			self.volume = round(float(self.player.get_val_xml(xml, 'volume')))
 			if self.normalize_vol:
 				self.media_vol = self.get_mp3_volume(self.now_playing_filename)
 				self.logical_volume = self.volume * np.sqrt(self.media_vol)
@@ -661,18 +717,52 @@ class Karaoke:
 		self.status_dirty = True
 		self.render_splash_screen()  # remove old previous track
 
+	def _play_file_mpv(self, file_path):
+		if self.save_delays:
+			saved_delays = self.delays.get(os.path.basename(file_path), {})
+			self.audio_delay = self.audio_delay if self.audio_delay else saved_delays.get('audio_delay', 0)
+			self.subtitle_delay = self.subtitle_delay if self.subtitle_delay else saved_delays.get('subtitle_delay', 0)
+			self.show_subtitle = False if self.show_subtitle==False else saved_delays.get('show_subtitle', True)
+		logging.info("Playing video in mpv: " + file_path)
+		self.now_playing = self.filename_from_path(file_path)
+		self.now_playing_filename = file_path
+		blend = self.compute_blend()
+		self.blend_applied = blend
+		self.now_playing_slave = self._blend_dominant_slave(blend)
+		self.is_paused = False
+		if self.normalize_vol and self.logical_volume is not None:
+			self.volume = self.logical_volume / np.sqrt(self.get_mp3_volume(file_path))
+		opts = {
+			'blend': blend,
+			'audio_delay': self.audio_delay, 'sub_delay': self.subtitle_delay, 'show_subtitle': self.show_subtitle,
+			'speed': self.play_speed, 'transpose': float(self.now_playing_transpose or 0), 'fullscreen': self.full_screen,
+		}
+		if self.platform != 'osx' and not self.hide_splash_screen:
+			opts['wid'] = get_native_window_id()	# None => mpv opens its own fullscreen window
+		info = self.player.play_file(file_path, self.volume, opts)
+		self.has_subtitle = info['has_subtitle']
+		self.has_video = info['has_video']
+		self.volume = round(info['volume'])
+		if self.normalize_vol:
+			self.media_vol = self.get_mp3_volume(self.now_playing_filename)
+			self.logical_volume = self.volume * np.sqrt(self.media_vol)
+
 	def play_transposed(self, semitones):
-		if self.use_vlc:
+		if self.use_vlc and self.is_mpv:
+			# live pitch shift, no restart, no position drift
 			self.now_playing_transpose = semitones
-			status_xml = self.vlcclient.command().text if self.is_paused else self.vlcclient.pause(False).text
-			info = self.vlcclient.get_info_xml(status_xml)
+			self.player.set_transpose(float(semitones))
+		elif self.use_vlc:
+			self.now_playing_transpose = semitones
+			status_xml = self.player.command().text if self.is_paused else self.player.pause(False).text
+			info = self.player.get_info_xml(status_xml)
 			posi = info['position']*info['length']
 			self.play_file(self.now_playing_filename, [f'--start-time={posi}'] + (['--start-paused'] if self.is_paused else []))
 		else:
-			logging.error("Not using VLC. Can't transpose track.")
+			logging.error("Not using VLC/mpv. Can't transpose track.")
 
 	def is_file_playing(self):
-		client = self.vlcclient if self.use_vlc else self.omxclient
+		client = self.player if self.use_vlc else self.omxclient
 		if client is not None and client.is_running():
 			return True
 		elif self.now_playing_filename:
@@ -773,7 +863,7 @@ class Karaoke:
 		if self.is_file_playing():
 			logging.info("Skipping: " + self.now_playing)
 			if self.use_vlc:
-				self.vlcclient.stop()
+				self.player.stop()
 			else:
 				self.omxclient.stop()
 			self.reset_now_playing()
@@ -784,7 +874,7 @@ class Karaoke:
 	def seek(self, seek_sec):
 		if self.is_file_playing():
 			if self.use_vlc:
-				self.vlcclient.seek(seek_sec)
+				self.player.seek(seek_sec)
 			else:
 				logging.warning("OMXplayer cannot seek track!")
 			return True
@@ -823,7 +913,10 @@ class Karaoke:
 
 		if self.is_file_playing():
 			if self.use_vlc:
-				self.vlcclient.command(f"audiodelay&val={self.audio_delay}")
+				if self.is_mpv:
+					self.player.set_audio_delay(self.audio_delay)
+				else:
+					self.player.command(f"audiodelay&val={self.audio_delay}")
 			else:
 				logging.warning("OMXplayer cannot set audio delay!")
 			self.status_dirty = True
@@ -850,7 +943,10 @@ class Karaoke:
 
 		if self.is_file_playing():
 			if self.use_vlc:
-				self.vlcclient.command(f"subdelay&val={self.subtitle_delay}")
+				if self.is_mpv:
+					self.player.set_subtitle_delay(self.subtitle_delay)
+				else:
+					self.player.command(f"subdelay&val={self.subtitle_delay}")
 			else:
 				logging.warning("OMXplayer cannot set subtitle delay!")
 			self.status_dirty = True
@@ -862,17 +958,20 @@ class Karaoke:
 		self.show_subtitle = not self.show_subtitle
 		if self.save_delays:
 			self.set_delays_dict(self.now_playing_filename, 'show_subtitle', self.show_subtitle, True)
-		self.play_vocal(force=True)
+		if self.use_vlc and self.is_mpv:
+			self.player.set_subtitle_visible(self.show_subtitle)
+		else:
+			self.play_vocal(force=True)
 
 	def pause(self):
 		if self.is_file_playing():
 			logging.info("Toggling pause: " + self.now_playing)
 			if self.use_vlc:
-				if self.vlcclient.is_playing():
-					self.vlcclient.pause()
+				if self.player.is_playing():
+					self.player.pause()
 					self.is_paused = True
 				else:
-					self.vlcclient.play()
+					self.player.play()
 					self.is_paused = False
 			else:
 				if self.omxclient.is_playing():
@@ -890,9 +989,8 @@ class Karaoke:
 	def vol_up(self):
 		if self.is_file_playing():
 			if self.use_vlc:
-				self.vlcclient.vol_up()
-				xml = self.vlcclient.command().text
-				self.volume = int(self.vlcclient.get_val_xml(xml, 'volume'))
+				self.player.vol_up()
+				self.volume = int(self.player.get_info(True)['volume'])
 			else:
 				self.volume = self.omxclient.vol_up()
 			self.update_logical_vol()
@@ -904,9 +1002,8 @@ class Karaoke:
 	def vol_down(self):
 		if self.is_file_playing():
 			if self.use_vlc:
-				self.vlcclient.vol_down()
-				xml = self.vlcclient.command().text
-				self.volume = int(self.vlcclient.get_val_xml(xml, 'volume'))
+				self.player.vol_down()
+				self.volume = int(self.player.get_info(True)['volume'])
 			else:
 				self.volume = self.omxclient.vol_down()
 			self.update_logical_vol()
@@ -916,11 +1013,15 @@ class Karaoke:
 			return False
 
 	def vol_set(self, volume):
+		try:
+			volume = min(1024, max(0, int(float(volume))))
+		except:
+			logging.warning(f"Invalid volume {volume}, ignored!")
+			return self.volume
 		if self.is_file_playing():
 			if self.use_vlc:
-				self.vlcclient.vol_set(volume)
-				xml = self.vlcclient.command().text
-				self.volume = int(self.vlcclient.get_val_xml(xml, 'volume'))
+				self.player.vol_set(volume)
+				self.volume = int(self.player.get_info(True)['volume'])
 			else:
 				logging.warning("Only VLC player can set volume, ignored!")
 				self.volume = self.omxclient.volume_offset
@@ -931,11 +1032,15 @@ class Karaoke:
 			return False
 
 	def play_speed_set(self, speed):
+		try:
+			speed = min(10.0, max(0.1, float(speed)))
+		except:
+			logging.warning(f"Invalid play speed {speed}, ignored!")
+			return self.play_speed
 		if self.is_file_playing():
 			if self.use_vlc:
-				self.vlcclient.playspeed_set(speed)
-				xml = self.vlcclient.command().text
-				self.play_speed = float(self.vlcclient.get_val_xml(xml, 'rate'))
+				self.player.playspeed_set(speed)
+				self.play_speed = float(self.player.get_info(True)['rate'])
 				logging.info(f"Playback speed set to {self.play_speed}")
 			else:
 				logging.warning("Only VLC player can set playback speed, ignored!")
@@ -959,16 +1064,95 @@ class Karaoke:
 	def play_vocal(self, mode = None, force = False):
 		# mode=vocal/nonvocal/mixed, or else (use current)
 		if self.use_vlc:
+			if self.is_mpv:
+				# live audio-track switch / blend, no restart
+				if mode in ('nonvocal', 'mixed', 'vocal'):
+					self.blend_pos = {'nonvocal': 0.0, 'mixed': 1.0, 'vocal': 2.0}[mode]
+				self.apply_blend(force)
+				self.get_vocal_info(True)
+				return
 			play_slave = self.try_set_vocal_mode(mode, self.now_playing_filename)
 			if not force and self.now_playing_slave == play_slave:
 				return
-			status_xml = self.vlcclient.command().text if self.is_paused else self.vlcclient.pause(False).text
-			info = self.vlcclient.get_info_xml(status_xml)
+			status_xml = self.player.command().text if self.is_paused else self.player.pause(False).text
+			info = self.player.get_info_xml(status_xml)
 			posi = info['position']*info['length']
+			self.blend_pos = {'nonvocal': 0.0, 'mixed': 1.0, 'vocal': 2.0}[self.vocal_mode]
 			self.play_file(self.now_playing_filename, [f'--start-time={posi}'] + (['--start-paused'] if self.is_paused else []))
 			self.get_vocal_info(True)
 		else:
 			logging.error("Not using VLC. Can't play vocal/nonvocal.")
+
+	# ---------------------------------------------------------------- vocal/nonvocal blending (mpv only)
+	def _slave_path(self, kind, filename = None):
+		"""Path of the vocal/nonvocal track file of the current song ('' for mixed), whether or not it exists."""
+		if kind == 'mixed':
+			return ''
+		return self.download_path + kind + '/' + ('' if self.use_DNN_vocal else '.') + os.path.basename(filename or self.now_playing_filename) + '.m4a'
+
+	def _blend_avail(self, filename = None):
+		return (os.path.isfile(self._slave_path('nonvocal', filename)), os.path.isfile(self._slave_path('vocal', filename)))
+
+	def blend_effective(self, filename = None):
+		"""(pos, span) after clamping the desired slider position to the tracks that currently exist."""
+		if not (filename or self.now_playing_filename):
+			return 1.0, False
+		non, voc = self._blend_avail(filename)
+		lo, hi = (0.0 if non else 1.0), (2.0 if voc else 1.0)
+		return min(hi, max(lo, self.blend_pos)), bool(self.blend_span and non and voc)
+
+	def compute_blend(self, filename = None):
+		"""List of (track path, weight) for the current slider position; weights sum to 1. '' = the file's own (mixed) audio."""
+		pos, span = self.blend_effective(filename)
+		if span:
+			a, b, t = 'nonvocal', 'vocal', pos / 2.0
+		elif pos <= 1:
+			a, b, t = 'nonvocal', 'mixed', pos
+		else:
+			a, b, t = 'mixed', 'vocal', pos - 1
+		pa, pb = self._slave_path(a, filename), self._slave_path(b, filename)
+		if t <= 0.004:
+			return [(pa, 1.0)]
+		if t >= 0.996:
+			return [(pb, 1.0)]
+		# log scale: the level difference (dB) between the two tracks moves linearly with the slider
+		r = 10 ** (-self.BLEND_DB * (1 - 2 * t) / 20.0)		# gain of b relative to a
+		wb = r / (1 + r)
+		return [(pa, 1 - wb), (pb, wb)]
+
+	def _blend_dominant_slave(self, blend):
+		return max(blend, key = lambda x: x[1])[0]
+
+	def apply_blend(self, force = False):
+		if self.switchingSong or not (self.use_vlc and self.is_mpv and self.now_playing_filename and self.is_file_playing()):
+			return
+		blend = self.compute_blend()
+		if not force and blend == self.blend_applied:
+			return
+		self.blend_applied = blend
+		self.now_playing_slave = self._blend_dominant_slave(blend)
+		self.vocal_mode = {1: 'nonvocal', 2: 'mixed', 3: 'vocal'}[self.get_vocal_mode()]
+		self.player.set_blend(blend)
+		self.status_dirty = True
+
+	def set_vocal_blend(self, pos):
+		pos = min(2.0, max(0.0, float(pos)))
+		if self.use_vlc and self.is_mpv:
+			self.blend_pos = pos
+			self.apply_blend()
+		else:	# no blending in VLC: snap to the nearest single track
+			self.play_vocal(('nonvocal', 'mixed', 'vocal')[int(round(pos))])
+		self.get_vocal_info(True)
+		return self.get_blend_info()
+
+	def set_blend_span(self, span):
+		self.blend_span = bool(span)
+		self.apply_blend()
+		return self.get_blend_info()
+
+	def get_blend_info(self):
+		pos, span = self.blend_effective()
+		return {'pos': round(pos, 4), 'span': span, 'span_pref': self.blend_span, 'can_blend': bool(self.use_vlc and self.is_mpv)}
 
 	def get_vocal_mode(self):
 		if '/nonvocal/' in self.now_playing_slave.replace('\\', '/'):
@@ -1000,15 +1184,18 @@ class Karaoke:
 		mask |= (self.get_vocal_mode() << 4)
 		self.last_vocal_info = mask
 		self.last_vocal_time = tm
+		if self.use_vlc and self.is_mpv:	# vocal/nonvocal files may have appeared (cloud split) while playing
+			try: self.apply_blend()
+			except Exception as e: logging.warning(f"apply_blend failed: {e}")
 		return mask
 
 	def get_state(self):
-		if self.use_vlc and self.vlcclient.is_transposing:
+		if self.use_vlc and self.player.is_transposing:
 			return defaultdict(lambda: None, self.player_state)
 		if not self.is_file_playing():
 			self.player_state['now_playing'] = None
 			return defaultdict(lambda: None, self.player_state)
-		new_state = self.vlcclient.get_info_xml() if self.use_vlc else {
+		new_state = self.player.get_info() if self.use_vlc else {
 			'volume': self.omxclient.volume_offset,
 			'state': ('paused' if self.omxclient.paused else 'playing')
 		}
@@ -1018,7 +1205,7 @@ class Karaoke:
 	def restart(self):
 		if self.is_file_playing():
 			if self.use_vlc:
-				self.vlcclient.restart()
+				self.player.restart()
 			else:
 				self.omxclient.restart()
 			self.is_paused = False
@@ -1136,7 +1323,7 @@ class Karaoke:
 		if enable and shutil.which('ffmpeg') is None:
 			self.normalize_vol = enable = False
 		if enable and self.now_playing_filename:
-			self.volume = self.vlcclient.get_info_xml()['volume']
+			self.volume = self.player.get_info(True)['volume']
 			self.media_vol = self.get_mp3_volume(self.now_playing_filename)
 			self.update_logical_vol()
 		return str(self.logical_volume)
@@ -1203,8 +1390,10 @@ class Karaoke:
 		# Clean up before quit
 		self.streamer_stop()
 		self.vocal_stop()
-		vplayer = self.vlcclient if self.use_vlc else self.omxclient
-		if vplayer is not None: vplayer.stop()
+		vplayers = [self.vlcclient, self.mpvclient] if self.use_vlc else [self.omxclient]
+		for vplayer in vplayers:
+			if vplayer is not None: vplayer.stop()
 		self.auto_save_delays()
 		time.sleep(1)
-		if vplayer is not None: vplayer.kill()
+		for vplayer in vplayers:
+			if vplayer is not None: vplayer.kill()

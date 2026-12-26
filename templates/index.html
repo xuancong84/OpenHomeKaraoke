@@ -156,9 +156,15 @@ function closeNav(){
 	$(".navbar-burger").removeClass("is-active");
 	$(".navbar-menu").removeClass("is-active");
 }
+var cur_pane = '';
+function report_pane(pane){	// tell the server which pane this browser tab shows, so that it only pushes relevant updates to it
+	if(pane!==undefined) cur_pane = pane;
+	if(ws && ws.readyState==1 && cur_pane) ws.send('pane '+cur_pane);
+}
 function switch_pane(name){
 	clearInterval(timer);
 	var stem = name.split('?')[0];
+	report_pane(stem.split('/').pop().replace(/^f_/, ''));
 	$.get(name, (data)=>{$('#container').html(data);})
 	for(var pn of ['home', 'queue', 'search', 'browse', 'info'])
 		if(stem.endsWith(pn)){$("#"+pn).addClass("is-active"); last_pane = stem;}
@@ -168,6 +174,7 @@ function switch_pane(name){
 get_refresh = (url, pane=last_pane)=>{$.get(url, (_)=>{switch_pane(pane)});}
 post_switch = (url, data)=>{$.post(url, data, (_)=>{
 	clearInterval(timer);
+	report_pane(url=='/f_search' ? 'search' : 'other');
 	$('#container').html(_);
 	closeNav();
 })}
@@ -389,11 +396,26 @@ $('#current-lang').click(function(e) {
 });
 function open_wsock_if_nec(){
 	if(ws==null || ws.readyState>1){
-		ws = new WebSocket((window.location.href.startsWith('https:')?'wss://':'ws://') + location.host + '/ws_init');
-		ws.addEventListener('message', ev => {setTimeout(ev.data, 1);});
+		var sock = new WebSocket((window.location.href.startsWith('https:')?'wss://':'ws://') + location.host + '/ws_init');
+		ws = sock;
+		sock.addEventListener('open', ev => {report_pane();});	// re-announce the current pane after every (re)connection
+		sock.addEventListener('message', ev => {setTimeout(ev.data, 1);});
 	}
 	return ws;
 }
+// Keep the websocket alive: browsers silently drop it when the tab/phone is in the background or the network blips,
+// and without it the seek bar and the queue stop following the server.
+setInterval(open_wsock_if_nec, 3000);
+var hidden_since = 0;
+document.addEventListener('visibilitychange', ()=>{
+	if(document.hidden){ hidden_since = Date.now(); return; }
+	// after a long time in the background the socket may be half-dead although it still looks open: start a fresh one
+	if(ws && ws.readyState==1 && hidden_since && Date.now()-hidden_since > 5000) ws.close();
+	open_wsock_if_nec();
+});
+window.addEventListener('online', open_wsock_if_nec);
+window.addEventListener('pageshow', open_wsock_if_nec);
+window.addEventListener('focus', open_wsock_if_nec);
 var titles, files;
 function add1song(title, filename){
 	ws.send(`addsongs ${currentUser}\t${filename}`);

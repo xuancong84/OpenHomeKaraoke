@@ -17,6 +17,7 @@ from constants import VERSION
 from collections import defaultdict
 from lib.get_platform import *
 from lib.vlcclient import get_default_vlc_path
+from lib.mpvclient import get_default_mpv_path
 
 try:
 	from urllib.parse import quote, unquote
@@ -27,6 +28,7 @@ app = Flask(__name__)
 app.config['TEMPLATES_AUTO_RELOAD'] = True	##DEBUG
 app.secret_key = os.urandom(24)
 admin_password = K = args = None
+app.config['SOCK_SERVER_OPTIONS'] = {'ping_interval': 20}	# detect and drop dead websocket peers
 sock = Sock(app)
 os.texts = defaultdict(lambda: "")
 getString = lambda ii: os.texts[ii]
@@ -35,17 +37,58 @@ getString2 = lambda ii: getString1(request.client_lang, ii)
 
 
 # Websocket handler
+# One entry per open websocket (NOT per client IP): several browser tabs/reloads from the same IP must all keep working,
+# and closing an old socket must never unregister a newer one.
+ws_conns = {}	# connection id -> {'ws': socket, 'ip': client ip, 'pane': 'home'/'queue'/... as reported by that browser tab}
+ws_lock = threading.Lock()
+
 @sock.route('/ws_init')
 def ws_init(sock):
 	key = sock.sock.getpeername()[0]
-	ip2websock[key] = sock
-	while sock.connected:
+	conn = {'ws': sock, 'ip': key, 'pane': ''}	# '' = unknown yet, falls back to the pane of the last HTTP fragment request of this IP
+	with ws_lock:
+		ws_conns[id(conn)] = conn
+		ip2websock[key] = sock		# latest socket of this IP, used for directed messages (notifications, ASR results)
+	try:
+		while sock.connected:
+			try:
+				cmd = sock.receive()
+			except Exception:
+				if sock.connected:
+					traceback.print_exc()
+				break
+			if cmd is None:
+				continue
+			if cmd.startswith('pane '):	# the browser tells which pane it is currently showing
+				conn['pane'] = cmd[5:].strip()
+				K.status_dirty = True
+				continue
+			try:
+				wscmd(key, cmd)
+			except Exception:
+				traceback.print_exc()
+	finally:
+		with ws_lock:
+			ws_conns.pop(id(conn), None)
+			if ip2websock.get(key) is sock:		# only unregister ourselves, fall back to another live socket of the same IP
+				others = [c['ws'] for c in ws_conns.values() if c['ip'] == key]
+				if others: ip2websock[key] = others[-1]
+				else: ip2websock.pop(key, None)
+
+def ws_broadcast(pane, msg):
+	# send msg to every connection currently showing the given pane; drop connections that fail
+	with ws_lock:
+		conns = list(ws_conns.items())
+	for cid, c in conns:
+		if (c['pane'] or ip2pane.get(c['ip'], '')) != pane:
+			continue
 		try:
-			cmd = sock.receive()
-			wscmd(key, cmd)
-		except:
-			traceback.print_exc()
-	ip2websock.pop(key)
+			c['ws'].send(msg)
+		except Exception:
+			with ws_lock:
+				ws_conns.pop(cid, None)
+			try: c['ws'].close()
+			except Exception: pass
 
 def wscmd(client_ip, cmd):
 	if cmd.startswith('pop_from_queue '):
@@ -59,35 +102,34 @@ def wscmd(client_ip, cmd):
 def status_thread():
 	cached_status = ''
 	while True:
-		K.event_dirty.wait(1)
+		try:
+			K.event_dirty.wait(1)
 
-		status = nowplaying(False)
-		if not status: continue
+			status = nowplaying(False)
+			if not status: continue
 
-		status_full = json.dumps(status)
-		status.pop('seektrack_value', None)
-		status_str = json.dumps(status)
-		if status_str != cached_status:
-			K.status_dirty = True
-			cached_status = status_str
+			status_full = json.dumps(status)
+			status.pop('seektrack_value', None)
+			status_str = json.dumps(status)
+			if status_str != cached_status:
+				K.status_dirty = True
+				cached_status = status_str
 
-		if not K.status_dirty:
-			if not K.is_file_playing():
+			if not K.status_dirty:
+				if not K.is_file_playing():
+					continue
+				tm = K.get_state().get('time', None)
+				if tm is None:
+					continue
+				ws_broadcast('home', f"seektrack.value={tm};$('#seektrack-val').text(getHHMMSS({tm}));")
 				continue
-			tm = K.get_state().get('time', None)
-			if tm is None:
-				continue
-			for ip, ws in ip2websock.items():
-				if ip2pane.get(ip, '') == 'home':
-					ws.send(f"seektrack.value={tm};$('#seektrack-val').text(getHHMMSS({tm}));")
-			continue
 
-		for ip, ws in ip2websock.items():
-			if ip2pane.get(ip, '') == 'home':
-				ws.send(f"update('{status_full}')")
-			elif ip2pane.get(ip, '') == 'queue':
-				ws.send(f"update('{K.queue_json}')")
-		K.status_dirty = False
+			K.status_dirty = False
+			ws_broadcast('home', f"update('{status_full}')")
+			ws_broadcast('queue', f"update('{K.queue_json}')")
+		except Exception:
+			traceback.print_exc()	# never let this thread die, all clients depend on it
+			time.sleep(1)
 
 # Define global symbols for Jinja templates 
 @app.context_processor
@@ -138,7 +180,7 @@ def root():
 	return render_template(
 		"index.html",
 		getString1 = lambda ii: getString1(request.client_lang, ii),
-		show_transpose = K.use_vlc,
+		show_transpose = K.can_transpose,
 		transpose_value = K.now_playing_transpose,
 		volume = s['volume'],
 		admin = is_admin(),
@@ -155,7 +197,7 @@ def home():
 	return render_template(
 		"home.html",
 		getString1 = lambda ii: getString1(request.client_lang, ii),
-		show_transpose = K.use_vlc,
+		show_transpose = K.can_transpose,
 		transpose_value = K.now_playing_transpose,
 		volume = s['volume'],
 		admin = is_admin(),
@@ -172,7 +214,7 @@ def f_home():
 	return render_template(
 		"f_home.html",
 		getString1 = lambda ii: getString1(request.client_lang, ii),
-		show_transpose = K.use_vlc,
+		show_transpose = K.can_transpose,
 		transpose_value = K.now_playing_transpose,
 		volume = s['volume'],
 		admin = is_admin(),
@@ -205,7 +247,8 @@ def nowplaying(return_json=True):
 			"audio_delay": s['audiodelay'],
 			"vol_norm": K.normalize_vol,
 			"play_speed": s['rate'],
-			"vocal_info": K.get_vocal_info()
+			"vocal_info": K.get_vocal_info(),
+			"vocal_blend": K.get_blend_info()
 		}
 		if K.has_subtitle:
 			rc['subtitle_delay'] = s['subtitledelay']
@@ -301,6 +344,11 @@ def set_vocal_mode(mode):
 	K.use_DNN_vocal = (mode.lower() == 'true')
 	K.play_vocal()
 	return ''
+
+
+@app.route("/set_player/<mode>")
+def set_player(mode):
+	return '' if K.set_player_pref(mode.lower()) else ('Invalid player', 400)
 
 
 @app.route("/norm_vol/<mode>", methods = ["GET"])
@@ -406,6 +454,21 @@ def transpose(semitones):
 	return ''
 
 
+@app.route("/vocal_blend/<pos>", methods = ["GET"])
+def vocal_blend(pos):
+	try:
+		return json.dumps(K.set_vocal_blend(float(pos)))
+	except ValueError:
+		return "invalid position", 400
+
+
+@app.route("/vocal_blend_span/<state>", methods = ["GET"])
+def vocal_blend_span(state):
+	if state == 't':
+		state = '0' if K.blend_span else '1'
+	return json.dumps(K.set_blend_span(state in ('1', 'true')))
+
+
 @app.route("/play_vocal/<mode>", methods = ["GET"])
 def play_vocal(mode):
 	K.play_vocal(mode)
@@ -414,8 +477,7 @@ def play_vocal(mode):
 
 @app.route("/play_speed/<speed>", methods = ["GET"])
 def play_speed(speed):
-	K.play_speed_set(speed)
-	return ''
+	return str(K.play_speed_set(speed))
 
 
 @app.route("/seek/<goto_sec>", methods = ["GET"])
@@ -763,6 +825,10 @@ def info():
 		is_pi = is_pi,
 		use_DNN = K.use_DNN_vocal,
 		norm_vol = K.normalize_vol,
+		player_pref = K.player_pref,
+		have_mpv = K.mpvclient is not None,
+		have_vlc = K.vlcclient is not None,
+		show_player_option = K.use_vlc,
 		pikaraoke_version = VERSION,
 		download_path = K.download_path,
 		num_of_songs = len(K.available_songs),
@@ -819,6 +885,10 @@ def f_info():
 		is_pi = is_pi,
 		use_DNN = K.use_DNN_vocal,
 		norm_vol = K.normalize_vol,
+		player_pref = K.player_pref,
+		have_mpv = K.mpvclient is not None,
+		have_vlc = K.vlcclient is not None,
+		show_player_option = K.use_vlc,
 		pikaraoke_version = VERSION,
 		download_path = K.download_path,
 		num_of_songs = len(K.available_songs),
@@ -1014,6 +1084,7 @@ if __name__ == "__main__":
 	default_adev = "both"
 	default_vlc_path = get_default_vlc_path(platform)
 	default_vlc_port = 5002
+	default_mpv_path = get_default_mpv_path(platform)
 
 	# parse CLI args
 	parser = argparse.ArgumentParser()
@@ -1123,6 +1194,24 @@ if __name__ == "__main__":
 		default = default_vlc_path,
 	)
 	parser.add_argument(
+		"--player",
+		dest = "player_pref",
+		choices = ['auto', 'mpv', 'vlc'],
+		default = 'auto',
+		help = "Video player backend. mpv changes pitch/audio track/speed live without restarting the player (no delay, no position drift). "
+		       "auto = mpv if it is installed (not on Windows), else VLC. Ignored when --use-omxplayer. (Default: auto)",
+	)
+	parser.add_argument(
+		"--mpv-path",
+		help = f"Full path to mpv (Default: {default_mpv_path})",
+		default = default_mpv_path,
+	)
+	parser.add_argument(
+		"--mpv-extra-args",
+		help = "Extra command-line options passed to mpv, e.g. '--vo=gpu --gpu-context=x11egl --hwdec=auto'",
+		default = '',
+	)
+	parser.add_argument(
 		"--vlc-port",
 		help = f"HTTP port for VLC remote control api (Default: {default_vlc_port})",
 		default = default_vlc_port,
@@ -1211,9 +1300,20 @@ if __name__ == "__main__":
 			except:
 				print(getString(44) + args.youtubedl_path)
 				sys.exit(1)
-	if args.use_vlc and not os.path.isfile(args.vlc_path):
-		print(getString(45) + args.vlc_path)
-		sys.exit(1)
+	have_vlc = os.path.isfile(args.vlc_path) or bool(shutil.which(args.vlc_path))
+	have_mpv = os.path.isfile(args.mpv_path) or bool(shutil.which(args.mpv_path))
+	if args.player_pref == 'auto' and platform == 'windows':
+		args.player_pref = 'vlc' if have_vlc else 'auto'	# mpv IPC over Windows named pipes is untested, only use it when requested
+	if args.use_vlc:
+		if args.player_pref == 'mpv' and not have_mpv:
+			print("mpv not found: " + args.mpv_path + ", falling back to VLC")
+			args.player_pref = 'auto'
+		if args.player_pref == 'vlc' and not have_vlc:
+			print(getString(45) + args.vlc_path)
+			sys.exit(1)
+		if not have_vlc and not have_mpv:
+			print(getString(45) + args.vlc_path)
+			sys.exit(1)
 	if platform == "raspberry_pi" and not args.use_vlc and not os.path.isfile(args.omxplayer_path):
 		print(getString(46) + args.omxplayer_path)
 		sys.exit(1)

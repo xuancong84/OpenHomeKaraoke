@@ -6,6 +6,20 @@ var audiodelay_typing = false;
 var playspeed_typing = false;
 var subdelay_typing = false;
 var volume_changing = false;
+function numBoxCommit(box, url, dflt, lo, hi, digits, done, isInt) {
+	var old = box.data('last');
+	var v = parseFloat(box.text());
+	if (isNaN(v)) v = (old!==undefined && old!=="") ? parseFloat(old) : dflt;
+	v = Math.min(hi, Math.max(lo, v));
+	if (isInt) v = Math.round(v);
+	box.text(v.toFixed(digits));
+	$.get(url + v, function(res){
+		var r = parseFloat(res);
+		if (!isNaN(r)) {r = Math.min(hi, Math.max(lo, r)); box.text(r.toFixed(digits)); box.data('last', r); done && done(r);}
+		else {done && done(v);}
+	}).fail(function(){done && done(v)});
+}
+
 var toggleSwitch, seektrack;
 var obj = {};
 function checkMobile() {
@@ -68,7 +82,7 @@ function update(data){
 	var use_DNN = obj.vocal_info&0x40;
 	s3_enable(1, use_DNN?(obj.vocal_info&1):(obj.vocal_info&4));
 	s3_enable(3, use_DNN?(obj.vocal_info&2):(obj.vocal_info&8));
-	s3_go_to((obj.vocal_info>>4)&3, false);
+	s3_update(obj);
 	use_DNN ? $("#pytorch-logo").show():$("#pytorch-logo").hide();
 	
 	if(obj.vol_norm)
@@ -117,26 +131,7 @@ function set_reset_speed(state){
 	else $("#reset_speed").removeClass('boxedText');
 }
 
-function s3_go_to(n, do_action) {
-	if(n<1 || n>3) n=2;
-	for(var i=1; i<=3; i++){
-		if(i==n) toggleSwitch.classList.add('horizTranslate'+i);
-		else toggleSwitch.classList.remove('horizTranslate'+i);
-	}
-	if(do_action)
-		$.get("/play_vocal/"+(n==2?'mixed':(n==1?'nonvocal':'vocal')));
-}
-
-function s3_enable(n, val) {
-	var s3t = document.getElementById("s3t"+n);
-	if(val!=0){
-		s3t.onclick = () =>{s3_go_to(n, true)};
-		s3t.style.color = '#ffffff';
-	} else {
-		s3t.onclick = null;
-		s3t.style.color = '#444444';
-	}
-}
+{% include "s3_blend.html" %}
 
 $(".control-box").hide();
 toggleSwitch = document.getElementsByClassName('redButton')[0];
@@ -194,9 +189,8 @@ $("#vol").keypress(function (e) {
 	if(ch=="\n" || ch=="\r") $(this).blur();
 });
 
-$("#vol").blur(() => {
-	$.get("/vol/"+$("#vol").text(), (vol) => {$("#vol").text(vol)});
-	volume_changing = false;
+$("#vol").blur(function () {
+	numBoxCommit($(this), "/vol/", 256, 0, 1024, 0, function(){volume_changing=false}, true);
 });
 
 $("#restart").click(() => { $.get("/restart"); });
@@ -219,22 +213,16 @@ $("#playspeed-val").keypress(function (e) {
 	if(ch=="\n" || ch=="\r") $(this).blur();
 });
 
-$("#delay-val").blur(() => {
-	if($(this).text()=="") $(this).text("0");
-	$.get("/audio_delay/" + $(this).text());
-	audiodelay_typing=false;
+$("#delay-val").blur(function () {
+	numBoxCommit($(this), "/audio_delay/", 0, -100, 100, 2, function(){audiodelay_typing=false});
 });
 
-$("#playspeed-val").blur(() => {
-	if($(this).text()=="") $(this).text("1");
-	$.get("/play_speed/" + $(this).text());
-	playspeed_typing=false;
+$("#playspeed-val").blur(function () {
+	numBoxCommit($(this), "/play_speed/", 1, 0.1, 10, 2, function(v){playspeed_typing=false; set_reset_speed(v!=1)});
 });
 
-$("#subdelay-val").blur(() => {
-	if($(this).text()=="") $(this).text("0");
-	$.get("/subtitle_delay/" + $(this).text());
-	subdelay_typing=false;
+$("#subdelay-val").blur(function () {
+	numBoxCommit($(this), "/subtitle_delay/", 0, -100, 100, 1, function(){subdelay_typing=false});
 });
 
 $("#subtitle-sel").click(() => {$.get("/toggle_subtitle");});
@@ -246,7 +234,7 @@ $("#audiodelay-info").click(() => {showNotification("{{getString1(60)}}","is-inf
 $("#subdelay-info").click(() => {showNotification("{{getString1(61)}}","is-info",8000)});
 $("#semitones-info").click(() => {showNotification("{{getString1(62)}}","is-info",10000)});
 $("#playspeed-info").click(() => {showNotification("{{getString1(200)}}","is-info",10000)});
-$("#pytorch-logo").click(() => {showNotification("{{getString1(63)}}","is-info",12000)});
+s3_init();
 
 getNowPlaying();
 if(isMobile)
@@ -267,7 +255,7 @@ body {
 .redButton.horizTranslate1 { -webkit-transition: -webkit-transform 0.1s linear; -webkit-transform: translateX(0px);}
 .redButton.horizTranslate2 { -webkit-transition: -webkit-transform 0.1s linear; -webkit-transform: translateX(60px);}
 .redButton.horizTranslate3 { -webkit-transition: -webkit-transform 0.1s linear; -webkit-transform: translateX(120px);}
-.legendText{display:inline-block; width:50px; padding-bottom:33px; cursor:default; user-select: none;}
+.legendText{display:inline-block; width:50px; padding-bottom:33px; cursor:pointer; user-select: none;}
 .boxedText { padding: 2px; border: 1px solid white; font-size:1.6rem; }
 .truncate {
    overflow-x: hidden;
@@ -305,9 +293,9 @@ body {
 
 			 <div id="s3-text" class="is-flex" style="width:150px; display:inline-block; left:0; position:absolute; top:0;
 			 		font-family:Arial; font-size:12pt; text-align:center; justify-content: space-between">
-						<div id="s3t1" style="color:#ffffff" class="legendText" onclick="s3_go_to(1,true)">{{getString1(65)}}</div>
-						<div id="s3t2" style="color:#ffffff" class="legendText" onclick="s3_go_to(2,true)">{{getString1(66)}}</div>
-						<div id="s3t3" style="color:#ffffff" class="legendText" onclick="s3_go_to(3,true)">{{getString1(67)}}</div>
+						<div id="s3t1" style="color:#ffffff" class="legendText">{{getString1(65)}}</div>
+						<div id="s3t2" style="color:#ffffff" class="legendText">{{getString1(66)}}</div>
+						<div id="s3t3" style="color:#ffffff" class="legendText">{{getString1(67)}}</div>
 				</div>
 		</div>
 	</div>

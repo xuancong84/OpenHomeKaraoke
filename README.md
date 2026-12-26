@@ -14,6 +14,7 @@ See a demo on YouTube: [![Img alt text](https://img.youtube.com/vi/kmQax0EhAxE/0
 - Queue management, support dragging of a song to any position in the queue
 - Key Change / Pitch shifting
 - Tempo Change / Playback speed adjustment
+- Vocal/instrument track interpolation
 - Volume normalization (all songs will sound equally loud)
 - Lock down features with admin mode
 - Seek to play position (you can practice singing a specific sentence over and over again)
@@ -32,9 +33,9 @@ See a demo on YouTube: [![Img alt text](https://img.youtube.com/vi/kmQax0EhAxE/0
 ### TV
 
 <p float="left">
-  <img width="400" alt="OpenHomeKaraoke-tv1" src="https://raw.githubusercontent.com/xuancong84/OpenHomeKaraoke/master/.readme/TV.png">
+  <img width="400" alt="OpenHomeKaraoke-tv1" src="https://raw.githubusercontent.com/xuancong84/OpenHomeKaraoke/master/.readme/TV.jpg">
   <img width="400" alt="OpenHomeKaraoke-tv1" src="https://raw.githubusercontent.com/xuancong84/OpenHomeKaraoke/master/.readme/TV-web.jpg">
-  <img width="400" alt="OpenHomeKaraoke-tv2" src="https://raw.githubusercontent.com/xuancong84/OpenHomeKaraoke/master/.readme/TV2.png">
+  <img width="400" alt="OpenHomeKaraoke-tv2" src="https://raw.githubusercontent.com/xuancong84/OpenHomeKaraoke/master/.readme/TV2.jpg">
   <img width="400" alt="OpenHomeKaraoke-sc1" src="https://raw.githubusercontent.com/xuancong84/OpenHomeKaraoke/master/.readme/screen.png">
 </p>
 
@@ -65,7 +66,7 @@ This _should_ work on Windows, Linux machines and all Raspberry Pi devices (mult
 - Install pip dependencies, in the conda environment, cd into the project folder and run `pip install -r requirements.txt`
 - Create song download directory `$HOME/pikaraoke-songs` (by default) or specify it on the command line.
 - Create `nonvocal` and `vocal` sub-folders inside the song download directory to enable automatic extraction of instrumental and vocal tracks in the background, e.g.,`$HOME/pikaraoke-songs/nonvocal` and `$HOME/pikaraoke-songs/vocal` by default.
-- Make sure `VLC` (https://www.videolan.org/) and `ffmpeg` (https://ffmpeg.org/download.html) are installed, and their executables are in the execution PATH environment variable.
+- Make sure MPV or `VLC` (https://www.videolan.org/) and `ffmpeg` (https://ffmpeg.org/download.html) are installed, and their executables are in the execution PATH environment variable.
 - For GPU-accelerated speech recognition, you need to install the cloud-side server on any CUDA-enabled GPU machine. Copy over the entire `cloud` folder from https://github.com/xuancong84/OpenSmartLight/tree/main/tools/cloud, setup conda environment correctly and run the `cloud.py`, then pass the cloud server URL as argument to `app.py`.
 - GPU-accelerated vocal splitter can run either locally or via cloud (see previous point with option `-vs`). If your local machine is powerful enough, with a fast CPU and a decent NVidia GPU with >=8GB GPU memory, you can host the cloud on the same local machine.
 
@@ -79,7 +80,7 @@ This _should_ work on Windows, Linux machines and all Raspberry Pi devices (mult
 
 #### Windows
 
-- Install VLC (to its default location): https://www.videolan.org/
+- Install MPV or VLC (to its default location): https://www.videolan.org/
 - Install MS Visual C++ (required to launch youtube-dl/yt-dlp in pip dependencies)  https://www.microsoft.com/en-US/download/details.aspx?id=5555
 - Install PyTorch (with CUDA recommended) using pip in Anaconda3's prompt/powershell, this is required only if you want to use the DNN-based vocal splitter
 - You can copy a .exe file into `C:\Windows\system32` folder to make it runnable everywhere or add its path to environment variable (see https://www.computerhope.com/issues/ch000549.htm)
@@ -115,7 +116,7 @@ Here is the full list of command line arguments on OSX as an example (may not be
 ```
 usage: app.py [-h] [-u NONROOT_USER] [-p PORT] [-d DOWNLOAD_PATH] [-o OMXPLAYER_PATH] [-y YOUTUBEDL_PATH] [-v VOLUME] [-V] [-nv] [-s SPLASH_DELAY] [-L LANG]
               [-l LOG_LEVEL] [--hide-ip] [--hide-raspiwifi-instructions] [--hide-splash-screen] [--adev ADEV] [--dual-screen] [--high-quality]
-              [--use-omxplayer] [--use-vlc] [--vlc-path VLC_PATH] [--vlc-port VLC_PORT] [--logo-path LOGO_PATH] [--show-overlay] [-w] [-c BROWSER_COOKIES]
+              [--use-omxplayer] [--use-vlc] [--player {auto,mpv,vlc}] [--mpv-path MPV_PATH] [--mpv-extra-args MPV_EXTRA_ARGS] [--vlc-path VLC_PATH] [--vlc-port VLC_PORT] [--logo-path LOGO_PATH] [--show-overlay] [-w] [-c BROWSER_COOKIES]
               [--cloud CLOUD_URL] [--admin-password ADMIN_PASSWORD] [--developer-mode]
 
 optional arguments:
@@ -152,6 +153,13 @@ optional arguments:
                         need to configure this in raspi-config: 'Advanced Options > Audio > Force 3.5mm (headphone)'
   --use-vlc             Use VLC Player to play video. Enabled by default. Note: if you want to play audio to the headphone jack on a rpi, see
                         troubleshooting steps in README.md
+  --player {auto,mpv,vlc}
+                        Video player backend (also switchable on the web Info page, applies from the next song). mpv changes pitch, audio track, speed and
+                        delays live without restarting the player (no delay, no position drift). auto = mpv if it is installed (not on Windows), else VLC.
+                        Ignored with --use-omxplayer. (Default: auto)
+  --mpv-path MPV_PATH   Full path to mpv (Default: /usr/bin/mpv)
+  --mpv-extra-args MPV_EXTRA_ARGS
+                        Extra command-line options passed to mpv, e.g. '--vo=gpu --gpu-context=x11egl --hwdec=auto'
   --vlc-path VLC_PATH   Full path to VLC (Default: /usr/bin/cvlc)
   --vlc-port VLC_PORT   HTTP port for VLC remote control api (Default: 5002)
   --logo-path LOGO_PATH
@@ -184,6 +192,8 @@ Make sure you are connected to the same network/wifi. You can then enter the sho
 - View Now Playing and Next tracks
 - Access controls to repeat, pause, skip and control volume 
 - Transpose slider to change playback pitch
+- Vocal slider (music / mixed / voice): click a label to select that single track. With mpv you can also drag the red dot, or click anywhere on the slider, to blend two tracks at once (the blend is sent when you release; the weights are shown while dragging). Weights sum to 1 and are on a log scale, so 0.1 voice / 0.9 music sounds like a soft guide vocal. Click the PyTorch logo to blend music and voice directly (the "mixed" label then shrinks to a superscript). VLC can only switch between single tracks
+- Number boxes (play speed 0.1-10, volume 0-1024, audio/subtitle delay) accept typed values, applied on Enter or when the box loses focus
 
 ### Queue
 
@@ -206,6 +216,10 @@ Make sure you are connected to the same network/wifi. You can then enter the sho
 - Allows user to quit to console, shut down, or reboot system. Always shut down from here before you pull the plug on OpenHomeKaraoke!
 
 ## Troubleshooting
+
+### mpv video opens in a separate window instead of inside the OpenHomeKaraoke window (Wayland desktops, e.g. KDE/GNOME)
+
+OpenHomeKaraoke embeds mpv into its pygame window through an X11 window id (`--wid`), and pygame itself runs through Xwayland. mpv's default Wayland video output cannot embed into an X11 window, so on a Wayland session OpenHomeKaraoke passes `--gpu-context=x11egl` to mpv automatically. If your system has no EGL support, try `--mpv-extra-args '--gpu-context=x11'`, or `--player vlc`. If no window id can be obtained at all, mpv falls back to its own standalone window.
 
 ### Both vocal/nonvocal options are greyed out permanently, cannot switch to vocal/instrumental mode
 

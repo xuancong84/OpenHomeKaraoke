@@ -274,6 +274,12 @@ class VLCClient:
 		except:
 			return {}
 
+	def get_info(self, refresh = False):
+		# same normalized dict as MPVClient.get_info()
+		if refresh:
+			self.command()
+		return self.get_info_xml()
+
 	def parse_category(self, xml):
 		extract = lambda t: t[:min([t.find(c) for c in ['"', "'"] if c in t])]
 		try:

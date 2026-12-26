@@ -235,3 +235,5 @@ Youtube-dl (yt-dlp) 版本
 请将'chrome://flags/#unsafely-treat-insecure-origin-as-secure'复制到剪贴板并在新浏览页中粘贴并打开。
 您需要更改火狐浏览器的安全设置，允许HTTP网页访问麦克风，是否继续？
 请在新的页面中打开'about:config'，并且设置'media.getusermedia.insecure.enabled' and 'media.devices.insecure.enabled'。
+视频播放器
+自动会优先使用MPV播放器（移调/音轨切换无需重启播放器），然后再试VLC。从下一曲开始生效。
