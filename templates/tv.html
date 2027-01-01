@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PiKaraoke TV</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; color: #fff; font-family: sans-serif; }
+  #idle { position: fixed; inset: 0; background: #000; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; }
+  #idle > div { padding: 10px 20px; font-size: 1.5rem; }
+  #idle .top { align-self: flex-end; }
+  #idle .mid { flex: 1 1 auto; align-self: center; display: flex; align-items: center; justify-content: center; width: 100%; }
+  #idle .mid img { width: 400px; max-width: 80%; }
+  #idle .up { color: #ffe08a; } #idle .usr { color: #48c78e; text-align: right; }
+  #idle b { color: #fff; }
+  #idle .bot img { width: 100px; image-rendering: pixelated; vertical-align: middle; }
+  #stage { position: fixed; inset: 0; background: #000; display: none; }
+  #v { width: 100%; height: 100%; object-fit: contain; background: #000; }
+  #title { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; font-size: 6vh; text-align: center; padding: 0 5%; }
+  #sub { position: absolute; left: 5%; right: 5%; bottom: 7%; text-align: center; font-size: 5vh; line-height: 1.25; white-space: pre-line;
+         color: #fff; text-shadow: -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000, 0 0 8px #000; }
+  #status { position: absolute; top: 2vh; left: 2vw; font-size: 3vh; color: #ff0; text-shadow: 0 0 6px #000; }
+  #start { position: fixed; inset: 0; background: #000; display: none; align-items: center; justify-content: center; font-size: 5vh;
+           text-align: center; z-index: 10; cursor: pointer; }
+  #dbg { position: fixed; bottom: 0; left: 0; font: 12px monospace; color: #0f0; background: rgba(0,0,0,.6); z-index: 20; display: none; white-space: pre; }
+</style>
+</head>
+<body>
+<div id="idle">
+  <div class="top"><div class="up" id="up"></div><div class="usr" id="usr"></div></div>
+  <div class="mid"><img src="/logo" alt="logo"></div>
+  <div class="bot"><img src="/qrcode" alt="qrcode">&nbsp;Connect to pikaraoke at: {{ url }}</div>
+</div>
+<div id="stage">
+  <video id="v" muted playsinline></video>
+  <div id="title"></div>
+  <div id="sub"></div>
+  <div id="status"></div>
+</div>
+<div id="start">Press OK / click / tap on this screen to start the karaoke player</div>
+<div id="dbg"></div>
+
+<script>
+'use strict';
+/*
+ * TV player: plays what the server tells it to (see lib/webclient.py for the protocol).
+ * Audio clock = Web Audio (decoded tracks, 'quality' mode, sample-accurate blending) or a single <audio> element
+ * ('light' mode, or whenever speed/pitch changed: the browser's pitch-preserving time-stretch is needed).
+ * The <video> element is always muted and follows the audio clock.
+ *
+ * Pitch shift by ratio p: the audio is resampled by p (WAV header sample rate x p, made by the server or here), which
+ * raises pitch AND tempo by p; the element then plays at speed 1/p with preservesPitch, which undoes the tempo only.
+ */
+const $ = id => document.getElementById(id);
+const Q = new URLSearchParams(location.search);
+const DEBUG = Q.has('debug');
+const AC = window.AudioContext || window.webkitAudioContext;
+const ctx = new AC();
+const master = ctx.createGain();
+master.connect(ctx.destination);
+let vol = 256;			// VLC scale
+let P = null;			// current song
+let ws = null;
+let subs = [];
+let subTxt = '';
+let lastReport = 0;
+const REPORT_MS = 1000;		// position report interval; events (start, seek, pause, play, end) report at once
+const reportSoon = () => { lastReport = 0; };
+const esc = t => String(t).replace(/[&<>]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;'}[c]));
+function showInfo(i) {
+	i = i || {};
+	$('up').innerHTML = i.up_next ? '<b>Up next: </b>' + esc(i.up_next) : 'No song is queued.';
+	$('usr').innerHTML = i.up_next ? '<b>Next singer: </b>' + esc(i.next_user || '') : '';
+}
+let serverMode = null;
+let retry = 1000;
+
+function setVol(v) { vol = v; master.gain.setTargetAtTime(Math.max(0, v) / 256, ctx.currentTime, 0.01); }
+function send(o) { if (ws && ws.readyState === 1) ws.send(JSON.stringify(o)); }
+const enc = encodeURIComponent;
+const audioUrl = (key, ratio) => '/web/audio?f=' + enc(key) + '&p=' + (ratio === undefined ? 1 : ratio);
+
+// ------------------------------------------------------------------ decoded tracks
+function getBuf(key) {
+	if (!P.bufs[key]) {
+		P.bufs[key] = fetch(audioUrl(key, 1)).then(r => { if (!r.ok) throw new Error('audio ' + r.status); return r.arrayBuffer(); })
+			.then(a => ctx.decodeAudioData(a));
+	}
+	return P.bufs[key];
+}
+
+function wavBlob(buf, rate) {
+	const ch = buf.numberOfChannels, n = buf.length, out = new DataView(new ArrayBuffer(44 + n * ch * 2));
+	const w = (o, s) => { for (let i = 0; i < s.length; i++) out.setUint8(o + i, s.charCodeAt(i)); };
+	w(0, 'RIFF'); out.setUint32(4, 36 + n * ch * 2, true); w(8, 'WAVEfmt '); out.setUint32(16, 16, true); out.setUint16(20, 1, true);
+	out.setUint16(22, ch, true); out.setUint32(24, rate, true); out.setUint32(28, rate * ch * 2, true); out.setUint16(32, ch * 2, true);
+	out.setUint16(34, 16, true); w(36, 'data'); out.setUint32(40, n * ch * 2, true);
+	const data = []; for (let c = 0; c < ch; c++) data.push(buf.getChannelData(c));
+	let o = 44;
+	for (let i = 0; i < n; i++) for (let c = 0; c < ch; c++) {
+		const s = Math.max(-1, Math.min(1, data[c][i]));
+		out.setInt16(o, s < 0 ? s * 0x8000 : s * 0x7fff, true); o += 2;
+	}
+	return new Blob([out], {type: 'audio/wav'});
+}
+
+// mix the decoded tracks with their weights into ONE AudioBuffer. The OfflineAudioContext renders all tracks from sample 0 with
+// the same clock, so they are aligned by construction (starting several live sources one by one is not: each one starts in whatever
+// render quantum the call happens to land in, which is audible as a doubled beat)
+async function renderMix(blend) {
+	const bufs = await Promise.all(blend.map(b => getBuf(b[0])));
+	if (blend.length === 1 && blend[0][1] === 1) return bufs[0];
+	const len = Math.max(...bufs.map(b => b.length));
+	const off = new OfflineAudioContext(2, len, ctx.sampleRate);
+	blend.forEach((b, i) => {
+		const s = off.createBufferSource(); s.buffer = bufs[i];
+		const g = off.createGain(); g.gain.value = b[1];
+		s.connect(g); g.connect(off.destination); s.start(0);
+	});
+	return off.startRendering();
+}
+
+// the same, as a WAV whose header sample rate is multiplied by ratio (pitch shift by resampling)
+async function premix(blend, ratio) {
+	const out = await renderMix(blend);
+	return URL.createObjectURL(wavBlob(out, Math.round(ctx.sampleRate * ratio)));
+}
+
+// ------------------------------------------------------------------ audio engines
+// quality engine: ONE source plays the mixed buffer. A new blend renders a new mix and crossfades to it at an exactly scheduled time.
+async function bufEngine(blend) {
+	const e = {type: 'buf', src: null, g: null, buf: await renderMix(blend), blend, pos0: 0, t0: 0, paused: true, tok: 0};
+	e.dur = e.buf.duration;
+	const FADE = 0.02, LEAD = 0.05;
+	e.pos = () => e.paused ? e.pos0 : e.pos0 + Math.max(0, ctx.currentTime - e.t0);
+	e.spawn = (buf, aPos, T, fadeIn) => {		// start a source at audio-clock time T, playing from aPos
+		const src = ctx.createBufferSource(); src.buffer = buf;
+		const g = ctx.createGain();
+		if (fadeIn) { g.gain.setValueAtTime(0, T); g.gain.linearRampToValueAtTime(1, T + FADE); }
+		src.connect(g); g.connect(master);
+		if (aPos >= 0) src.start(T, aPos); else src.start(T - aPos, 0);
+		return {src, g};
+	};
+	e.kill = (n, T) => {
+		if (!n) return;
+		try {
+			if (T) { n.g.gain.setValueAtTime(1, T); n.g.gain.linearRampToValueAtTime(0, T + FADE); n.src.stop(T + FADE + 0.01); }
+			else n.src.stop();
+		} catch (x) {}
+		setTimeout(() => { try { n.src.disconnect(); n.g.disconnect(); } catch (x) {} }, 500);
+	};
+	e.start = aPos => {
+		const T = ctx.currentTime + LEAD;
+		e.kill(e.node);
+		e.node = e.spawn(e.buf, aPos, T, false);
+		e.pos0 = aPos; e.t0 = T; e.paused = false;
+	};
+	e.pause = () => { e.pos0 = e.pos(); e.paused = true; e.kill(e.node); e.node = null; };
+	e.resume = () => e.start(e.pos0);
+	e.seek = aPos => { if (e.paused) { e.pos0 = aPos; return; } e.start(aPos); };
+	e.stop = () => { e.tok++; e.paused = true; e.kill(e.node); e.node = null; };
+	e.ended = () => !e.paused && e.pos() >= e.dur;
+	e.setBlend = async bl => {
+		const tok = ++e.tok;
+		const buf = await renderMix(bl);
+		if (tok !== e.tok) return;		// superseded by a newer blend, or stopped
+		e.buf = buf; e.blend = bl;
+		if (e.paused) return;
+		const T = ctx.currentTime + LEAD, aPos = e.pos0 + (T - e.t0);
+		const old = e.node;
+		e.node = e.spawn(buf, aPos, T, true);
+		e.kill(old, T);
+		e.pos0 = aPos; e.t0 = T;
+	};
+	return e;
+}
+
+async function elEngine(url, ratio, blobUrl) {
+	const el = new Audio();
+	el.preload = 'auto'; el.preservesPitch = el.mozPreservesPitch = el.webkitPreservesPitch = true;
+	el.src = url;
+	await new Promise((res, rej) => {
+		el.addEventListener('canplay', res, {once: true});
+		el.addEventListener('error', () => rej(new Error('audio element error ' + (el.error && el.error.code))), {once: true});
+		el.load();
+	});
+	const node = ctx.createMediaElementSource(el);
+	node.connect(master);
+	const e = {type: 'el', el, ratio, ended_: false, dur: el.duration * ratio};
+	el.addEventListener('ended', () => { e.ended_ = true; });
+	e.pos = () => el.currentTime * ratio;
+	e.start = aPos => { el.playbackRate = P.rate / ratio; el.currentTime = Math.max(0, aPos) / ratio; return el.play(); };
+	e.pause = () => el.pause();
+	e.resume = () => el.play();
+	e.seek = aPos => { e.ended_ = false; el.currentTime = Math.max(0, aPos) / ratio; if (el.paused && !P.paused && !P.gate) el.play(); };
+	e.stop = () => { el.pause(); try { node.disconnect(); } catch (x) {} el.removeAttribute('src'); el.load(); if (blobUrl) URL.revokeObjectURL(blobUrl); };
+	e.ended = () => e.ended_;
+	return e;
+}
+
+// blend as requested by the server, as the TV can play it: [[key, weight], ...] with weight > 0
+function P_wanted() {
+	let b = P.blend.filter(x => x[1] > 0);
+	if (!b.length) b = [[P.file, 1]];
+	if (P.mode === 'light') { const m = b.reduce((a, c) => c[1] > a[1] ? c : a); b = [[m[0], 1]]; }
+	return b;
+}
+
+async function prepareEngine() {
+	const b = P.wanted();
+	const ratio = Math.pow(2, P.semi / 12);
+	if (P.mode === 'quality' && P.rate === 1 && P.semi === 0) return bufEngine(b);
+	if (b.length > 1) { const u = await premix(b, ratio); return elEngine(u, ratio, u); }
+	return elEngine(audioUrl(b[0][0], P.semi === 0 ? 1 : ratio), ratio);
+}
+
+// (re)build the audio engine; the old one keeps playing until the new one is ready unless hard is set
+async function reprepare(hard, at) {
+	const tok = ++P.tok, song = P;
+	if (hard) { setEng(null); P.hold = at; }
+	P.preparing++;
+	try {
+		const eng = await prepareEngine();
+		if (P !== song || tok !== P.tok) { eng.stop(); return; }
+		const cur = hard ? P.hold : mediaPos();		// P.hold also follows a seek that arrived while loading
+		setEng(eng);
+		if (eng.type === 'buf') eng.start(cur - P.adelay);
+		else await eng.start(cur - P.adelay);
+		if (hard && P.video && !P.videoBad) { P.gate = true; P.gateAt = Date.now(); }		// start the sound when the video plays
+		if (P.paused || P.gate) eng.pause();
+		P.loading = false;
+		reportSoon();
+		if (P.mode === 'quality') P.prefetch.forEach(k => getBuf(k).catch(x => console.log(x)));
+		if (P.dur === 0) P.dur = Math.max(eng.dur, 0);
+	} catch (x) {
+		if (P === song && tok === P.tok) fail(x);
+	} finally { if (P === song) P.preparing--; }
+}
+
+function setEng(e) {
+	if (P.eng) { P.hold = mediaPos(); P.eng.stop(); }
+	P.eng = e;
+}
+
+const mediaPos = () => P.eng ? P.eng.pos() + P.adelay : P.hold;
+
+// ------------------------------------------------------------------ subtitles
+function parseVtt(txt) {
+	const toSec = s => { const m = s.match(/(?:(\d+):)?(\d+):(\d+)[.,](\d+)/); return m ? (+(m[1] || 0)) * 3600 + (+m[2]) * 60 + (+m[3]) + (+('0.' + m[4])) : 0; };
+	const out = [];
+	txt.replace(/\r/g, '').split(/\n\n+/).forEach(blk => {
+		const ls = blk.split('\n'), i = ls.findIndex(l => l.includes('-->'));
+		if (i < 0) return;
+		const t = ls[i].split('-->');
+		const text = ls.slice(i + 1).join('\n').replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
+		if (text) out.push({s: toSec(t[0]), e: toSec(t[1]), text});
+	});
+	return out.sort((a, b) => a.s - b.s);
+}
+
+function showSub(pos) {
+	let t = '';
+	if (P.showSub) {
+		const x = pos - P.sdelay;
+		for (const c of subs) { if (c.s > x) break; if (x < c.e) t += (t ? '\n' : '') + c.text; }
+	}
+	if (t !== subTxt) { $('sub').textContent = t; subTxt = t; }
+}
+
+// ------------------------------------------------------------------ main loop
+function tick() {
+	if (!P) return;
+	const v = $('v');
+	const playing = !P.paused && !P.loading && P.eng;
+	const pos = mediaPos();
+	if (P.video) {
+		if (playing && v.paused) v.play().catch(() => {});
+		else if (!playing && !v.paused) v.pause();
+		if (v.readyState > 0) {
+			// The VIDEO is the master clock, the audio follows it. TV browsers cannot make the video chase the audio: they only seek to
+			// the keyframe before the target (up to one GOP ~5 s early), they ignore or choke on playbackRate != 1, and they stall
+			// while buffering. So the video just plays at its natural speed and is never seeked or sped up to catch up; the audio
+			// (Web Audio buffers: cheap to restart at any position) is started at the video's actual position, paused while the
+			// video stalls, and re-joined to the video when it has drifted by more than 0.5 s.
+			const d = v.currentTime - pos, now = Date.now();		// d > 0: video is ahead
+			P.d = d;
+			if (!playing) {
+				if (P.eng && !v.seeking && Math.abs(d) > 0.1 && (P.vTarget === undefined || Math.abs(pos - P.vTarget) > 0.05)) vSeek(pos);		// only if it is really off: every seek restarts the decoder
+			} else {
+				P.vTarget = undefined;
+				if (v.playbackRate !== P.rate) v.playbackRate = P.rate;
+				const advancing = v.currentTime !== P.vLast; P.vLast = v.currentTime;
+				if (P.gate) {		// audio is waiting for the video
+					if (!v.paused && !v.seeking && v.readyState >= 3 && advancing) releaseGate();
+					else if (now - P.gateAt > 5000) { P.videoBad = true; releaseGate(true); }		// the video does not come: play the sound anyway, ignore the video
+				} else if (!P.videoBad && !v.seeking && Math.abs(d) > 0.5) {
+					if (++P.dBad >= 5 && now - P.lastResync > 3000) { P.lastResync = now; P.dBad = 0; gateAudio(); }
+				} else P.dBad = 0;
+			}
+		}
+	}
+	if (P.vRetry && Date.now() - P.lastVErr > 30000) P.vRetry = 0;		// a stable stretch: forget earlier video errors
+	showSub(pos);
+	$('status').textContent = P.loading ? '\u23f3' : (P.paused ? '\u23f8' : '');
+	const now = Date.now();
+	if (now - lastReport >= REPORT_MS) {
+		lastReport = now;
+		send({t: 'st', id: P.id, time: Math.max(0, pos), len: P.dur || (P.video && v.duration) || 0, paused: P.paused, loading: !!(P.loading || P.gate || (P.video && v.seeking))});
+	}
+	if (P.video && playing && now - (P.lastDbg || 0) >= 5000 && Math.abs(P.d) > 0.3) {		// tell the server when the video cannot keep up
+		P.lastDbg = now;
+		const q = v.getVideoPlaybackQuality ? v.getVideoPlaybackQuality() : {};
+		send({t: 'dbg', id: P.id, d: +P.d.toFixed(2), rate: +v.playbackRate.toFixed(2), ready: v.readyState, seeks: P.seekN,
+		      dropped: q.droppedVideoFrames, total: q.totalVideoFrames, size: v.videoWidth + 'x' + v.videoHeight, ua: navigator.userAgent});
+	}
+	if (playing && !P.done) {
+		const dur = P.dur || (P.video && v.duration) || 0;
+		if (P.eng.ended() || (dur && pos >= dur - 0.2)) finish();
+	}
+	if (DEBUG) {
+		const d = $('dbg'); d.style.display = 'block';
+		d.textContent = `pos ${pos.toFixed(2)} eng ${P.eng ? P.eng.type : '-'} mode ${P.mode} rate ${P.rate} semi ${P.semi} vol ${vol}\n` +
+			`video ${P.video ? v.currentTime.toFixed(2) : '-'} drift ${P.video ? (v.currentTime - pos).toFixed(3) : '-'} blend ${JSON.stringify(P.wanted())}`;
+	}
+}
+setInterval(tick, 100);
+
+$('v').addEventListener('waiting', () => { if (P && P.eng && P.video && !P.paused && !P.loading) gateAudio(); });		// buffering: the sound waits too
+
+// a <video> error (network hiccup, aborted range request, decoder reset) is not fatal: reload the video at the current position
+// a couple of times before giving up on the song. The audio keeps playing meanwhile.
+$('v').addEventListener('error', () => {
+	if (!P || !P.video) return;
+	const e = $('v').error || {};
+	send({t: 'log', id: P.id, msg: 'video error code ' + e.code + ' ' + (e.message || '') + ' (retry ' + P.vRetry + ')'});
+	if (P.vRetry >= 3) return fail(new Error('this video cannot be played by the browser (error ' + e.code + ')'));
+	P.vRetry++; P.lastVErr = Date.now();
+	gateAudio();
+	// restart a few seconds BEFORE the current position, not at it: a decode error is often tied to the keyframe that decoding starts
+	// from (a seek there fails again every time), while playing through from an earlier keyframe works. The video then catches up.
+	const v = $('v'), t = Math.max(0, mediaPos() - [3, 6, 10][P.vRetry - 1]), url = P.video;
+	v.src = url; v.load();
+	v.addEventListener('loadedmetadata', () => { if (P && P.video === url) { P.vTarget = undefined; vSeek(t); } }, {once: true});
+});
+
+// hold the audio until the video is really playing, then start it at the video's position (see tick)
+function gateAudio() {
+	if (!P.eng || P.gate || !P.video || P.videoBad) return;
+	P.gate = true; P.gateAt = Date.now();
+	P.eng.pause();
+}
+
+function releaseGate(force) {
+	P.gate = false; P.dBad = 0; P.lastResync = Date.now();
+	if (!P.eng) return;
+	const v = $('v');
+	if (!force) P.eng.seek(v.currentTime + 0.06 - P.adelay);		// +60 ms: the audio starts a little after the request
+	if (!P.paused) P.eng.resume();
+	reportSoon();
+}
+
+function vSeek(t) {
+	P.lastSeek = Date.now(); P.seekN++; P.vTarget = t;
+	$('v').currentTime = t;
+}
+
+function finish() {
+	if (!P || P.done) return;
+	P.done = true;
+	send({t: 'ended', id: P.id});
+	teardown();
+}
+
+function fail(x) {
+	console.error(x);
+	if (!P) return;
+	send({t: 'error', id: P.id, msg: String(x && x.message || x)});
+	$('status').textContent = String(x && x.message || x);
+	setTimeout(teardown, 3000);
+}
+
+function teardown() {
+	if (P && P.eng) P.eng.stop();
+	const v = $('v'); v.pause(); v.removeAttribute('src'); v.load();
+	P = null; subs = []; subTxt = '';
+	$('sub').textContent = '';
+	$('stage').style.display = 'none';
+	$('idle').style.display = 'flex';
+}
+
+// ------------------------------------------------------------------ messages from the server
+async function onLoad(m) {
+	if (P) { if (P.eng) P.eng.stop(); }
+	const v = $('v');
+	P = {id: m.id, file: m.file, video: m.video, mode: m.mode, blend: m.blend, rate: m.rate, semi: m.semi, adelay: m.adelay, sdelay: m.sdelay,
+	     showSub: m.show_sub, paused: !!m.paused, loading: true, done: false, eng: null, hold: m.start || 0, bufs: {}, gate: false, gateAt: 0, dBad: 0, lastResync: 0, vLast: -1, videoBad: false, vRetry: 0, seekN: 0, lastSeek: Date.now(), d: 0, prefetch: m.prefetch || [], tok: 0, preparing: 0, dur: 0,
+	     wanted: P_wanted};
+	subs = []; subTxt = '';
+	setVol(m.vol);
+	$('idle').style.display = 'none';
+	$('stage').style.display = 'block';
+	$('title').style.display = m.video ? 'none' : 'flex';
+	$('title').textContent = m.title.replace(/\.[^.]*$/, '').split('---')[0];
+	v.style.display = m.video ? 'block' : 'none';
+	if (m.video) {
+		v.src = m.video;
+		v.playbackRate = m.rate;
+		v.addEventListener('loadedmetadata', () => { if (P && P.video === m.video) { if (m.start) vSeek(m.start); P.dur = v.duration || P.dur; } }, {once: true});
+	}
+	if (m.sub) fetch(m.sub).then(r => r.ok ? r.text() : '').then(t => { if (P && P.id === m.id) subs = parseVtt(t); }).catch(() => {});
+	await reprepare(true, m.start || 0);
+}
+
+function onSet(m) {
+	if (!P) { if ('vol' in m) setVol(m.vol); return; }
+	if ('vol' in m) setVol(m.vol);
+	if ('show_sub' in m) P.showSub = m.show_sub;
+	if ('sdelay' in m) P.sdelay = m.sdelay;
+	if ('adelay' in m) { const cur = mediaPos(); P.adelay = m.adelay; if (P.eng) P.eng.seek(cur - P.adelay); }
+	if ('blend' in m) {
+		P.blend = m.blend;
+		if (P.eng && P.eng.type === 'buf' && P.mode === 'quality') P.eng.setBlend(P.wanted());
+		else reprepare(false);
+	}
+	if ('rate' in m || 'semi' in m) {
+		if ('rate' in m) P.rate = m.rate;
+		if ('semi' in m) P.semi = m.semi;
+		reprepare(false);
+	}
+}
+
+function onMsg(m) {
+	if (m.c === 'load') onLoad(m).catch(fail);
+	else if (m.c === 'set') onSet(m);
+	else if (m.c === 'mode') { serverMode = m.mode; }		// takes effect from the next song
+	else if (m.c === 'idle') { serverMode = m.mode; showInfo(m.info); if (P) teardown(); else $('idle').style.display = 'flex'; }
+	else if (m.c === 'info') showInfo(m.info);
+	else if (m.c === 'stop') { if (P) { P.done = true; teardown(); } }
+	else if (P && m.c === 'pause') { P.paused = true; if (P.eng) P.eng.pause(); reportSoon(); }
+	else if (P && m.c === 'play') { P.paused = false; if (P.eng && !P.gate) P.eng.resume(); reportSoon(); }
+	else if (P && m.c === 'seek') {
+		P.hold = m.t;
+		if (P.eng && P.video && !P.paused) gateAudio();		// the audio waits for wherever the video lands
+		if (P.eng) P.eng.seek(m.t - P.adelay);
+		if (P.video) vSeek(m.t);
+		reportSoon();
+	}
+}
+
+function connect() {
+	ws = new WebSocket((location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/ws_tv');
+	ws.onopen = () => { retry = 1000; };
+	ws.onmessage = ev => { try { onMsg(JSON.parse(ev.data)); } catch (x) { console.error(x); } };
+	ws.onclose = () => { setTimeout(connect, retry); retry = Math.min(10000, retry * 2); };		// back off while the server is away
+}
+
+// ------------------------------------------------------------------ start (browsers need one user gesture before they play sound)
+function begin() { $('start').style.display = 'none'; connect(); }
+async function unlock() {
+	try { await ctx.resume(); } catch (x) {}
+	try { if (!document.fullscreenElement) await document.documentElement.requestFullscreen(); } catch (x) {}
+	if (ctx.state === 'running') begin();
+}
+if (ctx.state === 'running') begin();
+else {
+	$('start').style.display = 'flex';
+	['click', 'keydown', 'touchend'].forEach(t => $('start').addEventListener(t, unlock));
+	document.addEventListener('keydown', () => { if ($('start').style.display !== 'none') unlock(); });
+}
+// clicking/tapping/pressing OK anywhere toggles fullscreen (the start overlay's own click only starts the player)
+document.addEventListener('click', ev => {
+	if ($('start').style.display !== 'none') return;
+	const d = document, el = d.documentElement;
+	const on = d.fullscreenElement || d.webkitFullscreenElement;
+	try {
+		if (on) (d.exitFullscreen || d.webkitExitFullscreen).call(d);
+		else (el.requestFullscreen || el.webkitRequestFullscreen).call(el);
+	} catch (x) { console.log(x); }
+});
+window.__P = () => P;
+</script>
+</body>
+</html>

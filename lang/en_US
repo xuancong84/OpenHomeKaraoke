@@ -237,3 +237,5 @@ You need to change the security setting in Firefox browser to allow microphone a
 Please open 'about:config' in a new tab and set 'media.getusermedia.insecure.enabled' and 'media.devices.insecure.enabled'.
 Video player
 AUTO uses mpv when installed (live pitch/audio-track changes without restarting playback), otherwise VLC. Takes effect from the next song.
+TV browser audio
+Quality decodes the tracks in the TV browser (vocal/non-vocal blending, but needs more memory and CPU). Light plays one track at a time (for weak TVs). Takes effect from the next song.

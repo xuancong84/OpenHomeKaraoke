@@ -116,7 +116,7 @@ Here is the full list of command line arguments on OSX as an example (may not be
 ```
 usage: app.py [-h] [-u NONROOT_USER] [-p PORT] [-d DOWNLOAD_PATH] [-o OMXPLAYER_PATH] [-y YOUTUBEDL_PATH] [-v VOLUME] [-V] [-nv] [-s SPLASH_DELAY] [-L LANG]
               [-l LOG_LEVEL] [--hide-ip] [--hide-raspiwifi-instructions] [--hide-splash-screen] [--adev ADEV] [--dual-screen] [--high-quality]
-              [--use-omxplayer] [--use-vlc] [--player {auto,mpv,vlc}] [--mpv-path MPV_PATH] [--mpv-extra-args MPV_EXTRA_ARGS] [--vlc-path VLC_PATH] [--vlc-port VLC_PORT] [--logo-path LOGO_PATH] [--show-overlay] [-w] [-c BROWSER_COOKIES]
+              [--use-omxplayer] [--use-vlc] [--player {auto,mpv,vlc,web}] [--web-audio {quality,light}] [--mpv-path MPV_PATH] [--mpv-extra-args MPV_EXTRA_ARGS] [--vlc-path VLC_PATH] [--vlc-port VLC_PORT] [--logo-path LOGO_PATH] [--show-overlay] [-w] [-c BROWSER_COOKIES]
               [--cloud CLOUD_URL] [--admin-password ADMIN_PASSWORD] [--developer-mode]
 
 optional arguments:
@@ -153,10 +153,14 @@ optional arguments:
                         need to configure this in raspi-config: 'Advanced Options > Audio > Force 3.5mm (headphone)'
   --use-vlc             Use VLC Player to play video. Enabled by default. Note: if you want to play audio to the headphone jack on a rpi, see
                         troubleshooting steps in README.md
-  --player {auto,mpv,vlc}
+  --player {auto,mpv,vlc,web}
                         Video player backend (also switchable on the web Info page, applies from the next song). mpv changes pitch, audio track, speed and
                         delays live without restarting the player (no delay, no position drift). auto = mpv if it is installed (not on Windows), else VLC.
+                        web = play in a web browser (see "TV browser player" below), implies --hide-splash-screen.
                         Ignored with --use-omxplayer. (Default: auto)
+  --web-audio {quality,light}
+                        Audio engine of the web player: quality decodes the tracks in the TV browser (vocal/non-vocal blending), light plays one track
+                        at a time, for TVs with a weak processor. Also switchable on the web Info page. (Default: quality)
   --mpv-path MPV_PATH   Full path to mpv (Default: /usr/bin/mpv)
   --mpv-extra-args MPV_EXTRA_ARGS
                         Extra command-line options passed to mpv, e.g. '--vo=gpu --gpu-context=x11egl --hwdec=auto'
@@ -184,6 +188,20 @@ Upon launch, the connected monitor/TV should show a splash screen with the IP of
 If there's a keyboard attached, you can exit OpenHomeKaraoke by pressing "esc". You can toggle fullscreen mode by pressing "f"
 
 Make sure you are connected to the same network/wifi. You can then enter the shown IP or scan the QR code on your smartphone/tablet/computer to open it in a browser. From there you should see the OpenHomeKaraoke web interface. It is hopefully pretty self-explanatory, but if you really need some help:
+
+## TV browser player (no HDMI cable)
+
+If the TV cannot be connected by an HDMI cable, OpenHomeKaraoke can play the songs inside the TV's own web browser:
+
+1. Start it with `python3 app.py --player web` (or choose WEB on the Info page; no local window, mpv or VLC is needed).
+2. Open `http://<ip shown by OpenHomeKaraoke>:<port>/tv` in the TV's browser (HTTPS on port+1 also works) and press OK once, because browsers only play sound after a user action. The page shows the splash screen and QR code between songs, and plays each song in full screen.
+3. Use the web interface on your phone as usual: pause, seek, volume, speed, key change, vocal/non-vocal slider (including blending), audio/subtitle delay and subtitles all control the TV live. If the TV connects or reloads in the middle of a song, it resumes at the current position.
+
+Notes:
+- The browser must be able to play the song file: mp4 (H.264/AAC), webm or mov video, or mp3/m4a/wav/flac audio. Other formats (mkv, avi, CDG karaoke) are skipped with an error. Embedded subtitles (and `.srt`/`.vtt`/`.ass` files next to the song) are converted to WebVTT and drawn by the page.
+- Audio engine, on the Info page or with `--web-audio`: *quality* decodes the tracks in the browser and mixes them into a single track before playing it, so they cannot drift apart; changing the blend re-renders the mix in about a second and cross-fades to it (it needs roughly 100 MB of memory per track plus one for the mix, so it may be too much for an old TV); *light* plays one track at a time, so the vocal slider snaps to the dominant track.
+- Key change resamples the audio and lets the browser time-stretch it back to the original tempo; a key or speed change takes 1-3 seconds to prepare, during which the old sound continues. Changing the blend while the key or speed is changed also takes 1-3 seconds (the mix is re-rendered).
+- Several TVs can open `/tv` at the same time; they all play the same song, and the position shown on the phone is that of the most recently reporting TV.
 
 ## Web UI
 

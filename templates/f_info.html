@@ -390,17 +390,31 @@ select:-moz-focusring {
 </h4>
 <p class="help-normal">{{getString1(195)}}</p>
 
-{% if show_player_option %}
+{% if show_player_option and not web_only %}
 <h4>{{getString1(238)}}
   <span class="select" style="vertical-align:middle; margin: 5px">
     <select id="player-pref">
       <option value="auto" {% if player_pref == 'auto' %}selected{% endif %}>AUTO</option>
       <option value="mpv" {% if player_pref == 'mpv' %}selected{% endif %} {% if not have_mpv %}disabled{% endif %}>MPV</option>
       <option value="vlc" {% if player_pref == 'vlc' %}selected{% endif %} {% if not have_vlc %}disabled{% endif %}>VLC</option>
+      <option value="web" {% if player_pref == 'web' %}selected{% endif %}>WEB (TV browser)</option>
     </select>
   </span>
 </h4>
 <p class="help-normal">{{getString1(239)}}</p>
+
+{% endif %}
+{% if show_player_option %}
+<h4>{{getString1(240)}}
+  <span class="select" style="vertical-align:middle; margin: 5px">
+    <select id="web-audio">
+      <option value="quality" {% if web_audio == 'quality' %}selected{% endif %}>Quality</option>
+      <option value="light" {% if web_audio == 'light' %}selected{% endif %}>Light</option>
+    </select>
+  </span>
+  <a href="/tv" target="_blank" style="font-size:80%">/tv</a>
+</h4>
+<p class="help-normal">{{getString1(241)}}</p>
 
 {% endif %}
 <h4>{{getString1(152)}}</h4>
@@ -500,6 +514,10 @@ $("#use-DNN").change(function(){
   $.get("/set_vocal_mode/" + this.checked, function( data ){
     location.reload(true);
   });
+});
+
+$("#web-audio").change(function(){
+  $.get("/set_web_audio/" + this.value);
 });
 
 $("#player-pref").change(function(){

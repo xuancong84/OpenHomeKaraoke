@@ -15,7 +15,7 @@ import arabic_reshaper
 from bidi.algorithm import get_display
 from unidecode import unidecode
 from flask import request
-from lib import omxclient, vlcclient, mpvclient
+from lib import omxclient, vlcclient, mpvclient, webclient
 from lib.get_platform import *
 from lib.NLP import *
 from lib.wm import get_native_window_id
@@ -58,6 +58,7 @@ class Karaoke:
 	now_playing_slave = ''
 	audio_delay = 0
 	has_video = True
+	full_screen = True
 	has_subtitle = False
 	subtitle_delay = 0
 	play_speed = 1.0
@@ -96,6 +97,8 @@ class Karaoke:
 		self.platform = get_platform()
 		self.vlcclient = None
 		self.mpvclient = None
+		self.webclient = None
+		self.web_only = (self.player_pref == 'web')	# started with --player web: the player choice is hidden in the UI
 		self.player = None
 		self.omxclient = None
 		self.screen = None
@@ -153,6 +156,7 @@ class Karaoke:
 				self.vlcclient = vlcclient.VLCClient(port = self.vlc_port, path = self.vlc_path, qrcode = qr, url = self.url)
 			if self.player_pref != 'vlc' and (os.path.isfile(self.mpv_path) or shutil.which(self.mpv_path)):
 				self.mpvclient = mpvclient.MPVClient(path = self.mpv_path, qrcode = qr, url = self.url, extra_args = self.mpv_extra_args)
+			self.webclient = webclient.WebClient(self.download_path, getattr(self, 'web_audio', 'quality'))
 			self.select_player()
 		else:
 			self.omxclient = omxclient.OMXClient(path = self.omxplayer_path, adev = self.omxplayer_adev,
@@ -628,18 +632,20 @@ class Karaoke:
 	def select_player(self):
 		# Choose the backend for the NEXT song according to the AUTO/MPV/VLC preference; never called mid-song
 		old = self.player
-		if self.player_pref == 'mpv' and self.mpvclient:
+		if self.player_pref == 'web':
+			self.player = self.webclient
+		elif self.player_pref == 'mpv' and self.mpvclient:
 			self.player = self.mpvclient
 		elif self.player_pref == 'vlc' and self.vlcclient:
 			self.player = self.vlcclient
 		else:
-			self.player = self.mpvclient or self.vlcclient
+			self.player = self.mpvclient or self.vlcclient or self.webclient
 		if old is not None and old is not self.player and not old.is_running():
 			old.kill()	# release the idle process of the backend that is no longer used
 		return self.player
 
 	def set_player_pref(self, pref):
-		if pref not in ('auto', 'mpv', 'vlc'):
+		if pref not in ('auto', 'mpv', 'vlc', 'web'):
 			return False
 		self.player_pref = pref
 		if self.player_pref != 'vlc' and self.mpvclient is None and (os.path.isfile(self.mpv_path) or shutil.which(self.mpv_path)):
@@ -651,16 +657,28 @@ class Karaoke:
 
 	@property
 	def is_mpv(self):
-		return self.player is not None and self.player is self.mpvclient
+		# 'modern' backend API (live pitch/track/speed changes, blending): mpv, or the browser player
+		return self.player is not None and self.player in (self.mpvclient, self.webclient)
+
+	@property
+	def is_web(self):
+		return self.player is not None and self.player is self.webclient
 
 	@property
 	def can_transpose(self):
-		return bool(self.use_vlc and (not self.is_mpv or self.mpvclient.can_transpose))
+		return bool(self.use_vlc and (not self.is_mpv or self.player.can_transpose))
+
+	def set_web_audio(self, mode):
+		if mode not in ('quality', 'light'):
+			return False
+		self.web_audio = mode
+		self.webclient.set_audio_mode(mode)
+		return True
 
 	def kill_player(self):
 		if self.use_vlc:
 			logging.debug("Killing old player processes")
-			for c in (self.vlcclient, self.mpvclient):
+			for c in (self.vlcclient, self.mpvclient, self.webclient):
 				if c != None:
 					c.kill()
 		elif self.omxclient != None:
@@ -737,11 +755,13 @@ class Karaoke:
 			'audio_delay': self.audio_delay, 'sub_delay': self.subtitle_delay, 'show_subtitle': self.show_subtitle,
 			'speed': self.play_speed, 'transpose': float(self.now_playing_transpose or 0), 'fullscreen': self.full_screen,
 		}
-		if self.platform != 'osx' and not self.hide_splash_screen:
+		if self.is_web:		# the TV browser prefetches the tracks that can be blended, so that moving the slider is instant
+			opts['prefetch'] = [p for p in (self._slave_path('nonvocal', file_path), self._slave_path('vocal', file_path)) if os.path.isfile(p)]
+		if self.platform != 'osx' and not self.hide_splash_screen and not self.is_web:
 			opts['wid'] = get_native_window_id()	# None => mpv opens its own fullscreen window
 		info = self.player.play_file(file_path, self.volume, opts)
 		self.has_subtitle = info['has_subtitle']
-		self.has_video = info['has_video']
+		self.has_video = info['has_video'] and not self.is_web	# the video is on the TV, the local splash screen stays
 		self.volume = round(info['volume'])
 		if self.normalize_vol:
 			self.media_vol = self.get_mp3_volume(self.now_playing_filename)
@@ -1218,6 +1238,9 @@ class Karaoke:
 		self.running = False
 
 	def handle_run_loop(self):
+		if self.hide_splash_screen:		# no pygame window
+			time.sleep(0.1)
+			return
 		for event in pygame.event.get():
 			if event.type == pygame.QUIT:
 				logging.warn("Window closed: Exiting pikaraoke...")
@@ -1390,7 +1413,7 @@ class Karaoke:
 		# Clean up before quit
 		self.streamer_stop()
 		self.vocal_stop()
-		vplayers = [self.vlcclient, self.mpvclient] if self.use_vlc else [self.omxclient]
+		vplayers = [self.vlcclient, self.mpvclient, self.webclient] if self.use_vlc else [self.omxclient]
 		for vplayer in vplayers:
 			if vplayer is not None: vplayer.stop()
 		self.auto_save_delays()

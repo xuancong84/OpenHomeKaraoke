@@ -75,6 +75,11 @@ def ws_init(sock):
 				if others: ip2websock[key] = others[-1]
 				else: ip2websock.pop(key, None)
 
+@sock.route('/ws_tv')
+def ws_tv(sock):
+	# websocket of a TV browser that plays the songs (see lib/webclient.py and templates/tv.html)
+	K.webclient.handle_ws(sock)
+
 def ws_broadcast(pane, msg):
 	# send msg to every connection currently showing the given pane; drop connections that fail
 	with ws_lock:
@@ -108,6 +113,7 @@ def status_thread():
 			status = nowplaying(False)
 			if not status: continue
 
+			K.webclient.push_info(status.get('up_next'), status.get('next_user'))	# idle screen of the TV browser (websocket push)
 			status_full = json.dumps(status)
 			status.pop('seektrack_value', None)
 			status_str = json.dumps(status)
@@ -770,6 +776,46 @@ def rename():
 	return '', 400
 
 
+@app.route("/tv")
+def tv():
+	return render_template("tv.html", blank_page = True, url = request.url_root)
+
+def _web_file(rel):
+	p = K.webclient.abs(rel)
+	if p is None:
+		abort(404)
+	return p
+
+@app.route("/web/video")
+def web_video():
+	return send_file(_web_file(request.args.get('f', '')), conditional = True)
+
+@app.route("/web/audio")
+def web_audio():
+	# audio of a song/track for the TV browser; p = pitch ratio (1 = as is), see WebClient.audio_file()
+	path = _web_file(request.args.get('f', ''))
+	try:
+		ratio = float(request.args.get('p', 1))
+		out, eff = K.webclient.audio_file(path, ratio)
+	except Exception as e:
+		logging.error("web audio failed: %s" % e)
+		abort(500)
+	resp = send_file(out, conditional = True)
+	resp.headers['X-Pitch-Ratio'] = repr(eff)
+	resp.headers['Access-Control-Expose-Headers'] = 'X-Pitch-Ratio'
+	return resp
+
+@app.route("/web/sub")
+def web_sub():
+	out = K.webclient.subtitle_file(_web_file(request.args.get('f', '')))
+	if not out:
+		abort(404)
+	return send_file(out, mimetype = 'text/vtt', conditional = True)
+
+@app.route("/set_web_audio/<mode>")
+def set_web_audio(mode):
+	return '' if K.set_web_audio(mode) else ('Invalid mode', 400)
+
 @app.route("/splash")
 def splash():
 	return render_template(
@@ -828,6 +874,8 @@ def info():
 		player_pref = K.player_pref,
 		have_mpv = K.mpvclient is not None,
 		have_vlc = K.vlcclient is not None,
+		web_audio = K.web_audio,
+		web_only = K.web_only,
 		show_player_option = K.use_vlc,
 		pikaraoke_version = VERSION,
 		download_path = K.download_path,
@@ -888,6 +936,8 @@ def f_info():
 		player_pref = K.player_pref,
 		have_mpv = K.mpvclient is not None,
 		have_vlc = K.vlcclient is not None,
+		web_audio = K.web_audio,
+		web_only = K.web_only,
 		show_player_option = K.use_vlc,
 		pikaraoke_version = VERSION,
 		download_path = K.download_path,
@@ -1196,10 +1246,18 @@ if __name__ == "__main__":
 	parser.add_argument(
 		"--player",
 		dest = "player_pref",
-		choices = ['auto', 'mpv', 'vlc'],
+		choices = ['auto', 'mpv', 'vlc', 'web'],
 		default = 'auto',
 		help = "Video player backend. mpv changes pitch/audio track/speed live without restarting the player (no delay, no position drift). "
-		       "auto = mpv if it is installed (not on Windows), else VLC. Ignored when --use-omxplayer. (Default: auto)",
+		       "auto = mpv if it is installed (not on Windows), else VLC. web = play in a web browser (e.g. a TV browser, open http://<this host>:<port>/tv) "
+		       "when no HDMI cable can be connected; implies --hide-splash-screen. Ignored when --use-omxplayer. (Default: auto)",
+	)
+	parser.add_argument(
+		"--web-audio",
+		choices = ['quality', 'light'],
+		default = 'quality',
+		help = "Audio engine of the web player (--player web): quality = tracks are decoded in the TV browser (vocal/non-vocal blending), "
+		       "light = one track at a time, for TVs with a weak processor. (Default: quality)",
 	)
 	parser.add_argument(
 		"--mpv-path",
@@ -1304,6 +1362,8 @@ if __name__ == "__main__":
 	have_mpv = os.path.isfile(args.mpv_path) or bool(shutil.which(args.mpv_path))
 	if args.player_pref == 'auto' and platform == 'windows':
 		args.player_pref = 'vlc' if have_vlc else 'auto'	# mpv IPC over Windows named pipes is untested, only use it when requested
+	if args.player_pref == 'web':
+		args.hide_splash_screen = True		# the screen is the TV browser, there is no local window
 	if args.use_vlc:
 		if args.player_pref == 'mpv' and not have_mpv:
 			print("mpv not found: " + args.mpv_path + ", falling back to VLC")
@@ -1311,7 +1371,7 @@ if __name__ == "__main__":
 		if args.player_pref == 'vlc' and not have_vlc:
 			print(getString(45) + args.vlc_path)
 			sys.exit(1)
-		if not have_vlc and not have_mpv:
+		if not have_vlc and not have_mpv and args.player_pref != 'web':
 			print(getString(45) + args.vlc_path)
 			sys.exit(1)
 	if platform == "raspberry_pi" and not args.use_vlc and not os.path.isfile(args.omxplayer_path):
