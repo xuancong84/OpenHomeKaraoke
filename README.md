@@ -1,10 +1,12 @@
 # OpenHomeKaraoke 【开源之家卡啦OK】 (The World's best open-source Home Karaoke system)
 
-This is the world's best open-source YouTube-based Home Karaoke system up to today (2024.4), originally named as PiKaraoke, forked from @vicwomg's repo (thanks to https://github.com/vicwomg/pikaraoke/) and thoroughly revamped and incorporated @tsurumeso's DNN-based (deep neural network) vocal splitter (thanks to https://github.com/tsurumeso/vocal-remover). OpenHomeKaraoke is a "KTV"-style Karaoke song search, download, and queueing system. It runs on your PC or Raspberry Pi, with screen projected to your TV either via an HDMI cable, or screen sharing, or using TV's web-browser (backend KTV player is screen-captured and streamed to HTTP), and shows a QR code for computers and smartphones to connect to a web interface. From there, multiple users can seamlessly search your local track library, queue up songs, add an endless selection of new Karaoke tracks from YouTube, and more. Compared to its former (https://github.com/xuancong84/pikaraoke.git), OpenHomeKaraoke uses web-sockets to communicate so as to save network bandwidth and it supports speech recognition. OpenHomeKaraoke Works on Linux, Windows, Raspberry Pi, and Mac OS!
+This is the world's best open-source YouTube-based Home Karaoke system up to today (2027.1), originally named as PiKaraoke, forked from @vicwomg's repo (thanks to https://github.com/vicwomg/pikaraoke/) and thoroughly revamped and incorporated @tsurumeso's DNN-based (deep neural network) vocal splitter (thanks to https://github.com/tsurumeso/vocal-remover). OpenHomeKaraoke is a "KTV"-style Karaoke song search, download, and queueing system. It runs on your PC or Raspberry Pi, with screen projected to your TV either via an HDMI cable or TV's web-browser, and shows a QR code for computers and smartphones to connect to a web interface. From there, multiple users can seamlessly search your local track library, queue up songs, add an endless selection of new Karaoke tracks from YouTube, and more. Compared to its former (https://github.com/xuancong84/pikaraoke.git), OpenHomeKaraoke uses web-sockets to communicate so as to save network bandwidth and it supports speech recognition. OpenHomeKaraoke Works on Linux, Windows, Raspberry Pi, and Mac OS!
 See a demo on YouTube: [![Img alt text](https://img.youtube.com/vi/kmQax0EhAxE/0.jpg)](https://www.youtube.com/watch?v=kmQax0EhAxE)
 
 ## Key Features
 - DNN-based (Deep Neural Network) vocal splitter (need PyTorch, preferably with GPU support), you can choose to play instrumental, vocal or both
+- Vocal/instrument track interpolation
+- Support both HDMI or network connection (web player) between server backend and KTV screen
 - Add/queue songs and search for songs by voice recognition (it uses OpenAI's Whisper multi-lingual speech recognition model)
 - Search for songs on YouTube and download new songs from YouTube and many other video websites such as Youku, Bilibili, etc. (can use browser cookies to download as if logged in)- Playing instrumental sound by the traditional stereo track subtraction method (disable DNN in Advanced Control Options)
 - Web interface (can be opened on smartphone browser) for multiple users to queue tracks
@@ -14,7 +16,6 @@ See a demo on YouTube: [![Img alt text](https://img.youtube.com/vi/kmQax0EhAxE/0
 - Queue management, support dragging of a song to any position in the queue
 - Key Change / Pitch shifting
 - Tempo Change / Playback speed adjustment
-- Vocal/instrument track interpolation
 - Volume normalization (all songs will sound equally loud)
 - Lock down features with admin mode
 - Seek to play position (you can practice singing a specific sentence over and over again)

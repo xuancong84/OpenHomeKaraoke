@@ -1,4 +1,4 @@
-Română
+română
 Parolă de administrator incorectă!
 Deconectat din modul admin!
 S-au adăugat %s piese aleatorii
@@ -25,10 +25,10 @@ Eroare la redenumirea fișierului: „%s” în „%s”. Numele fișierului exi
 Fișier redenumit: „%s” în „%s”
 Eroare: Nu s-au specificat parametri pentru numele fișierului!
 Necunoscut
-Alergare
-Oprit
- (doar CPU)
- (GPU activat)
+Alergarea
+oprit
+(doar CPU)
+(GPU activat)
 Se actualizează youtube-dl! Ar trebui să dureze un minut sau două...
 Nu aveți permisiunea de a actualiza youtube-dl
 Nu aveți permisiunea de a închide
@@ -45,15 +45,15 @@ Calea Youtube-dl nu a fost găsită și pip nu a reușit să o instaleze!
 Calea VLC nu a fost găsită!
 Calea omxplayer nu a fost găsită!
 Se creează calea de descărcare:
-Wifi/Rețea nu este conectată. Se inchide in 10 secunde...
+Wifi/Rețea nu este conectată. Se închide în 10 secunde...
 Pentru a selecta melodii, scanați QR sau conectați-vă la
 Pentru afișajul TV, conectați-vă la
-Apăsați F pentru a comuta la ecranul complet
+Apăsați F pentru a comuta la ecran complet
 Apăsați ESC pentru a părăsi OpenHomeKaraoke
 Modul de configurare RaspiWifiConfig a fost detectat!
 Conectați un alt dispozitiv/smartphone la AP-ul Wifi: „%s”
 Apoi îndreptați browserul către: „%s://%s%s” și urmați instrucțiunile.
-Urmeaza:
+Mai departe:
 Adăugat de:
 Acum se joacă:
 Modul de administrare este acordat!
@@ -62,9 +62,9 @@ Scăderea întârzierii subtitrării vă va oferi mai mult timp pentru a citi ve
 Un semiton este cunoscut și sub denumirea de jumătate de pas. Este cel mai mic interval folosit în muzica clasică occidentală, egal cu o doisprezecea parte de octavă sau jumătate de ton.
 Divizorul vocal bazat pe DNN este activat. OpenHomeKaraoke folosește PyTorch (de la Facebook) pentru a rula o rețea neuronală profundă pentru a împărți sunetul instrumental și vocal în fiecare piesă, dând naștere unui sunet stereo.
 Controlul jucătorului
-Muzică
-Amestecat
-Voce
+Muzica
+Mixt
+Vocea
 Schimbați cheia
 Nu se joacă nimic acum.
 Nicio melodie nu este la coadă.
@@ -73,13 +73,13 @@ Acest cântec nu este adăugat de tine. Sigur vrei să sări peste această pies
 Controlul jucătorului
 Acum se joacă
 Următorul cântec
-Încearcă să:
+Căutați să:
 Întârziere audio (sec)
 Întârziere subtitrare (sec)
 Reporniți melodia
 Redare/Pauză
 Omite cântecul curent
-Volum scăzut
+Reducerea volumului
 Setați volumul
 Creșterea volumului
 Reduceți întârzierea subtitrarilor
@@ -88,14 +88,14 @@ Creșteți întârzierea subtitrarilor
 Reduceți întârzierea audio
 Setați întârzierea audio
 Creșteți întârzierea audio
- semitonuri
-Te rog scrieti numele. Aceasta va apărea lângă melodiile pe care le puneți la coadă de pe acest dispozitiv.
+semitonuri
+Vă rugăm să introduceți numele dvs. Aceasta va apărea lângă melodiile pe care le puneți în coadă de pe acest dispozitiv.
 Cântec adăugat la coadă:
 Cântec deja în coadă:
-Sortati dupa data
+Sortați după dată
 Sortați după alfabetic
 Adăugați „%s” la coadă
-Naviga
+Răsfoiește
 Sortat după „Dată”
 Sortate după „Alfabetic”
 cântece
@@ -107,16 +107,16 @@ Deplasați-vă în jos la coadă
 Sigur doriți să ștergeți din coadă
 Sigur doriți să goliți TOATE coada?
 Adăugați 3 melodii aleatorii
-Curata tot
+Ștergeți totul
 Coada este goală
-Coadă
-Șterge
+coadă
+Ștergeți
 Cântece disponibile în biblioteca locală
 Cântec adăugat la coadă:
 Melodia este deja în coadă:
 Căutați / Adăugați nou
-Căutare
-Coadă
+Caută
+coadă
 Căutați numai meciuri Karaoke
 Avansat
 Tastați o melodie (titlu/artist) pentru a căuta melodiile disponibile și faceți clic pe „Coda de așteptare” pentru a o adăuga în coadă.
@@ -124,22 +124,22 @@ Dacă melodia nu apare în meniul drop-down „Cântece disponibile”, faceți 
 Descărcare directă URL YouTube:
 Adăugați la coadă după descărcare
 Includeți subtitrări
-Descarca
+Descărcați
 Caut pe YouTube
-cauta rezultate pentru
+Rezultatele căutării pentru
 Faceți clic pe meniul drop-down pentru a afișa mai multe rezultate
-Legătură:
+Link:
 Cântece disponibile
-Doriți să schimbați numele afișat al persoanei care utilizează acest dispozitiv? Aceasta va apărea lângă melodiile din coadă. Actual:
+Doriți să schimbați numele afișat al persoanei care utilizează acest dispozitiv? Aceasta va apărea lângă melodiile din coadă. curent:
 Utilizator curent
 Setări
 OpenHomeKaraoke
-Esti sigur ca vrei sa renunti?
+Ești sigur că vrei să renunți?
 Ești sigur că vrei să închizi?
 Sigur doriți să reporniți?
 Sigur doriți să actualizați Youtube-dl chiar acum? Descărcările curente și în așteptare pot eșua.
 Sigur doriți să extindeți sistemul de fișiere? Acest lucru va reporni raspberry pi.
-informație
+Informații
 Cod QR URL la îndemână pentru a le partaja unui prieten:
 OS
 Utilizarea discului
@@ -167,19 +167,19 @@ Actualizări
 Dacă descărcările sau căutările nu mai funcționează, probabil că actualizarea youtube-dl va rezolva problema. Versiunea curentă instalată este:
 Actualizați youtube-dl
 Acest link de actualizare de mai sus poate eșua dacă nu aveți permisiunile corespunzătoare pentru fișiere. Verificați jurnalul OpenHomeKaraoke pentru erori.
-Închide
+Închidere
 Nu trageți doar de ștecher! Închideți întotdeauna serverul în mod corespunzător pentru a evita coruperea datelor.
 Părăsiți OpenHomeKaraoke
-Sistem de repornire
+Reporniți sistemul
 Sistem de oprire
-Alte
+Altele
 Extindeți sistemul de fișiere Raspberry Pi
 Dacă tocmai ați instalat imaginea pre-construită OpenHomeKaraoke pi și cardul SD este mai mare de 4 GB, este posibil să doriți să extindeți sistemul de fișiere pentru a utiliza spațiul rămas. Trebuie să faci asta o singură dată. Aceasta va reporni sistemul.
-Dezactivați modul de administrare
+Dezactivează modul admin
 Activați modul de administrare
 deconectați-vă
-log in
-Informatie de sistem
+conectați-vă
+Informații de sistem
 Acasă
 Schimbați limba
 Vă rugăm să alegeți limba
@@ -187,7 +187,7 @@ Limbajul sistemului
 Limba actuală a sistemului:
 Acest lucru schimbă limba sistemului de backend OpenHomeKaraoke care este afișat pe ecranul televizorului; în plus, fiecare utilizator care se conectează își poate schimba și limba respectivă a interfeței de utilizare Web în butonul glob din meniul din dreapta sus.
 Descărcarea a fost finalizată cu succes!
-Descarcare esuata!
+Descărcarea a eșuat!
 Cântec adăugat la coadă!
 Nu s-a putut pune în coadă melodia!
 Informații de sistem și setări
@@ -203,7 +203,7 @@ Faceți clic pentru a seta viteza de redare
 Faceți clic pentru a reseta cheia/pitch-ul
 Resetare cheie
 Resetați viteza
-Calitate superioară
+Înaltă calitate
 Adăugați melodia în coada de cântări după ce descărcarea s-a terminat
 Descărcați subtitrări (numai încorporate) în toate limbile, dacă sunt disponibile
 Descărcarea videoclipurilor de înaltă calitate poate dura foarte mult timp
@@ -221,11 +221,33 @@ Eroare de parametru de solicitare!
 Tăiați cântecul:
 Reglați volumul melodiei:
 Ora de începere:
-Sfârșitul timpului:
-Volumul original (dB):
+Ora de încheiere:
+Volumul original (dBFS):
 Nu se poate găsi nicio melodie care să se potrivească cu „%s”.
 S-a adăugat „%s” în coadă.
 Vă rugăm să alegeți cântecele de adăugat:
-ANULA
+UNDO
 Închide
-Adăuga
+Adăugați
+Durata videoclipului:
+Căutați o melodie rostindu-i titlul
+Utilizați browserul Chrome care acceptă semnalul tratare-insecure-origin-as-secure, doriți să adăugați adresa URL curentă în el?
+Copiați „chrome://flags/#unsafely-treat-insecure-origin-as-secure” în clipboard și inserați-l într-o filă nouă.
+Trebuie să modificați setarea de securitate în browserul Firefox pentru a permite accesul la microfon pe site-ul web HTTP, doriți să continuați?
+Deschideți „about:config” într-o filă nouă și setați „media.getusermedia.insecure.enabled” și „media.devices.insecure.enabled”.
+Browser KTV player
+AUTO folosește mpv atunci când este instalat (schimbarea pitch-ului/schimbarea pistei audio fără a reporni playerul), în caz contrar VLC. WEB închide playerul GUI KTV și îl găzduiește pe o pagină web. Are efect de la următoarea melodie.
+Audio browser TV
+Quality decodifică melodiile în browserul televizorului și combină melodiile vocale/non-vocale (necesită mai multă memorie și CPU). Light redă câte o piesă la un moment dat (pentru televizoare slabe). Are efect de la următoarea melodie.
+Comutați la playerul browser TV
+Deschideți această adresă în browserul web al televizorului:
+Lansați-l și într-un browser pe aparatul de karaoke acum? (Fereastra playerului local va fi închisă în orice caz.)
+Da
+Nu
+Anulează
+Resetați la 0
+AUTO
+WEB (browser TV)
+Calitate
+Lumină
+Arată toate melodiile

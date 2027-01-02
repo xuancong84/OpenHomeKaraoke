@@ -8,7 +8,7 @@ Tnaddaf il-kju!
 Oġġett imċaqlaq b'suċċess fil-kju:
 Żball meta ċaqlaq l-oġġett fil-kju:
 Niżżel fil-kju:
-Żball waqt li tiċċaqlaq 'l isfel fil-kju:
+Żball meta nimxu 'l isfel fil-kju:
 Tċaqlaq fil-kju:
 Żball meta titla' fil-kju:
 Imħassar mill-kju:
@@ -27,8 +27,8 @@ Fajl b'isem ġdid: '%s' għal '%s'
 Mhux magħruf
 Running
 Waqqaf
- (CPU biss)
- (GPU attivata)
+(CPU biss)
+(GPU attivata)
 Naġġorna youtube-dl! Għandu jieħu minuta jew tnejn...
 M'għandekx permess biex taġġorna youtube-dl
 M'għandekx permess biex tagħlaq
@@ -41,12 +41,12 @@ M'għandekx permess biex Reboot
 Tespandi sistema ta 'fajls u sistema ta' rebooting issa!
 Ma tistax tespandi fs fuq apparati mhux lampun pi!
 M'għandekx permess biex tibdel id-daqs tas-sistema tal-fajls
-Youtube-dl mogħdija ma nstabx u pip naqas milli jinstallah!
+Youtube-dl path ma nstabx u pip naqas milli jinstallah!
 It-triq tal-VLC ma nstabx!
 mogħdija omxplayer ma nstabx!
 Il-ħolqien tal-mogħdija tat-tniżżil:
 Wifi/Netwerk mhux konness. Jingħalqu f'10s...
-Għall-għażla tal-kanzunetti, skennja QR jew qabbad ma '
+Għall-għażla tal-kanzunetti, skennja QR jew qabbad
 Għall-wiri tat-TV, qabbad ma '
 Agħfas F biex taqleb l-iskrin sħiħ
 Agħfas ESC biex tieqaf OpenHomeKaraoke
@@ -58,7 +58,7 @@ Miżjud minn:
 Issa qed tilgħab:
 Mod ta' amministrazzjoni mogħtija!
 Iż-żieda tad-dewmien tal-awdjo tagħtik aktar ħin biex taqra l-lirika qabel tkanta s-sentenza li jmiss.
-It-tnaqqis tad-dewmien tas-sottotitoli jagħtik aktar ħin biex taqra l-lirika qabel tkanta s-sentenza li jmiss.
+It-tnaqqis tad-dewmien tas-sottotitli jagħtik aktar ħin biex taqra l-lirika qabel tkanta s-sentenza li jmiss.
 Semitone huwa magħruf ukoll bħala nofs pass. Huwa l-iżgħar intervall użat fil-mużika klassika tal-Punent, ugwali għal tnax ta' ottava jew nofs ton.
 Splitter vokali bbażat fuq DNN huwa attivat. OpenHomeKaraoke juża PyTorch (minn Facebook) biex imexxi netwerk newrali profond biex jaqsam il-ħoss strumentali u vokali f'kull track li jagħti lok għal ħoss stereo.
 Kontroll tal-Plejer
@@ -88,8 +88,8 @@ Issettja Dewmien tas-Subtitolu
 Naqqas id-Dewmien tal-Awdjo
 Issettja Dewmien Awdjo
 Żid Dewmien tal-Awdjo
- semitoni
-Jekk jogħġbok daħħal ismek. Dan se jidher ħdejn il-kanzunetti li inti fil-kju minn dan l-apparat.
+semitoni
+Jekk jogħġbok daħħal ismek. Dan se jidher ħdejn il-kanzunetti inti fil-kju minn dan l-apparat.
 Kanzunetta miżjuda mal-kju:
 Kanzunetta diġà fil-kju:
 Issortja skond id-Data
@@ -107,7 +107,7 @@ Nimxu 'l isfel fil-kju
 Int żgur li trid tħassar mill-kju
 Int żgur li trid tneħħi l-kju KOLLU?
 Żid 3 kanzunetti każwali
-Żbarazza kollox
+Ċara kollox
 Il-kju huwa vojt
 Kju
 Ħassar
@@ -120,7 +120,7 @@ Kju
 Fittex logħbiet tal-karaoke biss
 Avvanzat
 Ittajpja kanzunetta (titlu/artist) biex tfittex il-kanzunetti disponibbli u kklikkja 'Kju' biex iżżidha mal-kju.
-Jekk il-kanzunetta ma tidhirx fil-dropdown "Kanzunetti Disponibbli", ikklikkja 'Fittex' biex issibha fuq Youtube.
+Jekk il-kanzunetta ma tidhirx fid-dropdown "Kanzunetti Disponibbli", ikklikkja 'Fittex' biex issibha fuq Youtube.
 Niżżel dirett YouTube URL:
 Żid mal-kju wara t-tniżżil
 Inkludi sottotitli
@@ -166,8 +166,8 @@ Għandek bżonn tagħmel dan biss jekk ikkupjajt manwalment fajls fid-direttorju
 Aġġornamenti
 Jekk it-tniżżil jew it-tfittxijiet ma baqgħux jaħdmu, l-aġġornament ta' youtube-dl probabbilment se jirranġaha. Il-verżjoni installata attwali hija:
 Aġġorna youtube-dl
-Din il-link għall-aġġornament ta' hawn fuq tista' tfalli jekk ma jkollokx permessi xierqa għall-fajls. Iċċekkja l-log OpenHomeKaraoke għal żbalji.
-Għalaq
+Din il-link tal-aġġornament ta' hawn fuq tista' tfalli jekk ma jkollokx permessi xierqa għall-fajls. Iċċekkja l-log OpenHomeKaraoke għal żbalji.
+Tfigħ
 Tiġbedx il-plagg biss! Dejjem agħlaq is-server tiegħek sew biex tevita l-korruzzjoni tad-dejta.
 Nieqaf OpenHomeKaraoke
 Reboot Sistema
@@ -177,8 +177,8 @@ Jespandu s-sistema tal-fajls Raspberry Pi
 Jekk għadek kif installajt l-immaġni OpenHomeKaraoke pi mibnija minn qabel u l-karta SD tiegħek hija akbar minn 4GB, tista 'tixtieq tespandi s-sistema tal-fajls biex tutilizza l-ispazju li jifdal. Għandek bżonn tagħmel dan darba biss. Dan jerġa 'jibda s-sistema.
 Iddiżattiva l-mod ta' amministrazzjoni
 Ippermetti l-mod ta' amministrazzjoni
-Oħroġ
-Idħol
+log out
+idħol
 Informazzjoni tas-Sistema
 Dar
 Bidla Lingwa
@@ -203,7 +203,7 @@ Ikklikkja biex tissettja l-veloċità tad-daqq
 Ikklikkja biex tirrisettja ċ-ċavetta/pitch
 Irrisettja Ċavetta
 Irrisettja Veloċità
-Kwalita għolja
+Kwalità Għolja
 Żid il-kanzunetta fil-kju tal-kant wara li tkun intemmet it-tniżżil
 Niżżel is-sottotitli (inkorporati biss) fil-lingwi kollha jekk disponibbli
 It-tniżżil ta' vidjows ta' kwalità għolja jista' jieħu ħafna żmien
@@ -222,10 +222,32 @@ Ittrimmja l-kanzunetta:
 Aġġusta l-volum tal-kanzunetta:
 Ħin tal-bidu:
 Ħin tat-tmiem:
-Volum oriġinali (dB):
+Volum Oriġinali (dBFS):
 Ma tistax issib xi kanzunetta li taqbel ma' "%s".
-"%s" miżjud fil-kju.
-Jekk jogħġbok agħżel il-kanzunetta(i) li trid iżżid:
+Miżjud "%s" fil-kju.
+Jekk jogħġbok agħżel il-kanzunetta/i li żżid:
 ĦALLA
 Agħlaq
 Żid
+Tul tal-vidjo:
+Fittex kanzunetta billi tkellem it-titlu tagħha
+Qed tuża Chrome browser li jappoġġja trade-insecure-origin-as-secure flag, trid iżżid il-URL attwali fih?
+Jekk jogħġbok ikkupja 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' fil-clipboard u waħħalha f'tab ġdida.
+Għandek bżonn tibdel is-setting tas-sigurtà fil-browser Firefox biex tippermetti aċċess għall-mikrofonu fil-websajt HTTP, trid tipproċedi?
+Jekk jogħġbok iftaħ 'about:config' f'tab ġdida u ssettja 'media.getusermedia.insecure.enabled' u 'media.devices.insecure.enabled'.
+Browser KTV player
+AUTO juża mpv meta installat (pitch-shift/audio-track change mingħajr ma jerġa' jibda l-plejer), inkella VLC. WEB jagħlaq GUI KTV player u jospitah fuq paġna web. Tieħu effett mill-kanzunetta li jmiss.
+Awdjo tal-brawżer tat-TV
+Il-kwalità tiddekodifika l-binarji fil-brawżer tat-TV u tgħaqqad binarji vokali/mhux vokali (jeħtieġ aktar memorja u CPU). Dawl jilgħab binarju wieħed kull darba (għal televiżjonijiet dgħajfa). Tieħu effett mill-kanzunetta li jmiss.
+Aqleb għall-plejer tal-brawżer tat-TV
+Iftaħ dan l-indirizz fil-web browser tat-TV:
+Tniediha wkoll fil-browser fuq il-magna tal-karaoke issa? (It-tieqa tal-plejer lokali tingħalaq jew il-mod.)
+Iva
+Nru
+Ikkanċella
+Irrisettja għal 0
+AUTO
+WEB (browser tat-TV)
+Kwalità
+Dawl
+Uri l-kanzunetti kollha

@@ -25,10 +25,10 @@ Błąd podczas zmiany nazwy pliku: „%s” na „%s”. Nazwa pliku już istnie
 Zmieniono nazwę pliku: „%s” na „%s”
 Błąd: nie określono parametrów nazwy pliku!
 Nieznany
-Działanie
+Bieganie
 Zatrzymany
- (tylko procesor)
- (Włączona karta graficzna)
+(tylko procesor)
+(Włączona karta graficzna)
 Aktualizacja youtube-dl! Powinno zająć minutę lub dwie...
 Nie masz uprawnień do aktualizacji youtube-dl
 Nie masz pozwolenia na zamknięcie
@@ -53,7 +53,7 @@ Naciśnij ESC, aby wyjść z OpenHomeKaraoke
 Wykryto tryb konfiguracji RaspiWifiConfig!
 Podłącz inne urządzenie/smartfon do punktu dostępowego Wi-Fi: „%s”
 Następnie wskaż przeglądarkę na: „%s://%s%s” i postępuj zgodnie z instrukcjami.
-W przyszłym:
+Dalej:
 Dodane przez:
 Teraz odtwarzane:
 Tryb administratora przyznany!
@@ -63,7 +63,7 @@ Półton jest również nazywany półtonem. Jest to najmniejszy interwał używ
 Rozdzielacz wokalu oparty na DNN jest włączony. OpenHomeKaraoke wykorzystuje PyTorch (z Facebooka) do uruchomienia głębokiej sieci neuronowej w celu rozdzielenia dźwięku instrumentalnego i wokalnego w każdej ścieżce, tworząc dźwięk stereo.
 Kontrola gracza
 Muzyka
-Mieszany
+Mieszane
 Głos
 Zmień klucz
 Nic nie gra w tej chwili.
@@ -73,13 +73,13 @@ Ta piosenka nie została dodana przez Ciebie. Czy na pewno chcesz pominąć ten 
 Kontrola gracza
 Teraz odtwarzane
 Następna piosenka
-Dążyć do:
+Szukaj:
 Opóźnienie dźwięku (s)
 Opóźnienie napisów (s)
 Uruchom ponownie utwór
 Odtwórz/Wstrzymaj
 Pomiń bieżący utwór
-Ściszanie
+Zmniejsz głośność
 Ustaw głośność
 Zwiększ głośność
 Zmniejsz opóźnienie napisów
@@ -88,14 +88,14 @@ Zwiększ opóźnienie napisów
 Zmniejsz opóźnienie dźwięku
 Ustaw opóźnienie dźwięku
 Zwiększ opóźnienie dźwięku
- półtony
-Proszę wpisać swoje imię. Pojawi się obok utworów, które umieścisz w kolejce na tym urządzeniu.
+półtony
+Proszę wpisać swoje imię i nazwisko. Pojawi się obok utworów, które umieścisz w kolejce na tym urządzeniu.
 Utwór dodany do kolejki:
 Piosenka już w kolejce:
-Sortowanie według daty
+Sortuj według daty
 Sortuj alfabetycznie
 Dodaj '%s' do kolejki
-Przeglądać
+Przeglądaj
 Posortowane według „Daty”
 Posortowane według „Alfabetycznego”
 piosenki
@@ -110,7 +110,7 @@ Dodaj 3 losowe utwory
 Wyczyść wszystko
 Kolejka jest pusta
 Kolejka
-Usuwać
+Usuń
 Dostępne utwory w lokalnej bibliotece
 Dodano utwór do kolejki:
 Piosenka jest już w kolejce:
@@ -118,20 +118,20 @@ Wyszukaj / Dodaj nowy
 Szukaj
 Kolejka
 Wyszukaj tylko mecze karaoke
-Zaawansowany
+Zaawansowane
 Wpisz utwór (tytuł/wykonawcę), aby wyszukać dostępne utwory i kliknij „Kolejka”, aby dodać go do kolejki.
 Jeśli utwór nie pojawia się na liście „Dostępne utwory”, kliknij „Wyszukaj”, aby znaleźć go w serwisie YouTube.
 Bezpośredni adres URL YouTube do pobrania:
 Dodaj do kolejki po pobraniu
 Dołącz napisy
-Pobierać
+Pobierz
 Wyszukiwanie w YouTube
 Wyniki wyszukiwania dla
 Kliknij menu rozwijane, aby wyświetlić więcej wyników
-Połączyć:
+Link:
 Dostępne utwory
-Czy chcesz zmienić wyświetlaną nazwę osoby korzystającej z tego urządzenia? Pojawi się obok utworów znajdujących się w kolejce. Aktualny:
-Aktualny użytkownik
+Czy chcesz zmienić wyświetlaną nazwę osoby korzystającej z tego urządzenia? Pojawi się obok utworów znajdujących się w kolejce. Aktualne:
+Bieżący użytkownik
 Ustawienia
 OtwórzHomeKaraoke
 Czy na pewno chcesz zrezygnować?
@@ -139,12 +139,12 @@ Czy na pewno chcesz zamknąć?
 Czy na pewno chcesz uruchomić ponownie?
 Czy na pewno chcesz teraz zaktualizować Youtube-dl? Bieżące i oczekujące pobieranie może zakończyć się niepowodzeniem.
 Czy na pewno chcesz rozszerzyć system plików? Spowoduje to ponowne uruchomienie Raspberry Pi.
-Informacja
+Informacje
 Przydatny kod QR URL do udostępnienia znajomym:
 system operacyjny
 Użycie dysku
 Pamięć
-Zrzut ekranu
+Przechwytywanie ekranu
 Rozdzielacz wokalny
 Wersja Youtube-dl (yt-dlp).
 Wersja OpenHomeKaraoke
@@ -152,7 +152,7 @@ Zaawansowane opcje sterowania
 Tryb rozdzielacza wokalu:
 Użyj L-R/L+R
 Skorzystaj z DNN
-Standardowy dźwięk MTV ma dwa kanały stereo (L i R) zakodowane w taki sposób, że: L-R to ścieżka instrumentu, L+R to ścieżka wokalu. Zatem po prostu odejmując lub dodając dwa kanały stereo, możemy uzyskać ścieżkę instrumentalną i wokalną w dźwięku monofonicznym. Wbudowany w OpenHomeKaraoke rozdzielacz wokalu oparty na DNN (głębokiej sieci neuronowej) wykorzystuje algorytm AI do niezależnego dzielenia dźwięku instrumentalnego i wokalnego w każdej ścieżce stereo, co daje stereofoniczne ścieżki instrumentalne i wokalne.
+Standardowy dźwięk MTV ma dwa kanały stereo (L i R) zakodowane w taki sposób, że: L-R to ścieżka instrumentu, L+R to ścieżka wokalna. Zatem po prostu odejmując lub dodając dwa kanały stereo, możemy uzyskać ścieżkę instrumentalną i wokalną w dźwięku monofonicznym. Wbudowany w OpenHomeKaraoke rozdzielacz wokalu oparty na DNN (głębokiej sieci neuronowej) wykorzystuje algorytm AI do niezależnego dzielenia dźwięku instrumentalnego i wokalnego w każdej ścieżce stereo, co daje stereofoniczne ścieżki instrumentalne i wokalne.
 Zatrzymaj Splittera
 Uruchom ponownie Splitter
 Rozdzielacz wokalu (obsługujący zarówno odejmowanie oparte na DNN, jak i stereo) działa jako oddzielny proces w tle, generując plik audio instrumentalny/wokalny dla każdego utworu.
@@ -167,19 +167,19 @@ Aktualizacje
 Jeśli pobieranie lub wyszukiwanie przestanie działać, aktualizacja youtube-dl prawdopodobnie to naprawi. Aktualnie zainstalowana wersja to:
 Zaktualizuj youtube-dl
 Powyższy link do aktualizacji może się nie powieść, jeśli nie masz odpowiednich uprawnień do plików. Sprawdź dziennik OpenHomeKaraoke pod kątem błędów.
-Zamknięcie
+Wyłączenie
 Nie tylko wyciągaj wtyczkę! Zawsze prawidłowo zamykaj serwer, aby uniknąć uszkodzenia danych.
 Zakończ OpenHomeKaraoke
 Uruchom ponownie system
 System wyłączania
-Inny
+Inne
 Rozwiń system plików Raspberry Pi
 Jeśli właśnie zainstalowałeś gotowy obraz pi OpenHomeKaraoke, a Twoja karta SD jest większa niż 4 GB, możesz rozszerzyć system plików, aby wykorzystać pozostałe miejsce. Wystarczy to zrobić tylko raz. Spowoduje to ponowne uruchomienie systemu.
 Wyłącz tryb administratora
 Włącz tryb administratora
-Wyloguj
-Zaloguj sie
-Informacja o systemie
+wyloguj się
+zaloguj się
+Informacje o systemie
 Dom
 Zmień język
 Proszę wybrać język
@@ -187,7 +187,7 @@ Język systemu
 Aktualny język systemu:
 Spowoduje to zmianę języka systemu zaplecza OpenHomeKaraoke wyświetlanego na ekranie telewizora; co więcej, każdy łączący się użytkownik może również zmienić swój język interfejsu WWW za pomocą przycisku kuli ziemskiej w prawym górnym menu.
 Pobieranie zakończone pomyślnie!
-Pobieranie nie udane!
+Pobieranie nie powiodło się!
 Piosenka dodana do kolejki!
 Nie udało się ustawić utworu w kolejce!
 Informacje o systemie i ustawienia
@@ -201,7 +201,7 @@ Możesz śpiewać utwór szybciej lub wolniej, zmieniając prędkość odtwarzan
 Kliknij, aby zresetować prędkość odtwarzania do 1x
 Kliknij, aby ustawić prędkość odtwarzania
 Kliknij, aby zresetować tonację/skok
-Przycisk reset
+Zresetuj klucz
 Zresetuj prędkość
 Wysoka jakość
 Po zakończeniu pobierania dodaj utwór do kolejki odtwarzania
@@ -214,18 +214,40 @@ Wypowiedz tytuł utworu i kliknij OK!
 Tylko strony HTTPS mogą mieć dostęp do mikrofonu. Czy chcesz przekierować na stronę HTTPS?
 Proszę o zezwolenie na dostęp do mikrofonu!
 Edytuj nazwę utworu:
-Ratować
+Zapisz
 Usuń tę piosenkę
 Czy na pewno chcesz usunąć ten utwór z biblioteki?
 Żądaj błędu parametru!
 Przytnij piosenkę:
 Dostosuj głośność utworu:
 Czas rozpoczęcia:
-Koniec czasu:
-Oryginalna głośność (dB):
+Godzina zakończenia:
+Oryginalna głośność (dBFS):
 Nie można znaleźć żadnego utworu pasującego do „%s”.
 Dodano „%s” do kolejki.
 Wybierz utwory, które chcesz dodać:
 COFNIJ
-Zamknąć
-Dodać
+Zamknij
+Dodaj
+Czas trwania filmu:
+Wyszukaj piosenkę, wypowiadając jej tytuł
+Używasz przeglądarki Chrome, która obsługuje flagę „traktuj niezabezpieczone pochodzenie jako bezpieczne”. Czy chcesz dodać do niej bieżący adres URL?
+Skopiuj „chrome://flags/#unsafely-treat-insecure-origin-as-secure” do schowka i wklej go w nowej karcie.
+Musisz zmienić ustawienia zabezpieczeń w przeglądarce Firefox, aby umożliwić dostęp do mikrofonu w witrynie HTTP. Czy chcesz kontynuować?
+Otwórz „about:config” w nowej karcie i ustaw „media.getusermedia.insecure.enabled” i „media.devices.insecure.enabled”.
+Przeglądarka odtwarzacza KTV
+AUTO używa mpv po zainstalowaniu (zmiana wysokości tonu/ścieżki audio bez ponownego uruchamiania odtwarzacza), w przeciwnym razie VLC. WEB zamyka odtwarzacz GUI KTV i hostuje go na stronie internetowej. Obowiązuje od następnego utworu.
+Dźwięk w przeglądarce telewizyjnej
+Jakość dekoduje ścieżki w przeglądarce telewizora i łączy ścieżki wokalne i niewokalne (wymaga więcej pamięci i procesora). Światło odtwarza jedną ścieżkę na raz (w przypadku słabych telewizorów). Obowiązuje od następnego utworu.
+Przełącz na odtwarzacz w przeglądarce TV
+Otwórz ten adres w przeglądarce internetowej telewizora:
+Uruchomić go teraz także w przeglądarce na urządzeniu do karaoke? (Okno odtwarzacza lokalnego zostanie w obu przypadkach zamknięte.)
+Tak
+Nie
+Anuluj
+Zresetuj do 0
+AUTO
+WEB (przeglądarka telewizyjna)
+Jakość
+Światło
+Pokaż wszystkie utwory

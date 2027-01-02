@@ -27,8 +27,8 @@ Eraro: Neniuj dosiernomaj parametroj estis specifitaj!
 Nekonata
 Kurante
 Haltis
- (Nur CPU)
- (GPU ebligita)
+(Nur CPU)
+(GPU ebligita)
 Ĝisdatigas youtube-dl! Devus preni unu aŭ du minutojn...
 Vi ne havas permeson ĝisdatigi youtube-dl
 Vi ne havas permeson fermi
@@ -45,9 +45,9 @@ Youtube-dl-vojo ne trovita kaj pip malsukcesis instali ĝin!
 VLC-vojo ne trovita!
 omxplayer-vojo ne trovita!
 Kreante elŝutan vojon:
-Wifi/Reto ne konektita. Fermo post 10-aj jaroj...
+Wifi/Reto ne konektita. Fermu post 10-aj jaroj...
 Por elekti kantojn, skanu QR aŭ konektu al
-Por televida ekrano, konektu al
+Por televida ekrano, konekti al
 Premu F por ŝanĝi la plenan ekranon
 Premu ESC por ĉesi OpenHomeKaraoke
 RaspiWifiConfig agorda reĝimo detektita!
@@ -57,10 +57,10 @@ Poste:
 Aldonita de:
 Nun ludante:
 Administra reĝimo koncedita!
-Pliigi sonprokraston donos al vi pli da tempo por legi kantotekston antaŭ ol kanti la sekvan frazon.
+Pliiĝanta sonprokrasto donos al vi pli da tempo por legi kantotekston antaŭ ol kanti la sekvan frazon.
 Malkreskanta subtitolo prokrasto donos al vi pli da tempo por legi kantotekston antaŭ kanti la sekvan frazon.
 Duontono ankaŭ estas konata kiel duonpaŝo. Ĝi estas la plej malgranda intervalo uzita en klasika okcidenta muziko, egala al dekduono de oktavo aŭ duona tono.
-DNN-bazita voĉdividilo estas ebligita. OpenHomeKaraoke uzas PyTorch (de Facebook) por prizorgi profundan neŭralan reton por dividi instrumentan kaj voĉan sonon en ĉiu trako kaŭzante stereosonon.
+DNN-bazita voĉdividilo estas ebligita. OpenHomeKaraoke uzas PyTorch (de Facebook) por prizorgi profundan neŭralan reton por disigi instrumentan kaj voĉan sonon en ĉiu trako kaŭzante stereosonon.
 Ludanta Kontrolo
 Muziko
 Miksita
@@ -88,7 +88,7 @@ Pliigi Subtitolon Prokrasto
 Malpliigu Aŭdan Malfruon
 Agordu Aŭdan Prokraston
 Pliigi Audio Prokrasto
- duontonoj
+duontonoj
 Bonvolu enigi vian nomon. Ĉi tio aperos apud la kantoj, kiujn vi vicigas de ĉi tiu aparato.
 Kanto aldonita al la vico:
 Kanto jam en la vico:
@@ -100,7 +100,7 @@ Ordigita laŭ 'Dato'
 Ordigita laŭ 'Alfabeta'
 kantoj
 montrante <b>{komenco} - {end}</b> {record_name}, entute <b>{total}</b> {record_name}
-trovis <b>{found}</b> {record_name}, montrante <b>{start} - {end}</b> {record_name}
+trovita <b>{found}</b> {record_name}, montrante <b>{start} - {end}</b> {record_name}
 Redaktu kanton
 Movu supren en atendovico
 Movu malsupren en atendovico
@@ -152,7 +152,7 @@ Altnivelaj Kontrolaj Opcioj
 Voĉa dividita reĝimo:
 Uzu L-R/L+R
 Uzu DNN
-Norma MTV-aŭdio havas la du stereajn kanalojn (L kaj R) ĉifritajn tiel ke: L-R estas la instrumenttrako, L+R estas la voĉa trako. Tiel, simple subtrahante aŭ aldonante la du stereajn kanalojn, ni povas akiri la instrumentan kaj voĉan trakon en monoa sono. La enkonstruita DNN-bazita (profunda neŭrala reto) voĉdividilo de OpenHomeKaraoke uzas AI-algoritmon por dividi instrumentan kaj voĉan sonon en ĉiu stereofonia aŭtoveturejo sendepende rezultigante stereoajn instrumentajn kaj voĉajn spurojn.
+Norma MTV-aŭdio havas la du stereajn kanalojn (L kaj R) ĉifritajn tiel ke: L-R estas la instrumenttrako, L+R estas la voĉa trako. Tiel, simple subtrahante aŭ aldonante la du stereajn kanalojn, ni povas akiri la instrumentan kaj voĉan trakon en monoa sono. La enkonstruita DNN-bazita (profunda neŭrala reto) voĉdividilo de OpenHomeKaraoke uzas AI-algoritmon por disfendi instrumentan kaj voĉan sonon en ĉiu stereofonia aŭtoveturejo sendepende rezultigante stereoajn instrumentajn kaj voĉajn spurojn.
 Haltu Splitter
 Rekomencu Splitter
 La voĉa disigilo (kiu subtenas kaj DNN-bazitan kaj stereon subtraho) funkcias kiel aparta procezo en la fono, generante instrumentan/voĉan sondosieron por ĉiu kanto.
@@ -166,19 +166,19 @@ Vi devus fari tion nur se vi mane kopiis dosierojn al la elŝuta dosierujo dum O
 Ĝisdatigoj
 Se elŝutoj aŭ serĉoj ĉesis funkcii, ĝisdatigi youtube-dl verŝajne riparos ĝin. La nuna instalita versio estas:
 Ĝisdatigu youtube-dl
-Ĉi tiu supre ĝisdatiga ligilo povas malsukcesi se vi ne havas taŭgajn dosierpermesojn. Kontrolu la protokolon de OpenHomeKaraoke por eraroj.
+Ĉi tiu supra ĝisdatiga ligilo povas malsukcesi se vi ne havas taŭgajn dosierpermesojn. Kontrolu la protokolon de OpenHomeKaraoke por eraroj.
 Malŝalto
 Ne nur tiru la ŝtopilon! Ĉiam malŝaltu vian servilon ĝuste por eviti datuman korupton.
 Forlasu OpenHomeKaraoke
 Rekomencu Sistemon
 Malŝalta Sistemo
-Alia
+Aliaj
 Vastigu dosiersistemon Raspberry Pi
 Se vi ĵus instalis la antaŭkonstruitan OpenHomeKaraoke pi-bildon kaj via SD-karto estas pli granda ol 4GB, vi eble volas vastigi la dosiersistemon por uzi la restantan spacon. Vi devas fari ĉi tion nur unufoje. Ĉi tio rekomencos la sistemon.
 Malebligu administran reĝimon
 Ebligu administran reĝimon
 elsaluti
-Ensaluti
+ensalutu
 Sisteminformoj
 Hejmo
 Ŝanĝi Lingvon
@@ -203,9 +203,9 @@ Alklaku por agordi reproduktan rapidon
 Alklaku por restarigi klavon/tonaliĝon
 Restarigi Ŝlosilon
 Restarigi Rapidon
-Alta kvalito
+Alta Kvalito
 Aldonu la kanton al la kantvico post la elŝuto finiĝis
-Elŝutu subtekstojn (nur enigitaj) en ĉiuj lingvoj se disponeblaj
+Elŝutu subtekstojn (nur enkorpigitaj) en ĉiuj lingvoj se disponeblaj
 Elŝuti altkvalitajn filmetojn povus preni tre longan tempon
 Konservu Ludajn Agordojn
 Konservu ludajn agordojn por ĉiu kanto, ĉi tio inkluzivas: aŭdprokrasto, subtitolo prokrasto, kaj ĉu montri subtekstojn.
@@ -214,7 +214,7 @@ Bonvolu paroli la kantotitolon kaj alklaku OK!
 Nur HTTPS-retejoj povas havi aliron al mikrofono, ĉu vi volas redirekti al HTTPS-retejo?
 Bonvolu doni la permeson aliri mikrofonon!
 Redakti Kantan Nomon:
-Savi
+Konservu
 Forigu ĉi tiun kanton
 Ĉu vi certas, ke vi volas forigi ĉi tiun kanton el la biblioteko?
 Peti parametro-eraron!
@@ -222,10 +222,32 @@ Tondi la kanton:
 Alĝustigu kantovolumenon:
 Komenca tempo:
 Fintempo:
-Originala Volumo (dB):
+Origina Volumo (dBFS):
 Ne povas trovi ajnan kanton kongruan kun "%s".
 Aldonita "%s" en atendovico.
 Bonvolu elekti la kanto(j)n por aldoni:
 MALNULO
 Fermu
 Aldoni
+Daŭro de video:
+Serĉu kanton per ĝia titolo
+Vi uzas Chrome-retumilon, kiu subtenas flagon treat-insecure-origin-as-secure, ĉu vi volas aldoni la nunan URL al ĝi?
+Bonvolu kopii 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' en tondujo kaj alglui ĝin en novan langeton.
+Vi devas ŝanĝi la sekurecan agordon en Firefox-retumilo por permesi mikrofonan aliron en HTTP-retejo, ĉu vi volas daŭrigi?
+Bonvolu malfermi 'about:config' en nova langeto kaj agordi 'media.getusermedia.insecure.enabled' kaj 'media.devices.insecure.enabled'.
+Retumilo KTV-ludilo
+AUTO uzas mpv kiam instalite (tonalŝanĝo/aŭd-spura ŝanĝo sen rekomenci ludilon), alie VLC. RETEJO fermas GUI-KTV-ludilon kaj gastigas ĝin sur retpaĝo. Efikas de la sekva kanto.
+Televida retumilo audio
+Kvalito malkodas la trakojn en la televidretumilo kaj miksas voĉajn/ne-voĉajn trakojn (bezonas pli da memoro kaj CPU). Lumo ludas unu trakon samtempe (por malfortaj televidiloj). Efikas de la sekva kanto.
+Ŝanĝu al la televida retumilo
+Malfermu ĉi tiun adreson en la retumilo de la televidilo:
+Ĉu ankaŭ lanĉi ĝin en retumilo sur la karaokea maŝino nun? (La loka ludanta fenestro estos fermita ambaŭmaniere.)
+Jes
+Ne
+Nuligi
+Restarigi al 0
+AUTO
+RETO (televida retumilo)
+Kvalito
+Lumo
+Montru ĉiujn kantojn

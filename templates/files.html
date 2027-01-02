@@ -47,7 +47,8 @@
 {% block header %}
 <h1>{% block title %}
   {% if letter %}
-    {{title}}: "{{ letter.upper() }}"
+    {{title}}: "{{ '#' if letter == 'numeric' else letter.upper() }}"
+    <a class="is-size-6" style="margin-left:0.6em" href="{{ url_for('browse') }}{% if sort_order == 'Date' %}?sort=date{% endif %}">[{{getString1(253)}}]</a>
   {% else %}
     {{title}}
   {% endif %}
@@ -88,17 +89,17 @@
 <p>
   {{ sort_order_text }} |
   {% if sort_order == "Alphabetical" %}
-  <a href="{{ url_for('browse') }}?sort=date">{{getString1(95)}}</a>
+  <a href="{{ url_for('browse') }}?sort=date{% if letter %}&letter={{letter}}{% endif %}">{{getString1(95)}}</a>
   {% endif %}
   {% if sort_order == "Date" %}
-  <a href="{{ url_for('browse') }}">{{getString1(96)}}</a>
+  <a href="{{ url_for('browse') }}{% if letter %}?letter={{letter}}{% endif %}">{{getString1(96)}}</a>
   {% endif %}
 </p>
 
 <div id="alpha-bar" class="has-background-dark mobile-hide" >
-  <a href="{{ url_for('browse') }}?letter=numeric">#</a>
+  <a href="{{ url_for('browse') }}?letter=numeric{% if sort_order == 'Date' %}&sort=date{% endif %}">#</a>
   {% for letter in ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z']  %}
-  <a href="{{ url_for('browse') }}?letter={{letter}}">{{letter.upper()}}</a>
+  <a href="{{ url_for('browse') }}?letter={{letter}}{% if sort_order == 'Date' %}&sort=date{% endif %}">{{letter.upper()}}</a>
   {% endfor %}
 </div>
 

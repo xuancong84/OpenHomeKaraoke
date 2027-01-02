@@ -27,8 +27,8 @@ Kuskure: Babu sigogin sunan fayil da aka ƙayyade!
 Ba a sani ba
 Gudu
 Tsaya
- (CPU kawai)
- (An kunna GPU)
+(CPU kawai)
+(An kunna GPU)
 Ana sabunta youtube-dl! Ya kamata a dauki minti daya ko biyu ...
 Ba ku da izini don sabunta youtube-dl
 Ba ku da izinin rufewa
@@ -40,7 +40,7 @@ Sake kunna tsarin yanzu!
 Ba ku da izinin Sake yi
 Fadada tsarin fayil da tsarin sake kunnawa yanzu!
 Ba za a iya faɗaɗa fs akan na'urorin pi waɗanda ba rasberi ba!
-Baku da izinin sake girman tsarin fayil ɗin
+Ba ku da izinin sake girman tsarin fayil ɗin
 Ba a samo hanyar Youtube-dl ba kuma pip ya kasa shigar da shi!
 Ba a samo hanyar VLC ba!
 Ba a samo hanyar omxplayer ba!
@@ -52,14 +52,14 @@ Danna F don kunna cikakken allo
 Latsa ESC don barin OpenHomeKaraoke
 An gano yanayin saitin RaspiWifiConfig!
 Haɗa wata na'ura/wayar wayo zuwa Wifi AP: '%s'
-Sa'an nan kuma nuna browser zuwa: '%s://%s%s' kuma bi umarnin.
+Sa'an nan kuma nuna mai bincikensa zuwa: '%s://%s%s' kuma bi umarnin.
 Na gaba:
 Ya kara da:
 Yanzu ana wasa:
 An ba da yanayin admin!
 Ƙara jinkirin sauti zai ba ku ƙarin lokaci don karanta waƙoƙi kafin ku fitar da jumla ta gaba.
 Rage jinkirin juzu'i zai ba ku ƙarin lokaci don karanta waƙoƙi kafin ku fitar da jumla ta gaba.
-Ana kuma san semitone da rabin mataki. Ita ce mafi ƙarancin tazara da aka yi amfani da ita a cikin kiɗan Yammacin duniya na gargajiya, daidai da kashi goma sha biyu na sautin octave ko rabin sautin.
+Ana kuma san semitone da rabin mataki. Ita ce mafi ƙarancin tazara da ake amfani da ita a cikin kiɗan ƙasashen yamma na gargajiya, daidai da kashi goma sha biyu na sautin octave ko rabin sautin.
 An kunna mai raba murya na tushen DNN. OpenHomeKaraoke yana amfani da PyTorch (ta Facebook) don gudanar da hanyar sadarwa mai zurfi don raba sautin kayan aiki da sauti a kowace waƙa da ke haifar da sautin sitiriyo.
 Ikon Mai kunnawa
 Kiɗa
@@ -88,8 +88,8 @@ Saita jinkirin Subtitle
 Rage Jinkirin Sauti
 Saita Jinkirin Sauti
 Ƙara Jinkirin Sauti
- semitones
-Da fatan za a shigar da sunan ku. Wannan zai bayyana kusa da waƙoƙin da kuka yi layi daga wannan na'urar.
+semitones
+Da fatan za a shigar da sunan ku. Wannan zai nuna kusa da waƙoƙin da kuka yi layi daga wannan na'urar.
 An ƙara waƙar zuwa jerin gwano:
 Waƙar riga tana cikin jerin gwano:
 Tsara ta Kwanan wata
@@ -99,8 +99,8 @@ lilo
 An ware ta 'Kwanan Wata'
 An ware ta 'Haruffa'
 waƙoƙi
-nuni <b>{start} - {ƙarshen}</b> {record_name}, a jimlar <b>{total}</b> {record_name}
-sami <b>{aka samo}</b> {record_name}, yana nuna <b>{farawa} - {ƙarshen}</b> {record_name}
+yana nuna <b>{start} - {ƙarshen}</b> {record_name}, a jimlar <b>{total}</b> {record_name}
+sami <b>{aka samo}</b> {record_name}, yana nuna <b>{start} - {ƙarshen}</b> {record_name}
 Gyara waƙa
 Matsa cikin jerin gwano
 Matsa kasa cikin jerin gwano
@@ -119,7 +119,7 @@ Bincika
 layi
 Bincika matches Karaoke kawai
 Na ci gaba
-Buga waƙa ( take/mawaƙi) don bincika waƙoƙin da ke akwai kuma danna 'Queue' don ƙara ta zuwa jerin gwano.
+Buga waƙa ( take/mawaƙi) don bincika waƙoƙin da ke akwai kuma danna 'Queue' don ƙara ta cikin jerin gwano.
 Idan waƙar ba ta bayyana a cikin jerin waƙoƙin "Sabuwar Waƙoƙi", danna 'Bincika' don nemo ta a Youtube.
 Sauke url YouTube kai tsaye:
 Ƙara zuwa jerin gwano bayan zazzagewa
@@ -127,7 +127,7 @@ Haɗa rubutun kalmomi
 Zazzagewa
 Neman YouTube
 Nemo sakamakon
-Danna zaɓuka don nuna ƙarin sakamako
+Danna zazzagewa don nuna ƙarin sakamako
 mahada:
 Akwai Wakokin
 Kuna so ku canza sunan nuni na mutumin da ke amfani da wannan na'urar? Wannan zai bayyana kusa da waƙoƙin da aka yi layi. Yanzu:
@@ -152,23 +152,23 @@ Babban Zaɓuɓɓukan Sarrafa
 Yanayin raba murya:
 Yi amfani da L-R/L+R
 Yi amfani da DNS
-Daidaitaccen sauti na MTV yana da tashoshi na sitiriyo guda biyu (L da R) waɗanda aka sanya su ta hanyar da: L-R shine waƙar kayan aiki, L+R shine waƙar murya. Don haka, ta hanyar ragewa ko ƙara tashoshi biyu na sitiriyo, za mu iya samun waƙar kayan aiki da murya a cikin sautin mono. OpenHomeKaraoke na tushen DNN (cibiyar sadarwa mai zurfi) mai rarraba murya yana amfani da AI algorithm don raba kayan aiki da sautin murya a cikin kowace waƙar sitiriyo daban-daban yana haifar da kayan aikin sitiriyo da waƙoƙin murya.
+Daidaitaccen sauti na MTV yana da tashoshi na sitiriyo guda biyu (L da R) waɗanda aka sanya su ta yadda: L-R shine waƙar kayan aiki, L+R shine waƙar murya. Don haka, ta hanyar ragewa ko ƙara tashoshi biyu na sitiriyo, za mu iya samun waƙar kayan aiki da murya a cikin sautin mono. OpenHomeKaraoke na tushen tushen DNN (cibiyar sadarwa mai zurfi) vocal splitter yana amfani da AI algorithm don raba kayan aiki da sautin murya a cikin kowace waƙar sitiriyo daban-daban yana haifar da kayan aikin sitiriyo da waƙoƙin murya.
 Dakatar da Rarraba
 Sake kunna Splitter
 Mai raba murya (wanda ke goyan bayan tushen DNN da ragi na sitiriyo) yana gudana azaman tsari daban a bango, yana samar da fayil ɗin sauti na kayan aiki / murya ga kowace waƙa.
 Sake daidaita sauti da bidiyo:
 Tsaya Mai Ruwa
 Sake kunna Streamer
-Wannan kawai yana rinjayar kunna KTV ta hanyar burauzar yanar gizo. Sake kunna allo-kama-da-streaming yana inganta aiki tare da sauti/bidiyo, yana kuma rage jinkiri tsakanin uwar garken da mai lilo.
+Wannan kawai yana rinjayar kunna KTV ta hanyar burauzar yanar gizo. Sake kunna allo-kama-da-gudanarwa yana haɓaka aiki tare da sauti/bidiyo, yana kuma rage jinkiri tsakanin uwar garken da mai lilo.
 Sake sabunta jerin waƙa:
 Rescan kundin waƙa
 Dole ne kawai ku buƙaci yin wannan idan kun kwafi fayiloli da hannu zuwa kundin adireshin zazzagewa yayin da OpenHomeKaraoke ke gudana.
 Sabuntawa
 Idan zazzagewa ko bincike sun daina aiki, sabunta youtube-dl zai iya gyara shi. Sigar da aka shigar na yanzu shine:
 Sabunta youtube-dl
-Wannan sabunta hanyar haɗin yanar gizon da ke sama na iya gazawa idan ba ku da izini na fayil da ya dace. Duba log HomeKaraoke don kurakurai.
+Wannan sabuntawar hanyar haɗin yanar gizon da ke sama na iya gazawa idan ba ku da ingantaccen izinin fayil. Duba log HomeKaraoke don kurakurai.
 Rufewa
-Kada kawai a ja filogi! Koyaushe rufe uwar garken ku da kyau don guje wa ɓarnatar bayanai.
+Kada kawai a ja filogi! Koyaushe ka rufe uwar garken ka yadda ya kamata don gujewa lalata bayanai.
 Bar OpenHomeKaraoke
 Sake yi System
 Tsarin Kashewa
@@ -222,10 +222,32 @@ Gyara waƙar:
 Daidaita ƙarar waƙar:
 Lokacin farawa:
 Lokacin ƙarewa:
-Girman Asalin (dB):
+Girman Asalin (dBFS):
 Ba za a iya samun kowace waƙa da ta dace da "%s".
 Ƙara "%s" cikin layi.
 Da fatan za a zaɓi waƙar don ƙarawa:
 KASHE
 Kusa
 Ƙara
+Tsawon lokacin bidiyo:
+Nemo waƙa ta hanyar magana da take
+Kuna amfani da burauzar Chrome wanda ke tallafawa tuta-marasa aminci-asalin-amintacce, kuna son ƙara URL na yanzu a ciki?
+Da fatan za a kwafi 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' cikin allo a liƙa a cikin sabon shafin.
+Kuna buƙatar canza saitin tsaro a cikin burauzar Firefox don ba da damar samun damar makirufo a gidan yanar gizon HTTP, kuna son ci gaba?
+Da fatan za a buɗe 'game da: config' a ​​cikin sabon shafin kuma saita 'media.getusermedia.insecure.enabled' da 'media.devices.insecure.enabled'.
+Browser KTV player
+AUTO yana amfani da mpv idan an shigar dashi (canjin canjin sauti / sauti ba tare da sake kunna kunnawa ba), in ba haka ba VLC. WEB yana rufe GUI KTV mai kunnawa kuma ya dauki nauyinsa akan shafin yanar gizon. Yana aiki daga waƙa ta gaba.
+Mai watsa shirye-shiryen TV
+Inganci yana yanke waƙoƙin da ke cikin mai binciken TV kuma yana haɗa waƙoƙin murya/marasa murya (yana buƙatar ƙarin ƙwaƙwalwar ajiya da CPU). Haske yana kunna waƙa ɗaya a lokaci ɗaya (don Talabijan masu rauni). Yana aiki daga waƙa ta gaba.
+Canja zuwa mai kunnawa TV
+Bude wannan adireshin a cikin gidan yanar gizo na TV:
+Har ila yau kaddamar da shi a cikin mai bincike akan na'urar karaoke yanzu? (Za a rufe taga ƴan wasan gida ta kowace hanya.)
+Ee
+A'a
+Soke
+Sake saita zuwa 0
+AUTO
+WEB (TV browser)
+inganci
+Haske
+Nuna duk waƙoƙin

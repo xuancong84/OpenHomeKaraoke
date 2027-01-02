@@ -25,10 +25,10 @@ Fehler beim Umbenennen der Datei: „%s“ in „%s“. Dateiname existiert bere
 Datei umbenannt: „%s“ in „%s“
 Fehler: Es wurden keine Dateinamenparameter angegeben!
 Unbekannt
-Läuft
-Gestoppt
- (Nur CPU)
- (GPU aktiviert)
+Laufen
+Angehalten
+(Nur CPU)
+(GPU aktiviert)
 Aktualisiere youtube-dl! Sollte ein bis zwei Minuten dauern...
 Du hast keine Berechtigung, youtube-dl zu aktualisieren
 Sie haben keine Berechtigung zum Herunterfahren
@@ -55,11 +55,11 @@ Verbinden Sie ein anderes Gerät/Smartphone mit dem WLAN-AP: „%s“
 Richten Sie dann den Browser auf „%s://%s%s“ und befolgen Sie die Anweisungen.
 Als nächstes:
 Hinzugefügt von:
-Läuft gerade:
+Spielt gerade:
 Admin-Modus gewährt!
 Durch die Erhöhung der Audioverzögerung haben Sie mehr Zeit, den Liedtext zu lesen, bevor Sie den nächsten Satz vorsingen.
 Durch die Verringerung der Untertitelverzögerung haben Sie mehr Zeit, den Liedtext zu lesen, bevor Sie den nächsten Satz vorsingen.
-Ein Halbton wird auch als Halbton bezeichnet. Es ist das kleinste in der klassischen westlichen Musik verwendete Intervall und entspricht einer Zwölftel Oktave oder einem halben Ton.
+Ein Halbton wird auch als Halbton bezeichnet. Es ist das kleinste in der klassischen westlichen Musik verwendete Intervall und entspricht einer zwölften Oktave oder einem halben Ton.
 DNN-basierter Stimmsplitter ist aktiviert. OpenHomeKaraoke nutzt PyTorch (von Facebook), um ein tiefes neuronales Netzwerk zu betreiben, um den Instrumental- und Gesangsklang in jedem Track aufzuteilen und so Stereoklang zu erzeugen.
 Spielerkontrolle
 Musik
@@ -71,15 +71,15 @@ Es befindet sich kein Lied in der Warteschlange.
 Dieses Lied wurde nicht von Ihnen hinzugefügt. Möchten Sie diesen Titel wirklich neu starten?
 Dieses Lied wurde nicht von Ihnen hinzugefügt. Möchten Sie diesen Titel wirklich überspringen?
 Spielerkontrolle
-Läuft gerade
+Jetzt gespielt
 Nächstes Lied
-Versuchen:
+Suchen Sie nach:
 Audioverzögerung (Sek.)
 Untertitelverzögerung (Sek.)
 Lied neu starten
-Spielpause
+Wiedergabe/Pause
 Aktuellen Song überspringen
-Lautstärke runter
+Lautstärke verringern
 Lautstärke einstellen
 Lautstärke erhöhen
 Untertitelverzögerung verringern
@@ -88,14 +88,14 @@ Erhöhen Sie die Untertitelverzögerung
 Verringern Sie die Audioverzögerung
 Audioverzögerung einstellen
 Erhöhen Sie die Audioverzögerung
- Halbtöne
+Halbtöne
 Bitte geben Sie Ihren Namen ein. Dies wird neben den Songs angezeigt, die Sie auf diesem Gerät in die Warteschlange gestellt haben.
 Lied zur Warteschlange hinzugefügt:
 Lied bereits in der Warteschlange:
 Nach Datum sortieren
 Sortieren Sie nach Alphabet
 Fügen Sie „%s“ zur Warteschlange hinzu
-Durchsuche
+Durchsuchen
 Sortiert nach „Datum“
 Sortiert nach „Alphabetisch“
 Lieder
@@ -118,7 +118,7 @@ Suchen / Neu hinzufügen
 Suchen
 Warteschlange
 Suche nur nach Karaoke-Matches
-Fortschrittlich
+Fortgeschritten
 Geben Sie einen Song (Titel/Interpret) ein, um die verfügbaren Songs zu durchsuchen, und klicken Sie auf „Warteschlange“, um ihn zur Warteschlange hinzuzufügen.
 Wenn der Song nicht im Dropdown-Menü „Verfügbare Songs“ angezeigt wird, klicken Sie auf „Suchen“, um ihn auf YouTube zu finden.
 YouTube-URL zum direkten Download:
@@ -128,18 +128,18 @@ Herunterladen
 Suche auf YouTube nach
 Suchergebnisse für
 Klicken Sie auf das Dropdown-Menü, um weitere Ergebnisse anzuzeigen
-Verknüpfung:
+Link:
 Verfügbare Songs
 Möchten Sie den Anzeigenamen der Person ändern, die dieses Gerät verwendet? Dies wird neben den Songs in der Warteschlange angezeigt. Aktuell:
 Aktueller Benutzer
 Einstellungen
 OpenHomeKaraoke
-Sind Sie sicher, dass Sie aufhören wollen?
+Sind Sie sicher, dass Sie aufhören möchten?
 Möchten Sie wirklich herunterfahren?
 Sind Sie sicher, dass Sie einen Neustart durchführen möchten?
 Sind Sie sicher, dass Sie Youtube-dl jetzt aktualisieren möchten? Aktuelle und ausstehende Downloads können fehlschlagen.
 Sind Sie sicher, dass Sie das Dateisystem erweitern möchten? Dadurch wird Ihr Raspberry Pi neu gestartet.
-Information
+Informationen
 Praktischer URL-QR-Code zum Teilen mit einem Freund:
 Betriebssystem
 Festplattennutzung
@@ -163,36 +163,36 @@ Dies betrifft nur die Wiedergabe von KTV über einen Webbrowser. Durch einen Neu
 Aktualisieren Sie die Songliste:
 Songverzeichnis erneut durchsuchen
 Dies sollte nur erforderlich sein, wenn Sie Dateien manuell in das Download-Verzeichnis kopiert haben, während OpenHomeKaraoke ausgeführt wurde.
-Aktualisierung
+Aktualisierungen
 Wenn Downloads oder Suchvorgänge nicht mehr funktionieren, wird das Problem wahrscheinlich durch die Aktualisierung von youtube-dl behoben. Die aktuell installierte Version ist:
 Aktualisiere youtube-dl
 Dieser Update-Link oben schlägt möglicherweise fehl, wenn Sie nicht über die entsprechenden Dateiberechtigungen verfügen. Überprüfen Sie das OpenHomeKaraoke-Protokoll auf Fehler.
-Abschalten
+Herunterfahren
 Ziehen Sie nicht einfach den Stecker! Fahren Sie Ihren Server immer ordnungsgemäß herunter, um eine Datenbeschädigung zu vermeiden.
 Beenden Sie OpenHomeKaraoke
 System neu starten
-System herunterfahren
+Abschaltsystem
 Andere
 Erweitern Sie das Raspberry Pi-Dateisystem
 Wenn Sie gerade das vorgefertigte OpenHomeKaraoke-Pi-Image installiert haben und Ihre SD-Karte größer als 4 GB ist, möchten Sie möglicherweise das Dateisystem erweitern, um den verbleibenden Speicherplatz zu nutzen. Sie müssen dies nur einmal tun. Dadurch wird das System neu gestartet.
 Deaktivieren Sie den Admin-Modus
 Aktivieren Sie den Admin-Modus
-Ausloggen
-Anmeldung
+abmelden
+einloggen
 Systeminformationen
-Heim
+Zuhause
 Sprache ändern
 Bitte wählen Sie die Sprache aus
 Systemsprache
 Aktuelle Systemsprache:
 Dadurch wird die Sprache des OpenHomeKaraoke-Backend-Systems geändert, die auf dem Fernsehbildschirm angezeigt wird. Darüber hinaus kann jeder verbindende Benutzer auch seine jeweilige Web-UI-Sprache über die Globus-Schaltfläche im Menü oben rechts ändern.
 Download erfolgreich abgeschlossen!
-Herunterladen fehlgeschlagen!
+Download fehlgeschlagen!
 Lied zur Warteschlange hinzugefügt!
 Das Lied konnte nicht in die Warteschlange gestellt werden!
 Systeminformationen und Einstellungen
 Volumennormalisierung
-Unterschiedliche Lieder haben oft unterschiedliche Lautstärken. Wenn Sie die Lautstärkenormalisierung aktivieren, wird zunächst <i>ffmpeg</i> ausgeführt, um die Gesamtlautstärke eines Songs zu berechnen und die Player-Lautstärke automatisch so anzupassen, dass jeder Song gleich laut klingt.
+Unterschiedliche Lieder haben oft unterschiedliche Lautstärken. Wenn Sie die Lautstärkenormalisierung aktivieren, wird zunächst <i>ffmpeg</i> ausgeführt, um die globale Lautstärke eines Songs zu berechnen und die Player-Lautstärke automatisch anzupassen, sodass jeder Song gleich laut klingt.
 Downloadpfad für die Songbibliothek
 Gesamtzahl der Lieder
 Untertitel ein-/ausblenden
@@ -203,7 +203,7 @@ Klicken Sie hier, um die Wiedergabegeschwindigkeit festzulegen
 Klicken Sie hier, um Tonart/Tonhöhe zurückzusetzen
 Reset-Taste
 Geschwindigkeit zurücksetzen
-Gute Qualität
+Hohe Qualität
 Fügen Sie das Lied nach Abschluss des Downloads zur Gesangswarteschlange hinzu
 Laden Sie Untertitel (nur eingebettet) in allen Sprachen herunter, sofern verfügbar
 Das Herunterladen hochwertiger Videos kann sehr lange dauern
@@ -218,14 +218,36 @@ Speichern
 Dieses Lied löschen
 Möchten Sie diesen Song wirklich aus der Bibliothek löschen?
 Anforderungsparameterfehler!
-Schneiden Sie das Lied:
+Trimmen Sie das Lied:
 Song-Lautstärke anpassen:
 Beginnzeit:
 Endzeit:
-Originallautstärke (dB):
+Originallautstärke (dBFS):
 Es konnte kein Lied gefunden werden, das mit „%s“ übereinstimmt.
 „%s“ zur Warteschlange hinzugefügt.
 Bitte wählen Sie die Lieder aus, die Sie hinzufügen möchten:
-RÜCKGÄNGIG MACHEN
+RÜCKGENOMMEN
 Schließen
 Hinzufügen
+Videodauer:
+Suchen Sie nach einem Lied, indem Sie dessen Titel aussprechen
+Sie verwenden den Chrome-Browser, der das Flag „Treat-insecure-origin-as-secure“ unterstützt. Möchten Sie die aktuelle URL hinzufügen?
+Bitte kopieren Sie „chrome://flags/#unsafely-treat-insecure-origin-as-secure“ in die Zwischenablage und fügen Sie es in einen neuen Tab ein.
+Sie müssen die Sicherheitseinstellung im Firefox-Browser ändern, um den Mikrofonzugriff auf der HTTP-Website zu ermöglichen. Möchten Sie fortfahren?
+Bitte öffnen Sie „about:config“ in einem neuen Tab und legen Sie „media.getusermedia.insecure.enabled“ und „media.devices.insecure.enabled“ fest.
+Browser-KTV-Player
+AUTO verwendet MPV bei der Installation (Pitch-Shift/Audio-Track-Wechsel ohne Neustart des Players), andernfalls VLC. WEB schließt den GUI-KTV-Player und hostet ihn auf einer Webseite. Wird ab dem nächsten Lied wirksam.
+TV-Browser-Audio
+Quality dekodiert die Titel im TV-Browser und mischt Gesangs-/Nicht-Gesangstitel (benötigt mehr Speicher und CPU). Light spielt jeweils einen Titel ab (für schwache Fernseher). Wirkt ab dem nächsten Lied.
+Wechseln Sie zum TV-Browser-Player
+Öffnen Sie diese Adresse im Webbrowser des Fernsehers:
+Jetzt auch in einem Browser auf der Karaoke-Maschine starten? (Das lokale Player-Fenster wird in beiden Fällen geschlossen.)
+Ja
+Nein
+Abbrechen
+Auf 0 zurücksetzen
+AUTO
+WEB (TV-Browser)
+Qualität
+Licht
+Alle Lieder anzeigen

@@ -27,8 +27,8 @@ Greška: Nisu navedeni parametri imena datoteke!
 Nepoznato
 Trčanje
 Zaustavljeno
- (samo CPU)
- (GPU omogućen)
+(samo CPU)
+(GPU omogućen)
 Ažuriranje youtube-dl! Trebalo bi potrajati minut-dva...
 Nemate dozvolu da ažurirate youtube-dl
 Nemate dozvolu za gašenje
@@ -77,7 +77,7 @@ Traži za:
 Kašnjenje zvuka (s)
 Kašnjenje titla (s)
 Ponovo pokreni pjesmu
-Play/Pause
+Pusti/Pauza
 Preskoči trenutnu pjesmu
 Utišavanje zvuka
 Podesite jačinu zvuka
@@ -88,7 +88,7 @@ Povećajte kašnjenje titlova
 Smanjite kašnjenje zvuka
 Postavite odgodu zvuka
 Povećajte kašnjenje zvuka
- polutonovi
+polutonovi
 Molimo unesite svoje ime. Ovo će se pojaviti pored pjesama koje stavite u red čekanja s ovog uređaja.
 Pjesma je dodana u red čekanja:
 Pesma je već u redu:
@@ -119,16 +119,16 @@ Traži
 Red
 Traži samo karaoke podudaranja
 Napredno
-Otkucajte pjesmu (naslov/izvođač) da pretražite dostupne pjesme i kliknite na 'Queue' da je dodate u red čekanja.
+Unesite pjesmu (naslov/izvođač) da biste pretražili dostupne pjesme i kliknite na 'Queue' da je dodate u red čekanja.
 Ako se pjesma ne pojavi u padajućem izborniku "Dostupne pjesme", kliknite na "Traži" da je pronađete na Youtube-u.
 Direktan download YouTube URL:
 Dodaj u red nakon preuzimanja
 Uključi titlove
-Skinuti
+Preuzmi
 Pretraživanje YouTube za
 Rezultati pretrage za
 Kliknite padajući meni za prikaz više rezultata
-Veza:
+Link:
 Dostupne pjesme
 Želite li promijeniti ime za prikaz osobe koja koristi ovaj uređaj? Ovo će se pojaviti pored pjesama na čekanju. trenutno:
 Trenutni korisnik
@@ -152,7 +152,7 @@ Napredne opcije kontrole
 Način vokalnog razdjelnika:
 Koristite L-R/L+R
 Koristite DNN
-Standardni MTV audio ima dva stereo kanala (L i R) kodirana na takav način da: L-R je instrument numera, L+R je vokalna traka. Dakle, jednostavnim oduzimanjem ili sabiranjem dva stereo kanala, možemo dobiti instrumentalnu i vokalnu numeru u mono zvuku. OpenHomeKaraoke ugrađeni vokalni razdjelnik zasnovan na DNN-u (duboka neuronska mreža) koristi AI algoritam da podijeli instrumentalni i vokalni zvuk u svakoj stereo stazi nezavisno, što rezultira stereo instrumentalnim i vokalnim zapisima.
+Standardni MTV audio ima dva stereo kanala (L i R) kodirana na takav način da: L-R je instrument numera, L+R je vokalna traka. Dakle, jednostavnim oduzimanjem ili sabiranjem dva stereo kanala, možemo dobiti instrumentalnu i vokalnu numeru u mono zvuku. OpenHomeKaraoke ugrađeni vokalni razdjelnik zasnovan na DNN-u (duboka neuronska mreža) koristi AI algoritam za razdvajanje instrumentalnog i vokalnog zvuka u svakoj stereo stazi nezavisno što rezultira stereo instrumentalnim i vokalnim zapisima.
 Stop Splitter
 Ponovo pokrenite Splitter
 Vokalni razdjelnik (koji podržava i DNN-bazirano i stereo oduzimanje) radi kao poseban proces u pozadini, generirajući instrumentalni/vokalni audio fajl za svaku pjesmu.
@@ -167,7 +167,7 @@ Ažuriranja
 Ako preuzimanja ili pretraživanja prestanu raditi, ažuriranje youtube-dl će to vjerovatno popraviti. Trenutna instalirana verzija je:
 Ažurirajte youtube-dl
 Ova gornja veza za ažuriranje možda neće uspjeti ako nemate odgovarajuće dozvole za fajl. Provjerite OpenHomeKaraoke dnevnik za greške.
-Ugasiti
+Isključi se
 Nemojte samo izvlačiti utikač! Uvijek ispravno isključite server kako biste izbjegli oštećenje podataka.
 Zatvorite OpenHomeKaraoke
 Ponovo pokrenite sistem
@@ -178,7 +178,7 @@ Ako ste upravo instalirali unapred izgrađenu OpenHomeKaraoke pi sliku i vaša S
 Onemogućite način rada administratora
 Omogući način rada administratora
 odjaviti se
-Ulogovati se
+prijavite se
 Informacije o sistemu
 Dom
 Promijeni jezik
@@ -208,7 +208,7 @@ Dodajte pjesmu u red za pjevanje nakon što se preuzimanje završi
 Preuzmite titlove (samo ugrađene) na svim jezicima ako su dostupni
 Preuzimanje video zapisa visokog kvaliteta može potrajati jako dugo
 Sačuvaj postavke za reprodukciju
-Sačuvajte postavke reprodukcije za svaku pjesmu, to uključuje: kašnjenje zvuka, kašnjenje titla i da li da se titlovi prikazuju.
+Sačuvajte postavke reprodukcije za svaku pjesmu, što uključuje: kašnjenje zvuka, kašnjenje titla i da li da se titlovi prikazuju.
 Dodajte pjesmu izgovaranjem naslova pjesme
 Molimo izgovorite naslov pjesme i kliknite OK!
 Samo HTTPS web stranice mogu imati pristup mikrofonu, da li želite da se preusmjerite na HTTPS web stranicu?
@@ -222,10 +222,32 @@ Skratite pjesmu:
 Podesite glasnoću pjesme:
 vrijeme početka:
 vrijeme završetka:
-Originalna jačina zvuka (dB):
+Originalna jačina zvuka (dBFS):
 Ne mogu pronaći nijednu pjesmu koja odgovara "%s".
 Dodano "%s" u red čekanja.
 Molimo odaberite pjesmu(e) koju želite dodati:
 UNDO
 Zatvori
-Dodati
+Dodaj
+Trajanje videa:
+Potražite pjesmu tako što ćete izgovoriti njen naslov
+Koristite Chrome preglednik koji podržava oznaku tretirati-nesigurno-izvorno-kao-sigurno, želite li u njega dodati trenutni URL?
+Kopirajte 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' u međuspremnik i zalijepite ga u novu karticu.
+Morate promijeniti sigurnosnu postavku u Firefox pretraživaču da biste omogućili pristup mikrofonu na HTTP web stranici, želite li nastaviti?
+Molimo otvorite 'about:config' u novoj kartici i postavite 'media.getusermedia.insecure.enabled' i 'media.devices.insecure.enabled'.
+Browser KTV player
+AUTO koristi mpv kada je instaliran (promena pitch-shift/audio-track bez ponovnog pokretanja plejera), inače VLC. WEB zatvara GUI KTV player i hostuje ga na web stranici. Stupa na snagu od sljedeće pjesme.
+Zvuk TV pretraživača
+Kvalitet dekodira numere u TV pretraživaču i meša vokalne/nevokalne numere (potrebno je više memorije i CPU-a). Light reproducira jednu po jednu pjesmu (za slabe televizore). Stupa na snagu od sljedeće pjesme.
+Prebacite se na plejer TV pretraživača
+Otvorite ovu adresu u web pretraživaču televizora:
+Također ga sada pokrenuti u pretraživaču na karaoke mašini? (Prozor lokalnog igrača će biti zatvoren u svakom slučaju.)
+Da
+br
+Otkaži
+Vratite na 0
+AUTO
+WEB (TV pretraživač)
+Kvaliteta
+Light
+Prikaži sve pjesme

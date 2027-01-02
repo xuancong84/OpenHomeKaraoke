@@ -27,8 +27,8 @@ Error: Walang tinukoy na mga parameter ng filename!
 Hindi alam
 Tumatakbo
 Huminto
- (CPU lang)
- (Pinagana ang GPU)
+(CPU lang)
+(Pinagana ang GPU)
 Ina-update ang youtube-dl! Dapat tumagal ng isang minuto o dalawa...
 Wala kang pahintulot na i-update ang youtube-dl
 Wala kang pahintulot na mag-shut down
@@ -55,15 +55,15 @@ Ikonekta ang isa pang device/smartphone sa Wifi AP: '%s'
 Pagkatapos ay ituro ang browser nito sa: '%s://%s%s' at sundin ang mga tagubilin.
 Susunod:
 Idinagdag ni:
-Nilalaro na:
+Naglalaro ngayon:
 Nabigyan ng admin mode!
 Ang pagtaas ng pagkaantala sa audio ay magbibigay sa iyo ng mas maraming oras upang basahin ang mga lyrics bago kantahin ang susunod na pangungusap.
 Ang pagpapababa ng pagkaantala sa subtitle ay magbibigay sa iyo ng mas maraming oras upang basahin ang mga lyrics bago kantahin ang susunod na pangungusap.
 Ang isang semitone ay kilala rin bilang isang kalahating hakbang. Ito ang pinakamaliit na pagitan na ginagamit sa klasikal na musikang Kanluranin, katumbas ng ikalabindalawa ng isang oktaba o kalahating tono.
-Naka-enable ang vocal splitter na nakabatay sa DNN. Gumagamit ang OpenHomeKaraoke ng PyTorch (sa pamamagitan ng Facebook) upang magpatakbo ng isang malalim na neural network upang hatiin ang instrumental at vocal na tunog sa bawat track na nagdudulot ng stereo sound.
+Naka-enable ang vocal splitter na nakabatay sa DNN. Ang OpenHomeKaraoke ay gumagamit ng PyTorch (sa pamamagitan ng Facebook) upang magpatakbo ng isang malalim na neural network upang hatiin ang instrumental at vocal na tunog sa bawat track na nagdudulot ng stereo sound.
 Kontrol ng Manlalaro
 Musika
-Magkakahalo
+Mixed
 Boses
 Baguhin ang Key
 Walang naglalaro ngayon.
@@ -71,7 +71,7 @@ Walang kanta na nakapila.
 Ang kantang ito ay hindi mo idinagdag. Sigurado ka bang gusto mong i-restart ang track na ito?
 Ang kantang ito ay hindi mo idinagdag. Sigurado ka bang gusto mong laktawan ang track na ito?
 Kontrol ng Manlalaro
-Nilalaro na
+Naglalaro Ngayon
 Susunod na Kanta
 Maghanap Sa:
 Pagkaantala ng Audio (seg)
@@ -81,18 +81,18 @@ I-play/I-pause
 Laktawan ang Kasalukuyang Kanta
 Hinaan ang Volume
 Itakda ang Volume
-Lakasan ang tunog
+Tumaas ang Volume
 Bawasan ang Pagkaantala ng Subtitle
 Itakda ang Pagkaantala ng Subtitle
 Dagdagan ang Pagkaantala ng Subtitle
 Bawasan ang Audio Delay
 Itakda ang Audio Delay
 Dagdagan ang Pagkaantala ng Audio
- mga semitone
+mga semitone
 Pakilagay ang iyong pangalan. Lalabas ito sa tabi ng mga kantang nakapila ka mula sa device na ito.
 Idinagdag ang kanta sa pila:
 Nasa pila na ang kanta:
-Ayusin ayon sa petsa
+Pagbukud-bukurin ayon sa Petsa
 Pagbukud-bukurin ayon sa Alpabeto
 Idagdag ang '%s' sa pila
 Mag-browse
@@ -107,7 +107,7 @@ Bumaba sa pila
 Sigurado ka bang gusto mong tanggalin sa pila
 Sigurado ka bang gusto mong i-clear ang BUONG pila?
 Magdagdag ng 3 random na kanta
-Alisin lahat
+I-clear lahat
 Walang laman ang pila
 Nakapila
 Tanggalin
@@ -131,7 +131,7 @@ I-click ang dropdown para magpakita ng higit pang mga resulta
 Link:
 Mga Magagamit na Kanta
 Gusto mo bang baguhin ang display name ng taong gumagamit ng device na ito? Lalabas ito sa tabi ng mga nakapila na kanta. Kasalukuyan:
-Gumagamit ngayon
+Kasalukuyang gumagamit
 Mga setting
 OpenHomeKaraoke
 Sigurado ka bang gusto mong umalis?
@@ -142,7 +142,7 @@ Sigurado ka bang gusto mong palawakin ang filesystem? Ire-reboot nito ang iyong 
 Impormasyon
 Magagamit na URL QR code upang ibahagi sa isang kaibigan:
 OS
-Paggamit ng disk
+Paggamit ng Disk
 Alaala
 Screen Capture
 Vocal Splitter
@@ -168,7 +168,7 @@ Kung huminto sa paggana ang mga pag-download o paghahanap, malamang na ayusin it
 I-update ang youtube-dl
 Maaaring mabigo ang link sa pag-update na ito sa itaas kung wala kang tamang mga pahintulot sa file. Suriin ang OpenHomeKaraoke log para sa mga error.
 Pagsara
-Huwag lamang hilahin ang plug! Palaging isara nang maayos ang iyong server upang maiwasan ang pagkasira ng data.
+Huwag lang hilahin ang plug! Palaging isara nang maayos ang iyong server upang maiwasan ang pagkasira ng data.
 Ihinto ang OpenHomeKaraoke
 I-reboot ang System
 Sistema ng Pagsara
@@ -178,8 +178,8 @@ Kung kaka-install mo lang ng pre-built na OpenHomeKaraoke pi image at ang iyong 
 I-disable ang admin mode
 Paganahin ang admin mode
 mag log out
-mag log in
-Info ng sistema
+mag-log in
+Impormasyon ng System
 Bahay
 Baguhin ang Wika
 Mangyaring pumili ng wika
@@ -192,7 +192,7 @@ Idinagdag ang kanta sa pila!
 Nabigong i-queue ang kanta!
 Impormasyon at Mga Setting ng System
 Volume Normalization
-Ang iba't ibang kanta ay kadalasang may iba't ibang volume. Ang pagpapagana ng volume normalization ay tatakbo muna ng <i>ffmpeg</i> upang makalkula ang pandaigdigang volume ng isang kanta at awtomatikong isaayos ang volume ng player upang ang bawat kanta ay tumunog nang pantay na malakas.
+Ang iba't ibang kanta ay kadalasang may iba't ibang volume. Ang pagpapagana ng volume normalization ay tatakbo muna ng <i>ffmpeg</i> upang kalkulahin ang pandaigdigang volume ng isang kanta at awtomatikong ayusin ang volume ng player upang ang bawat kanta ay tumunog nang pantay na malakas.
 Landas sa pag-download ng library ng kanta
 Kabuuang bilang ng mga kanta
 Ipakita/Itago ang Subtitle
@@ -222,10 +222,32 @@ I-trim ang kanta:
 Ayusin ang volume ng kanta:
 Oras ng pagsisimula:
 Oras ng pagtatapos:
-Orihinal na Dami (dB):
+Orihinal na Dami (dBFS):
 Hindi mahanap ang anumang kanta na tumutugma sa "%s".
 Idinagdag ang "%s" sa pila.
 Pakipili ang (mga) kanta na idaragdag:
-PAWALANG-BISA
+I-UNDO
 Isara
 Idagdag
+Tagal ng video:
+Maghanap ng isang kanta sa pamamagitan ng pagbigkas ng pamagat nito
+Gumagamit ka ng Chrome browser na sumusuporta sa treat-insecure-origin-as-secure flag, gusto mo bang idagdag ang kasalukuyang URL dito?
+Pakikopya ang 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' sa clipboard at i-paste ito sa bagong tab.
+Kailangan mong baguhin ang setting ng seguridad sa browser ng Firefox upang payagan ang pag-access ng mikropono sa website ng HTTP, gusto mo bang magpatuloy?
+Mangyaring buksan ang 'about:config' sa isang bagong tab at itakda ang 'media.getusermedia.insecure.enabled' at 'media.devices.insecure.enabled'.
+Browser KTV player
+Gumagamit ang AUTO ng mpv kapag naka-install (pagbabago ng pitch-shift/audio-track nang hindi nire-restart ang player), kung hindi man ay VLC. Isinasara ng WEB ang GUI KTV player at i-host ito sa isang webpage. Magkakabisa mula sa susunod na kanta.
+Audio ng browser ng TV
+Ang kalidad ay nagde-decode ng mga track sa TV browser at pinagsasama ang mga vocal/non-vocal track (nangangailangan ng mas maraming memory at CPU). Ang ilaw ay nagpe-play ng isang track sa isang pagkakataon (para sa mga mahihinang TV). Magkakabisa mula sa susunod na kanta.
+Lumipat sa TV browser player
+Buksan ang address na ito sa web browser ng TV:
+Ilunsad din ito sa isang browser sa karaoke machine ngayon? (Ang window ng lokal na manlalaro ay isasara sa alinmang paraan.)
+Oo
+Hindi
+Kanselahin
+I-reset sa 0
+AUTO
+WEB (TV browser)
+Kalidad
+Liwanag
+Ipakita ang lahat ng kanta

@@ -1,4 +1,4 @@
-čeština
+český
 Nesprávné heslo správce!
 Odhlášen z režimu správce!
 Přidáno %s náhodných stop
@@ -15,7 +15,7 @@ Smazáno z fronty:
 Chyba při mazání z fronty:
 Stahování zahájeno:
 Po dokončení bude přidán do fronty.
-Po dokončení se objeví v seznamu „dostupných skladeb“.
+Po dokončení se objeví v seznamu "dostupných skladeb".
 Chyba: Tuto skladbu nelze smazat, protože je v aktuální frontě:
 Skladba smazána:
 Chyba: Nebyl zadán žádný parametr skladby!
@@ -26,9 +26,9 @@ Přejmenován soubor: '%s' na '%s'
 Chyba: Nebyly zadány žádné parametry názvu souboru!
 Neznámý
 Běh
-Zastavil
- (pouze CPU)
- (GPU povoleno)
+Zastaveno
+(pouze CPU)
+(GPU povoleno)
 Aktualizace youtube-dl! Mělo by to trvat minutu nebo dvě...
 Nemáte oprávnění aktualizovat youtube-dl
 Nemáte povolení k vypnutí
@@ -42,7 +42,7 @@ Rozšiřování souborového systému a restartování systému nyní!
 Nelze rozšířit fs na jiných zařízeních než malina pi!
 Nemáte oprávnění ke změně velikosti souborového systému
 Cesta Youtube-dl nebyla nalezena a pip se nepodařilo nainstalovat!
-Cesta VLC nenalezena!
+Cesta VLC nebyla nalezena!
 cesta k omxplayeru nebyla nalezena!
 Vytvoření cesty ke stažení:
 Wifi/síť není připojena. Vypínání za 10s...
@@ -55,7 +55,7 @@ Připojte další zařízení/smartphone k Wifi AP: '%s'
 Poté nasměrujte jeho prohlížeč na: '%s://%s%s' a postupujte podle pokynů.
 Další:
 Přidal:
-Nyní hraje:
+Nyní se hraje:
 Režim správce povolen!
 Zvýšení zpoždění zvuku vám poskytne více času na přečtení textu, než zazpíváte další větu.
 Snížení zpoždění titulků vám poskytne více času na přečtení textu, než zazpíváte další větu.
@@ -63,7 +63,7 @@ Půltón je také známý jako poloviční krok. Je to nejmenší interval použ
 Rozdělovač hlasu založený na DNN je povolen. OpenHomeKaraoke používá PyTorch (od Facebooku) k provozování hluboké neuronové sítě k rozdělení instrumentálního a vokálního zvuku v každé stopě, což vede ke stereo zvuku.
 Ovládání přehrávače
 Hudba
-Smíšený
+Smíšené
 Hlas
 Změnit klíč
 Momentálně se nic nehraje.
@@ -71,7 +71,7 @@ Momentálně se nic nehraje.
 Tuto skladbu jste nepřidali vy. Opravdu chcete tuto stopu restartovat?
 Tuto skladbu jste nepřidali vy. Opravdu chcete tuto stopu přeskočit?
 Ovládání přehrávače
-Nyní hraje
+Právě se přehrává
 Další píseň
 Hledat na:
 Zpoždění zvuku (s)
@@ -81,14 +81,14 @@ Přehrát/Pozastavit
 Přeskočit aktuální skladbu
 Snížit hlasitost
 Nastavte hlasitost
-Zvýšit hlasitost
+Zvýšení hlasitosti
 Snižte zpoždění titulků
 Nastavte zpoždění titulků
 Zvyšte zpoždění titulků
 Snížit zpoždění zvuku
 Nastavte zpoždění zvuku
 Zvyšte zpoždění zvuku
- půltóny
+půltóny
 Zadejte prosím své jméno. To se zobrazí vedle skladeb zařazených do fronty z tohoto zařízení.
 Skladba přidána do fronty:
 Skladba již ve frontě:
@@ -110,31 +110,31 @@ Přidejte 3 náhodné skladby
 Vymazat vše
 Fronta je prázdná
 Fronta
-Vymazat
+Smazat
 Dostupné skladby v místní knihovně
 Skladba přidána do fronty:
 Skladba je již ve frontě:
 Hledat / Přidat nový
-Vyhledávání
+Hledat
 Fronta
 Hledat pouze zápasy Karaoke
-Pokročilý
+Pokročilé
 Zadejte skladbu (název/interpreta) pro vyhledání dostupných skladeb a kliknutím na 'Fronta' ji přidejte do fronty.
-Pokud se skladba v rozevírací nabídce „Dostupné skladby“ nezobrazuje, klikněte na „Hledat“ a najděte ji na Youtube.
+Pokud se skladba nezobrazuje v rozevírací nabídce „Dostupné skladby“, klikněte na „Hledat“ a najděte ji na YouTube.
 URL pro přímé stažení z YouTube:
 Po stažení přidat do fronty
 Zahrnout titulky
-Stažení
+Stáhnout
 Hledání na YouTube
 Výsledky hledání pro
 Kliknutím na rozbalovací nabídku zobrazíte další výsledky
-Odkaz:
+odkaz:
 Dostupné skladby
-Chcete změnit zobrazované jméno osoby používající toto zařízení? To se zobrazí vedle skladeb ve frontě. Aktuální:
-Současný uživatel
+Chcete změnit zobrazované jméno osoby používající toto zařízení? To se zobrazí vedle skladeb ve frontě. aktuální:
+Aktuální uživatel
 Nastavení
 OpenHomeKaraoke
-Jste si jisti, že chcete skončit?
+Opravdu chcete skončit?
 Opravdu chcete vypnout?
 Opravdu chcete restartovat?
 Opravdu chcete aktualizovat Youtube-dl právě teď? Aktuální a čekající stahování může selhat.
@@ -155,7 +155,7 @@ Použijte DNN
 Standardní MTV audio má dva stereo kanály (L a R) zakódované takovým způsobem, že: L-R je nástrojová stopa, L+R je vokální stopa. Jednoduchým odečtením nebo přidáním dvou stereo kanálů tedy můžeme získat instrumentální a vokální stopu v mono zvuku. Vestavěný rozdělovač vokálů založený na DNN (hluboké neuronové síti) OpenHomeKaraoke používá algoritmus AI k samostatnému rozdělení instrumentálního a vokálního zvuku v každé stereo stopě, což vede ke stereo instrumentálním a vokálním stopám.
 Zastavte splitter
 Restartujte Splitter
-Vokální splitter (který podporuje odečítání založené na DNN i stereo) běží jako samostatný proces na pozadí a generuje instrumentální/vokální zvukový soubor pro každou skladbu.
+Vokální rozdělovač (který podporuje odečítání založené na DNN i stereo) běží jako samostatný proces na pozadí a generuje instrumentální/vokální zvukový soubor pro každou skladbu.
 Znovu synchronizujte zvuk a video:
 Zastavit Streamer
 Restartujte Streamer
@@ -167,32 +167,32 @@ Aktualizace
 Pokud stahování nebo vyhledávání přestalo fungovat, aktualizace youtube-dl to pravděpodobně opraví. Aktuální nainstalovaná verze je:
 Aktualizujte youtube-dl
 Tento odkaz na aktualizaci výše může selhat, pokud nemáte správná oprávnění k souboru. Zkontrolujte protokol OpenHomeKaraoke, zda neobsahuje chyby.
-Vypnout
+Vypnutí
 Nevytahujte jen zástrčku! Vždy řádně vypněte server, aby nedošlo k poškození dat.
 Ukončete OpenHomeKaraoke
-Restartovat systém
+Restartujte systém
 Vypínací systém
-jiný
+Jiné
 Rozbalte souborový systém Raspberry Pi
 Pokud jste právě nainstalovali předem vytvořený obraz OpenHomeKaraoke pi a vaše SD karta je větší než 4 GB, možná budete chtít rozšířit souborový systém, abyste využili zbývající místo. Musíte to udělat pouze jednou. Tím se systém restartuje.
 Zakázat režim správce
 Povolit režim správce
 odhlásit se
 přihlásit se
-Systémová informace
-Domov
+Informace o systému
+Domů
 Změnit jazyk
 Vyberte prosím jazyk
 Systémový jazyk
 Aktuální jazyk systému:
 Tím se změní jazyk backendového systému OpenHomeKaraoke, který se zobrazí na televizní obrazovce; navíc každý připojující se uživatel může také změnit svůj příslušný jazyk webového uživatelského rozhraní na tlačítku zeměkoule v nabídce vpravo nahoře.
 Stahování bylo úspěšně dokončeno!
-Stažení se nezdařilo!
+Stahování se nezdařilo!
 Skladba přidána do fronty!
 Skladbu se nepodařilo zařadit do fronty!
 Systémové informace a nastavení
 Normalizace hlasitosti
-Různé skladby mají často různou hlasitost. Po povolení normalizace hlasitosti se nejprve spustí <i>ffmpeg</i>, která vypočítá celkovou hlasitost skladby a automaticky upraví hlasitost přehrávače tak, aby každá skladba zněla stejně hlasitě.
+Různé skladby mají často různou hlasitost. Po povolení normalizace hlasitosti se nejprve spustí <i>ffmpeg</i>, aby se vypočítala celková hlasitost skladby a automaticky se nastaví hlasitost přehrávače tak, aby každá skladba zněla stejně hlasitě.
 Cesta ke stažení knihovny písní
 Celkový počet skladeb
 Zobrazit/skrýt titulky
@@ -222,10 +222,32 @@ Ořízněte píseň:
 Upravte hlasitost skladby:
 Čas zahájení:
 Čas ukončení:
-Původní hlasitost (dB):
+Původní hlasitost (dBFS):
 Nelze najít žádnou skladbu odpovídající "%s".
 Přidáno „%s“ do fronty.
 Vyberte skladby, které chcete přidat:
-VRÁTIT
+ZPĚT
 Zavřít
 Přidat
+Délka videa:
+Vyhledejte skladbu vyslovením jejího názvu
+Používáte prohlížeč Chrome, který podporuje příznak treat-insecure-origin-as-secure, chcete do něj přidat aktuální URL?
+Zkopírujte prosím „chrome://flags/#unsafely-treat-insecure-origin-as-secure“ do schránky a vložte jej na novou kartu.
+Potřebujete změnit nastavení zabezpečení v prohlížeči Firefox, abyste povolili přístup k mikrofonu na webu HTTP, chcete pokračovat?
+Otevřete prosím 'about:config' na nové kartě a nastavte 'media.getusermedia.insecure.enabled' a 'media.devices.insecure.enabled'.
+Prohlížeč KTV přehrávač
+AUTO používá při instalaci mpv (změna pitch-shift/audio-track bez restartování přehrávače), jinak VLC. WEB zavře GUI KTV přehrávač a hostuje jej na webové stránce. Použije se od následující skladby.
+Zvuk televizního prohlížeče
+Kvalita dekóduje stopy v televizním prohlížeči a spojí vokální/nevokální stopy (potřebuje více paměti a CPU). Light přehrává jednu skladbu po druhé (pro slabé TV). Použije se od následující skladby.
+Přepněte na přehrávač televizního prohlížeče
+Otevřete tuto adresu ve webovém prohlížeči televizoru:
+Spustit ji nyní také v prohlížeči na karaoke zařízení? (Okno místního přehrávače se v obou případech zavře.)
+Ano
+Ne
+Zrušit
+Resetovat na 0
+AUTO
+WEB (TV prohlížeč)
+Kvalita
+Světlo
+Zobrazit všechny skladby

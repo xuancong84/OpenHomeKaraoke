@@ -24,11 +24,11 @@ Guhertina pelê stranê
 Çewtî Di Guherandina navê pelê de: '%s' bo '%s'. Navê pelê jixwe heye.
 Navê pelê hat guhertin: '%s' bû '%s'
 Çewtî: Parametreyên navê pelê nehatin diyarkirin!
-Nenas
+Unknown
 Running
 Rawestiyan
- (Tenê CPU)
- (GPU çalak kirin)
+(Tenê CPU)
+(GPU çalak kirin)
 youtube-dl nûvekirin! Divê yek an du hûrdeman bigire ...
 Destûra we tune ku hûn youtube-dl nûve bikin
 Destûra we ya girtinê nîne
@@ -51,18 +51,18 @@ Ji bo dîmendera TV-yê, pê ve girêdin
 F bikirtînin da ku tev-ekranê biguherînin
 ESC bikirtînin da ku hûn dev ji OpenHomeKaraoke berdin
 Moda sazkirinê ya RaspiWifiConfig hate dîtin!
-Amûrek/smartphone din bi Wifi AP-ê ve girêdin: '%s'
-Paşê geroka wê nîşan bide: '%s://%s%s' û rêwerzan bişopîne.
+Amûrek/smartphone din bi Wifi AP ve girêdin: '%s'
+Dûv re geroka wê nîşan bide: '%s://%s%s' û rêwerzan bişopîne.
 Dûv re:
 Zêdekirin ji hêla:
 Niha dilîze:
 Moda rêveberiyê hate dayîn!
 Zêdekirina derengiya deng dê bêtir wext bide we ku hûn stranan bixwînin berî ku hevoka din bistirên.
 Kêmkirina derengiya jêrnivîsê dê bêtir wext bide we ku hûn gotinên stranan bixwînin berî ku hevoka din bistirên.
-Nîvek jî wekî nîv-gavek tê zanîn. Ew navbera herî piçûk e ku di muzîka klasîk a rojavayî de tê bikar anîn, bi qasî duwazdehek oktavê an nîv tonekê ye.
-Parçekirina dengbêja-bingeha DNN-ê çalak e. OpenHomeKaraoke PyTorch (ji hêla Facebook) ve bikar tîne da ku torgilokek neuralî ya kûr bixebitîne da ku di her rêkê de dengê enstruman û dengbêjî parçe bike û dengê stereo derxe.
+Nîvek jî wekî nîv-gavek tê zanîn. Ew navbera herî piçûk e ku di muzîka klasîk a rojavayî de tê bikar anîn, bi qasî diwazdehê oktavê an nîv tonekê ye.
+Parçekirina dengbêja-bingeha DNN-ê çalak e. OpenHomeKaraoke PyTorch (ji hêla Facebook) ve bikar tîne da ku torgilokek neuralî ya kûr bixebitîne da ku di her rêkê de dengê amûr û dengbêjî parçe bike û dengê stereo derxe.
 Player Control
-Mûzîk
+Music
 Mixed
 Deng
 Biguherîne Key
@@ -88,7 +88,7 @@ Derengiya Binnivîsê Zêde Bike
 Derengiya Dengê Kêm bikin
 Derengiya Dengê Set
 Derengiya Dengê Zêde bikin
- nîvtûn
+nîvtûn
 Ji kerema xwe navê xwe binivîse. Ev ê li kêleka stranên ku hûn ji vê cîhazê di rêzê de dihêlin xuya bibe.
 Stran li rêzê hat zêdekirin:
 Stran jixwe di rêzê de ye:
@@ -99,7 +99,7 @@ Browse
 Li gorî 'Dîrok' hat veqetandin
 Li gorî 'Alfabetîk'
 songs
-nîşan dide <b>{start} - {end}</b> {record_name}, bi tevahî <b>{total}</b> {record_name}
+nîşan dide <b>{start} - {end}</b> {record_name}, bi tevayî <b>{total}</b> {record_name}
 hat dîtin <b>{found}</b> {record_name}, nîşan dide <b>{start} - {end}</b> {record_name}
 Edit song
 Di dorê de hilkişin jor
@@ -109,16 +109,16 @@ Ma hûn pê bawer in ku hûn dixwazin TEMÛ dorê paqij bikin?
 3 stranên rasthatî lê zêde bikin
 Hemî paqij bike
 Dorê vala ye
-Mar
+Queue
 Jêbirin
 Stranên ku di pirtûkxaneya herêmî de hene
 Stranek li rêzê zêde kir:
 Stran jixwe di rêzê de ye:
 Lêgerîn / Nû lê zêde bike
-Gerr
-Mar
+Search
+Queue
 Tenê maçên Karaoke bigerin
-Pêşveçû
+Pêşketî
 Stranek (sernav/hunermend) binivîsin da ku li stranên berdest bigerin û 'Queue' bikirtînin da ku wê li rêzê zêde bikin.
 Ger stran di pelika "Stranên Berdest" de xuya nebe, ji bo dîtina wê li ser Youtubeê bikirtînin 'Lêgerîn'.
 URL-ya YouTube-ê rasterast dakêşin:
@@ -128,9 +128,9 @@ Download
 Lêgerîna YouTube ji bo
 Encamên lêgerînê ji bo
 Bişkojka dakêşanê bikirtînin da ku encamên bêtir nîşan bidin
-Girêk:
+Girêdan:
 Stranên Berdest
-Ma hûn dixwazin navê xuyangê yê kesê ku vê cîhazê bikar tîne biguherînin? Ev ê li kêleka stranên rêzkirî nîşan bide. Vêga:
+Ma hûn dixwazin navê xuyangê yê kesê ku vê cîhazê bikar tîne biguherînin? Ev ê li kêleka stranên rêzkirî nîşan bide. Niha:
 Bikarhênerê niha
 Settings
 OpenHomeKaraoke
@@ -139,11 +139,11 @@ Ma tu bi rastî dixwazî ​​bigirî?
 Ma hûn guman dikin ku hûn dixwazin ji nû ve bidin destpêkirin?
 Ma hûn guman dikin ku hûn dixwazin niha Youtube-dl nûve bikin? Dibe ku dakêşandinên heyî û yên li bendê têk biçin.
 Ma hûn guman dikin ku hûn dixwazin pergala pelan berfireh bikin? Ev ê raspberry pi-ya we ji nû ve dest pê bike.
-Agahî
+Information
 Koda QR ya URL-ya kêrhatî ku bi hevalek re parve bike:
 OS
 Bikaranîna Dîskê
-Bîr
+Bîranîn
 Screen Capture
 Splitter Vocal
 Guhertoya Youtube-dl (yt-dlp).
@@ -152,35 +152,35 @@ Vebijêrkên Kontrolê yên Pêşkeftî
 Moda dabeşkerê deng:
 L-R/L+R bikar bînin
 DNN bikar bînin
-Dengê MTV-ya standard du kanalên stereo (L û R) bi vî rengî têne kod kirin ku: L-R rêça amûrê ye, L+R rêça dengbêjê ye. Bi vî rengî, bi tenê kêmkirin an lê zêdekirina du kanalên stereo, em dikarin di dengê mono de rêça instrumental û dengbêjiyê bistînin. Parçekera dengbêjî ya li ser bingeha DNN-ê (tora neuralî ya kûr) ya OpenHomeKaraoke algorîtmaya AI-ê bikar tîne da ku dengê amûr û dengbêj di her rêça stereo de bi rengek serbixwe veqetîne û di encamê de rêyên stereo yên instrumental û dengbêjî peyda bike.
+Dengê MTV-ya standard du kanalên stereo (L û R) bi vî rengî têne kod kirin ku: L-R rêça amûrê ye, L+R rêça dengbêjê ye. Bi vî rengî, bi tenê kêmkirin an lê zêdekirina du kanalên stereo, em dikarin di dengê mono de rêça instrumental û dengbêjiyê bistînin. Parçekera dengbêjê ya li ser bingeha DNN-ê (tora neuralî ya kûr) ya OpenHomeKaraoke algorîtmaya AI-ê bikar tîne da ku di her rêça stereo de dengê instrumental û dengbêjî bi rengek serbixwe veqetîne û di encamê de rêyên stereo yên amûr û dengbêjî vedigire.
 Stop Splitter
 Splitter ji nû ve bidin destpêkirin
-Dabeşkirina dengbêjê (ku hem jêbirina DNN-based û hem jî stereo piştgirî dike) wekî pêvajoyek cihêreng di paşperdeyê de dimeşe, ji bo her stranê pelê dengî ya instrumental/vokal çêdike.
+Splittera dengbêjî (ku hem jêbirina DNN-based û hem jî stereo piştgirî dike) wekî pêvajoyek cihêreng di paşperdeyê de dimeşe, ji bo her stranê pelê dengî ya amûr/vokal çêdike.
 Deng û vîdyoyê ji nû ve hevdeng bikin:
 Streamer rawestînin
 Streamer ji nû ve bidin destpêkirin
 Ev tenê bandorê li lîstina KTV-yê bi geroka webê dike. Ji nû ve destpêkirina girtina-û-vekişandina ekranê hevdengkirina deng/vîdyoyê baştir dike, di heman demê de derengiya di navbera server û gerokê de jî kêm dike.
 Lîsteya stranan nûve bikin:
 Pelrêça stranê dîsa bişopîne
-Pêdivî ye ku hûn tenê vê yekê bikin ger dema ku OpenHomeKaraoke xebitî we bi destan pelan li pelrêça dakêşanê kopî kir.
+Pêdivî ye ku hûn tenê vê yekê bikin heke we pelan bi destan li pelrêça dakêşanê kopî kir dema ku OpenHomeKaraoke dimeşiya.
 Updates
 Ger dakêşandin an lêgerînan nexebitin, nûvekirina youtube-dl belkî wê rast bike. Guhertoya sazkirî ya heyî ev e:
 YouTube-dl-ê nûve bikin
-Dibe ku ev girêdana nûvekirinê ya li jor têk biçe ger ku hûn destûrnameyên pelê yên rast nebin. Ji bo xeletiyan têketin OpenHomeKaraoke kontrol bikin.
-Temirandin
+Dibe ku ev zencîreya nûvekirinê ya li jor têk biçe ger ku hûn destûrnameyên pelê yên rast nebin. Ji bo xeletiyan têketin OpenHomeKaraoke kontrol bikin.
+Shutdown
 Ne tenê fîşê bikişînin! Her gav servera xwe bi rêkûpêk rawestînin da ku ji xirabûna daneyan dûr nekevin.
 OpenHomeKaraoke derkeve
 Pergala Reboot
 System Shutdown
-Yên din
+Other
 Pergala pelên Raspberry Pi berfireh bikin
 Ger we tenê wêneya OpenHomeKaraoke pi-ya pêş-avakirî saz kir û qerta SD-ya we ji 4 GB mezintir e, dibe ku hûn bixwazin pergala pelan berfireh bikin da ku cîhê mayî bikar bînin. Hûn tenê hewce ne ku vê yekê carekê bikin. Ev ê pergalê ji nû ve dest pê bike.
 Moda rêveberiyê neçalak bike
 Moda rêveberê çalak bike
-derkeve
+derketin
 têketinê
 Agahdariya pergalê
-Xane
+Home
 Ziman biguherînin
 Ji kerema xwe ziman hilbijêrin
 Ziman Sîstem
@@ -193,7 +193,7 @@ Di rêza stranê de têk çû!
 Agahiyên Sîstemê & Mîhengan
 Normalîzasyona Volume
 Stranên cihê bi gelemperî dengên cûda hene. Çalakkirina normalîzekirina dengdanê dê pêşî <i>ffmpeg</i> bixebite da ku qebareya gerdûnî ya stranekê hesab bike û bixweber dengê lîstikvanê rast bike da ku her stran bi heman rengî deng bide.
-Rêya daxistina pirtûkxaneya stranan
+Rêya dakêşana pirtûkxaneya stranan
 Hejmara tevahî stranan
 Binnivîsê nîşan bide/ veşêre
 Guhertina Leza
@@ -214,18 +214,40 @@ Ji kerema xwe sernavê stranê biaxivin û OK bikirtînin!
 Tenê malperên HTTPS dikarin bigihîjin mîkrofonê, hûn dixwazin beralî bikin malpera HTTPS?
 Ji kerema xwe destûra gihîştina mîkrofonê bidin!
 Biguherîne Navê Stranê:
-Rizgarkirin
+Save
 Vê stranê jêbirin
-Ma tu bi rastî dixwazî ​​vê stranê ji pirtûkxaneyê jê bibî?
+Ma tu bi rastî dixwazî vê stranê ji pirtûkxaneyê jê bibî?
 Daxwaza çewtiya parametreyê!
 Stran bişkînin:
 Dengê stranê eyar bikin:
 Dema destpêkirinê:
 Dema bidawîbûnê:
-Voluma Orjînal (dB):
+Voluma Orjînal (dBFS):
 Stranek li gorî "%s" nayê dîtin.
 "%s" li dorê zêde kir.
 Ji kerema xwe stran(ên) ji bo lê zêde bike hilbijêrin:
 UNDO
-Nêzîkî
-Lêzêdekirin
+Close
+Zêde bikin
+Demjimêra vîdyoyê:
+Bi gotina sernavê wê li stranekê bigerin
+Hûn geroka Chrome-ê bikar tînin ku ala derman-neewle-eslê-wek-ewle piştgirî dike, hûn dixwazin URL-ya heyî têxin nav wê?
+Ji kerema xwe 'chrome:/
+Pêdivî ye ku hûn mîhenga ewlehiyê di geroka Firefox-ê de biguhezînin da ku destûrê bide gihîştina mîkrofonê di malpera HTTP de, hûn dixwazin bidomînin?
+Ji kerema xwe 'about:config' di tabloyek nû de veke û 'media.getusermedia.insecure.enabled' û 'media.devices.insecure.enabled' saz bike.
+Browser player KTV
+AUTO dema ku tê saz kirin mpv-ê bikar tîne (guheztina pitch-shift / deng-track bêyî destpêkirina lîstikvan), wekî din VLC. WEB lîstikvanê GUI KTV digire û li ser malperek mêvandar dike. Ji strana din bandor dike.
+Dengê geroka TV
+Qalîteyê rêçikên di geroka TV-yê de şîfre dike û rêçikên dengbêj/ne-vokal tevlihev dike (pêdiviya bêtir bîranîn û CPU heye). Ronahî yek bi yek track dilîze (ji bo TV-yên qels). Ji strana din bandor dike.
+Veguheztina lîstikvanê geroka TV-yê
+Vê navnîşanê di geroka webê ya TV-yê de vekin:
+Di heman demê de wê niha di gerokek li ser makîneya karaoke de dest pê bikin? (Pencera lîstikvanê herêmî dê bi her awayî were girtin.)
+Yes
+No
+Betal bike
+Vegerîne 0
+AUTO
+WEB (Browser TV)
+Quality
+Light
+Hemî stranan nîşan bide

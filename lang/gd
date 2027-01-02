@@ -15,7 +15,7 @@ Air a sguabadh às a' chiudha:
 Thachair mearachd le sguabadh às a' chiudha:
 Thòisich luchdachadh sìos:
 Nuair a bhios e deiseil, thèid a chur ris a’ chiudha.
-Nuair a bhios e deiseil, nochdaidh e anns an liosta “òrain a tha ri fhaighinn”.
+Nuair a bhios e deiseil, nochdaidh e anns an liosta “òrain a tha rim faighinn”.
 Mearachd: Cha ghabh an t-òran seo a sguabadh às a chionn 's gu bheil e sa chiudha làithreach:
 Òran air a sguabadh às:
 Mearachd: Cha deach paramadair òran a shònrachadh!
@@ -27,8 +27,8 @@ Mearachd: Cha deach paramadair ainm faidhle a shònrachadh!
 Neo-aithnichte
 A' ruith
 Sguir
- (CPU a-mhàin)
- (GPU air a chomasachadh)
+(CPU a-mhàin)
+(GPU air a chomasachadh)
 Ag ùrachadh youtube-dl! Bu chòir dha mionaid no dhà a thoirt...
 Chan eil cead agad youtube-dl ùrachadh
 Chan eil cead agad dùnadh sìos
@@ -52,12 +52,12 @@ Brùth F gus làn-sgrìn a thogail
 Brùth ESC gus stad a chuir air OpenHomeKaraoke
 Modh rèiteachaidh RaspiWifiConfig air a lorg!
 Ceangail inneal/fòn cliste eile ris an AP Wifi: '%s'
-An uairsin comharraich a bhrobhsair gu: '%s://%s%s' agus lean an stiùireadh.
+An uairsin comharraich am brabhsair aige gu: '%s:: //%s%s' agus lean an stiùireadh.
 Suas an ath cheum:
 Air a chur ris le:
 A' cluich a-nis:
 Modh rianachd air a bhuileachadh!
-Bheir àrdachadh dàil claisneachd barrachd ùine dhut airson faclan a leughadh mus seinn thu an ath sheantans.
+Bheir àrdachadh dàil claisneachd barrachd ùine dhut faclan a leughadh mus seinn thu an ath sheantans.
 Bheir lùghdachadh dàil fo-thiotalan barrachd ùine dhut airson faclan a leughadh mus seinn thu an ath sheantans.
 Canar leth-cheum cuideachd ri semitone. Is e seo an eadar-ama as lugha a thathas a’ cleachdadh ann an ceòl clasaigeach an Iar, co-ionann ri dusan de ochdamh no leth thòn.
 Tha splitter gutha stèidhichte air DNN air a chomasachadh. Bidh OpenHomeKaraoke a’ cleachdadh PyTorch (le Facebook) gus lìonra neural domhainn a ruith gus fuaim ionnsramaid is gutha a roinn anns gach slighe ag adhbhrachadh fuaim stereo.
@@ -88,7 +88,7 @@ Meudaich dàil fo-thiotal
 Lùghdaich dàil claisneachd
 Suidhich dàil claisneachd
 Meudaich dàil claisneachd
- leth-thonn
+leth-thonn
 Feuch an cuir thu a-steach d’ ainm. Nochdaidh seo ri taobh nan òran a tha thu a’ ciudha suas bhon inneal seo.
 Òran air a chur ris a’ chiudha:
 Òran mu thràth anns a’ chiudha:
@@ -152,7 +152,7 @@ Roghainnean smachd adhartach
 Modh splitter gutha:
 Cleachd L-R/L+R
 Cleachd DNN
-Tha an dà sheanail stereo (L agus R) air an còdachadh ann an dòigh a tha: Is e LR an t-slighe ionnstramaid, is e L+R an t-slighe gutha. Mar sin, le bhith dìreach a’ toirt air falbh no a’ cur ris an dà sheanail stereo, gheibh sinn an t-slighe ionnsramaid is gutha ann am fuaim mono. Bidh an inneal-sgaraidh gutha stèidhichte aig OpenHomeKaraoke stèidhichte air DNN (lìonra neural domhainn) a’ cleachdadh algairim AI gus fuaim ionnsramaid is gutha a roinn anns gach slighe stereo gu neo-eisimeileach a’ leantainn gu slighean stereo ionnsramaid agus gutha.
+Tha an dà sheanail stereo (L agus R) air an còdachadh ann an dòigh a tha: Is e LR an t-slighe ionnstramaid, is e L+R an t-slighe gutha. Mar sin, le bhith dìreach a’ toirt air falbh no a’ cur ris an dà sheanail stereo, gheibh sinn an t-slighe ionnsramaid is gutha ann am fuaim mono. Bidh an inneal-sgaraidh gutha stèidhichte aig OpenHomeKaraoke stèidhichte air DNN (lìonra domhainn neural) a’ cleachdadh algairim AI gus fuaim ionnsramaid is gutha a roinn anns gach slighe stereo gu neo-eisimeileach a’ leantainn gu slighean stereo ionnsramaid agus gutha.
 Cuir stad air Splitter
 Ath-thòisich Splitter
 Bidh an splitter gutha (a bheir taic do gach cuid stèidhichte air DNN agus toirt air falbh stereo) a’ ruith mar phròiseas air leth air a’ chùl, a’ gineadh faidhle claisneachd ionnsramaid / guth airson gach òran.
@@ -167,7 +167,7 @@ Cha bu chòir gum feum thu seo a dhèanamh ach ma rinn thu leth-bhreac de fhaidh
 Ma sguir luchdachadh sìos no rannsachaidhean ag obair, is dòcha gun socraich an ùrachadh youtube-dl e. Is e an dreach stàlaichte làithreach:
 Luchdaich a-nuas youtube dl
 Dh’ fhaodadh an ceangal ùrachaidh seo fàiligeadh mura h-eil cead faidhle ceart agad. Thoir sùil air log OpenHomeKaraoke airson mearachdan.
-Dùin sìos
+Sguabadh sìos
 Na tarraing dìreach am plugan! Dùin am frithealaiche agad gu ceart an-còmhnaidh gus coirbeachd dàta a sheachnadh.
 Fàg OpenHomeKaraoke
 Ath-thòisich an t-siostam
@@ -177,8 +177,8 @@ Leudaich siostam faidhlichean Raspberry Pi
 Ma tha thu dìreach air an ìomhaigh pi OpenHomeKaraoke a chuir a-steach ro-làimh agus gu bheil a’ chairt SD agad nas motha na 4GB, is dòcha gum bi thu airson an siostam faidhle a leudachadh gus an àite a tha air fhàgail a chleachdadh. Chan fheum thu seo a dhèanamh ach aon turas. Bidh seo ag ath-thòiseachadh an t-siostam.
 Cuir à comas modh rianachd
 Cuir an comas modh rianachd
-Log a-mach
-Log a-steach
+log a-mach
+log a-steach
 Fiosrachadh mun t-siostam
 Dhachaigh
 Atharraich Cànan
@@ -203,7 +203,7 @@ Cliog gus astar ath-chluich a shuidheachadh
 Cliog gus iuchair / pitch ath-shuidheachadh
 Ath-shuidhich an iuchair
 Ath-shuidheachadh Luas
-Àrd chàileachd
+Càileachd àrd
 Cuir an t-òran ris a’ chiudha seinn às deidh an luchdachadh sìos a chrìochnachadh
 Luchdaich sìos fo-thiotalan (stèidhichte a-mhàin) anns a h-uile cànan ma tha iad rim faighinn
 Is dòcha gun toir luchdachadh sìos bhideothan àrd-inbhe ùine mhòr
@@ -222,10 +222,32 @@ Gearr an t-òran:
 Atharraich meud an òrain:
 Ùine tòiseachaidh:
 Ùine crìochnachaidh:
-Leabhar tùsail (dB):
+Leabhar tùsail (dBFS):
 Chan fhaigh sinn òran sam bith a fhreagras air "%s".
 Chaidh "%s" a chur ris a' chiudha.
-Feuch an tagh thu na h-òrain airson a chur ris:
+Feuch an tagh thu an t-òran(an) airson a chur ris:
 AONADH
 Dùin
 Cuir ris
+Fad a’ bhidio:
+Luchdaich a-nuas an t-òran a ' bruidhinn air an tiotal
+Tha thu a’ cleachdadh brabhsair Chrome a chuireas taic ri bratach treat-indure-origin-as-secure, a bheil thu airson an URL gnàthach a chur ris?
+Feuch an dèan thu lethbhreac de ‘chrome://flags/#unsafely-treat-insecure-origin-as-secure’ a-steach don bhòrd bhidio agus cuir a-steach e ann an taba ùr.
+Feumaidh tu an suidheachadh tèarainteachd ann am brabhsair Firefox atharrachadh gus cothrom a thoirt do mhicreofon air làrach-lìn HTTP, a bheil thu airson a dhol air adhart?
+Feuch an fosgail thu ‘about:config’ ann an taba ùr agus suidhich ‘media.getusermedia.insecure.enabled’ agus ‘media.devices.insecure.enabled’.
+Cluicheadair KTV brabhsair
+Bidh AUTO a’ cleachdadh mpv nuair a thèid a chuir a-steach (atharrachadh pitch-shift / audio-track gun cluicheadair ath-thòiseachadh), air neo VLC. Bidh WEB a’ dùnadh cluicheadair GUI KTV agus ga chumail air duilleag-lìn. Gabhaidh buaidh bhon ath òran.
+Fuaim brabhsair telebhisean
+Bidh càileachd a’ còdachadh nan slighean sa bhrobhsair Tbh agus a’ measgachadh slighean gutha / neo-ghuth (feumach air barrachd cuimhne agus CPU). Bidh solas a’ cluich aon shlighe aig an aon àm (airson Tbh lag). Gabhaidh buaidh bhon ath òran.
+Tionndaidh gu cluicheadair brabhsair Tbh
+Fosgail an seòladh seo ann am brabhsair-lìn an TBh:
+Cuideachd cuir air bhog e ann am brobhsair air an inneal karaoke a-nis? (Thèid an uinneag cluicheadair ionadail a dhùnadh an dara dòigh.)
+Seadh
+Chan eil
+Sguir dheth
+Ath-shuidheachadh gu 0
+AUTO
+WEB (brabhsair Tbh)
+Càileachd
+Solas
+Seall a h-uile òran a

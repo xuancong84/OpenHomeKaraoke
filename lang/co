@@ -1,4 +1,4 @@
-Corsu
+corsu
 Password amministratore sbagliata!
 Sconnessu da u modu amministratore!
 Aggiuntu %s tracce casuali
@@ -27,8 +27,8 @@ Errore: Nisun paràmetru di nome di file hè statu specificatu!
 Inconnu
 Corsa
 Fermatu
- (Solu CPU)
- (GPU attivatu)
+(Solu CPU)
+(GPU attivatu)
 Aghjurnà youtube-dl! Duverebbe piglià un minutu o dui ...
 Ùn avete micca permessu di aghjurnà youtube-dl
 Ùn avete micca permessu di chjude
@@ -50,17 +50,17 @@ Per selezziunà e canzoni, scansione QR o cunnetta
 Per a visualizazione di TV, cunnette à
 Pulsà F per cambià a pantalla piena
 Press ESC per abbandunà OpenHomeKaraoke
-U modu di installazione di RaspiWifiConfig rilevatu!
+U modu di cunfigurazione RaspiWifiConfig rilevatu!
 Cunnette un altru dispositivu/smartphone à l'AP Wifi: '%s'
-Dopu puntate u so navigatore à: '%s://%s%s' è seguite e struzzioni.
+Dopu puntate u so navigatore à: '%s://%s%s' è seguite l'istruzzioni.
 In seguitu:
 Aggiuntu da:
 Avà ghjucatu:
 Modu amministratore cuncessu!
 L'aumentu di u ritardu audio vi darà più tempu per leghje e parole prima di cantà a prossima frase.
 A diminuzione di u ritardu di i sottotitoli vi darà più tempu per leghje e parole prima di cantà a prossima frase.
-Un semitone hè ancu cunnisciutu cum'è mezzu passu. Hè u più chjucu intervallu utilizatu in a musica classica occidentale, uguali à un dodicesimu d'ottava o a mità di tonu.
-U splitter vocale basatu in DNN hè attivatu. OpenHomeKaraoke usa PyTorch (da Facebook) per eseguisce una rete neurale profonda per sparghje u sonu strumentale è vocale in ogni traccia chì dà origine à un sonu stereo.
+Un semitone hè ancu cunnisciutu com'è a mità di passu. Hè u più chjucu intervallu utilizatu in a musica classica occidentale, uguali à un dodicesimu d'ottava o a mità di tonu.
+U splitter vocale basatu in DNN hè attivatu. OpenHomeKaraoke usa PyTorch (da Facebook) per gestisce una rete neurale profonda per sparghje u sonu strumentale è vocale in ogni traccia chì dà origine à un sonu stereo.
 Cuntrolla di u ghjucatore
 Musica
 mistu
@@ -88,7 +88,7 @@ Aumentà u ritardu di i sottutituli
 Diminuisce u ritardu audio
 Stabbilisce u Delay Audio
 Aumente u ritardu audio
- semitoni
+semitoni
 Per piacè inserite u vostru nome. Stu vi mustrarà accantu à i canti vi fila da stu dispusitivu.
 Canzona aghjuntu à a fila:
 Canzona digià in fila:
@@ -119,8 +119,8 @@ Ricerca
 Coda
 Cerca solu i partiti di Karaoke
 Avanzatu
-Scrivite una canzone (titulu / artista) per circà i canti dispunibuli è cliccate "Queue" per aghjunghje à a fila.
-Se a canzone ùn hè micca apparsa in u menù drop-down "Canzoni dispunibili", cliccate "Ricerca" per truvà in Youtube.
+Scrivite una canzone (titulu / artista) per circà i canti dispunibili è cliccate "Queue" per aghjunghje à a fila.
+Se a canzone ùn hè micca apparsa in u menù dropdown "Canzoni dispunibili", cliccate "Ricerca" per truvà in Youtube.
 Url di scaricamentu direttu di YouTube:
 Aghjunghjite à a fila dopu a scaricamentu
 Includite sottutituli
@@ -152,22 +152,22 @@ Opzioni di cuntrollu avanzatu
 Modu di splitter vocale:
 Utilizà L-R/L+R
 Aduprate DNN
-L'audio MTV standard hà i dui canali stereo (L è R) codificati in modu chì: L-R hè a traccia di l'instrumentu, L + R hè a traccia vocale. Cusì, solu sottumettendu o aghjunghjendu i dui canali stereo, pudemu uttene a pista instrumentale è vocale in u sonu mono. U splitter vocale integratu basatu in DNN (rete neurale profonda) di OpenHomeKaraoke usa l'algoritmu AI per sparghje u sonu strumentale è vocale in ogni traccia stereo in modu indipindenti, risultatu in tracce strumentali è vocali stereo.
+L'audio MTV standard hà i dui canali stereo (L è R) codificati in modu chì: L-R hè a traccia di l'instrumentu, L + R hè a traccia vocale. Cusì, solu sottumettendu o aghjunghjendu i dui canali stereo, pudemu uttene a pista instrumentale è vocale in u sonu mono. U splitter vocale integratu basatu in DNN (rete neurale profonda) di OpenHomeKaraoke usa l'algoritmu AI per divide u sonu strumentale è vocale in ogni traccia stereo indipindentamente, risultatu in piste stereo strumentali è vocali.
 Stop Splitter
 Riavvia Splitter
-U splitter vocale (chì supporta a sottrazione basata in DNN è stereo) funziona cum'è un prucessu separatu in u sfondate, generendu un schedariu audio instrumentale / vocale per ogni canzone.
+U splitter vocale (chì supporta sia a sottrazione basata in DNN sia stereo) funziona cum'è un prucessu separatu in u fondu, generendu un schedariu audio instrumentale / vocale per ogni canzone.
 Risincronizza l'audio è u video:
 Stop Streamer
 Riavvia Streamer
 Questu solu afecta à ghjucà KTV via navigatore web. Riavvia a screen-capture-and-streaming mellora a sincronizazione audio / video, diminuisce ancu a latenza trà u servitore è u navigatore.
 Refresh a lista di canzoni:
 Rescannu u repertoriu di canzone
-Duvete bisognu di fà questu solu s'ellu avete copiatu manualmente i schedari à u cartulare di scaricamentu mentre OpenHomeKaraoke era in esecuzione.
+Duvete bisognu di fà questu solu s'ellu avete copiatu manualmente i fugliali in u cartulare di scaricamentu mentre OpenHomeKaraoke era in esecuzione.
 Aghjurnamenti
 Se i scaricamenti o e ricerche anu cessatu di travaglià, l'aghjurnamentu di youtube-dl probabilmente risolverà. A versione installata attuale hè:
 Aghjurnate youtube-dl
-Stu ligame di l'aghjurnamentu sopra pò fallu s'ellu ùn avete micca permessi adatti à u schedariu. Verificate u log OpenHomeKaraoke per errori.
-Chjodi
+Stu ligame di l'aghjurnamentu sopra pò fallu s'ellu ùn avete micca i permessi di u schedariu propiu. Verificate u log OpenHomeKaraoke per errori.
+Spegni
 Ùn tirate micca solu u plug! Sempre chjude u vostru servitore bè per evità a corruzzione di dati.
 Quit OpenHomeKaraoke
 Reboot System
@@ -177,7 +177,7 @@ Espandi u sistema di file Raspberry Pi
 Se avete appena installatu l'imagine OpenHomeKaraoke pi pre-custruita è a vostra carta SD hè più grande di 4GB, pudete vulete espansione u filesystem per utilizà u spaziu restante. Solu bisognu di fà questu una volta. Questu riavviarà u sistema.
 Disattivà u modu di amministratore
 Attivà u modu amministratore
-scunnettà si
+log out
 accede
 Info di u sistema
 A casa
@@ -185,7 +185,7 @@ Cambia lingua
 Per piacè sceglite a lingua
 Lingua di sistema
 Lingua di u sistema attuale:
-Questu cambia a lingua di u sistema di backend OpenHomeKaraoke chì si vede nantu à u screnu TV; in più, ogni utilizatore di cunnessione pò ancu cambià a so lingua rispettiva Web UI in u buttone globu in u menù di u dirittu-top.
+Questu cambia a lingua di u sistema di backend OpenHomeKaraoke chì si vede nantu à u screnu TV; in più, ogni utilizatore di cunnessione pò ancu cambià a so lingua rispettiva di l'UI Web in u buttone globu in u menù di u dirittu-top.
 Scaricamentu cumpletu cù successu!
 Scaricamentu fiascatu!
 Canzona aghjunta à a fila !
@@ -198,7 +198,7 @@ U numeru tutale di canzoni
 Mostra / Oculte u Subtitle
 Cambia a velocità
 Pudete cantà a canzone più veloce o più lenta cambiendu a velocità di riproduzione à 0.8x à 1.2x usendu a trackbar di velocità; per altre velocità di riproduzione, cliccate nant'à u valore di velocità per cambià.
-Cliccate per resettate a velocità di riproduzione à 1x
+Cliccate per resettà a velocità di riproduzione à 1x
 Cliccate per stabilisce a velocità di riproduzione
 Cliccate per resettà a chjave / pitch
 Reset Key
@@ -211,7 +211,7 @@ Salvà i paràmetri di Play
 Salvà i paràmetri di riproduzione per ogni canzone, questu include: ritardu di l'audio, ritardu di i sottotitoli, è s'ellu deve vede i sottotitoli.
 Aghjunghjite a canzone parlendu u titulu di a canzone
 Per piacè dì u titulu di a canzone è cliccate OK!
-Solu i siti HTTPS ponu avè accessu à u micrufonu, vulete reindirizzà à u situ HTTPS?
+Solu i siti web HTTPS ponu avè accessu à u micrufonu, vulete reindirizzà à u situ HTTPS?
 Per piacè cuncede u permessu per accede à u microfonu!
 Edite u nome di a canzone:
 Salvà
@@ -222,10 +222,32 @@ Tagliate a canzone:
 Aghjustate u voluminu di a canzone:
 Tempu di principiu:
 Tempu di fine:
-Volume originale (dB):
+Volume originale (dBFS):
 Ùn si pò truvà nisuna canzone chì currisponde à "%s".
 Aggiuntu "%s" in a fila.
 Per piacè sceglite a canzone (s) da aghjunghje:
 ANNULE
 Chiudi
 Add
+Durata Video:
+Cerca una canzone parlendu u so titulu
+Aduprate u navigatore Chrome chì sustene a bandiera trattatu-insecure-origin-as-secure, vulete aghjunghje l'URL attuale in questu?
+Per piacè copiate "chrome: // flags/#unsafely-treat-insecure-origin-as-secure" in u clipboard è incollà in una nova tabulazione.
+Avete bisognu di cambià a paràmetra di sicurità in u navigatore Firefox per permette l'accessu à u microfonu in u situ HTTP, vulete cuntinuà?
+Per piacè apre "about:config" in una nova tabulazione è stabilisce "media.getusermedia.insecure.enabled" è "media.devices.insecure.enabled".
+Browser lettore KTV
+AUTO usa mpv quandu hè stallatu (cambio di pitch-shift / audio-track senza riavvia u lettore), altrimenti VLC. WEB chjude u lettore GUI KTV è l'ospitu in una pagina web. Piglia l'effettu da a prossima canzone.
+Audio di u navigatore TV
+A qualità decodifica e tracce in u navigatore TV è mischja tracce vocali / non vocali (bisogna più memoria è CPU). Light riproduce una traccia à una volta (per i TV debuli). Piglia l'effettu da a prossima canzone.
+Cambia à u lettore di navigatore TV
+Aprite stu indirizzu in u navigatore web di a TV:
+Lanciallu ancu in un navigatore nantu à a macchina di karaoke avà? (A finestra di u lettore locale serà chjusa in ogni modu.)
+Iè
+No
+Cancella
+Resetta à 0
+AUTO
+WEB (navigatore TV)
+Qualità
+Luce
+Mostra tutte e canzoni

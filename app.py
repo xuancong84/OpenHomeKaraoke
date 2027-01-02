@@ -127,7 +127,7 @@ def status_thread():
 				tm = K.get_state().get('time', None)
 				if tm is None:
 					continue
-				ws_broadcast('home', f"seektrack.value={tm};$('#seektrack-val').text(getHHMMSS({tm}));")
+				ws_broadcast('home', f"seektick({tm})")
 				continue
 
 			K.status_dirty = False
@@ -354,7 +354,11 @@ def set_vocal_mode(mode):
 
 @app.route("/set_player/<mode>")
 def set_player(mode):
-	return '' if K.set_player_pref(mode.lower()) else ('Invalid player', 400)
+	if not K.set_player_pref(mode.lower()):
+		return 'Invalid player', 400
+	if mode.lower() == 'web' and request.args.get('launch') == '1' and not K.launch_tv_browser():
+		return 'Could not start a browser on the karaoke machine; open the /tv address manually.'
+	return ''
 
 
 @app.route("/norm_vol/<mode>", methods = ["GET"])
@@ -875,7 +879,7 @@ def info():
 		have_mpv = K.mpvclient is not None,
 		have_vlc = K.vlcclient is not None,
 		web_audio = K.web_audio,
-		web_only = K.web_only,
+		tv_url = K.url + '/tv',
 		show_player_option = K.use_vlc,
 		pikaraoke_version = VERSION,
 		download_path = K.download_path,
@@ -937,7 +941,7 @@ def f_info():
 		have_mpv = K.mpvclient is not None,
 		have_vlc = K.vlcclient is not None,
 		web_audio = K.web_audio,
-		web_only = K.web_only,
+		tv_url = K.url + '/tv',
 		show_player_option = K.use_vlc,
 		pikaraoke_version = VERSION,
 		download_path = K.download_path,
@@ -1362,8 +1366,6 @@ if __name__ == "__main__":
 	have_mpv = os.path.isfile(args.mpv_path) or bool(shutil.which(args.mpv_path))
 	if args.player_pref == 'auto' and platform == 'windows':
 		args.player_pref = 'vlc' if have_vlc else 'auto'	# mpv IPC over Windows named pipes is untested, only use it when requested
-	if args.player_pref == 'web':
-		args.hide_splash_screen = True		# the screen is the TV browser, there is no local window
 	if args.use_vlc:
 		if args.player_pref == 'mpv' and not have_mpv:
 			print("mpv not found: " + args.mpv_path + ", falling back to VLC")

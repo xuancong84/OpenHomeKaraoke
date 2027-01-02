@@ -34,6 +34,7 @@ class WebClient:
 		self._active = False
 		self._paused = False
 		self._time = 0.0
+		self._seek_to, self._seek_until = 0.0, 0.0
 		self._time_at = 0.0		# wall-clock time of the last report, to extrapolate between reports
 		self._length = 0
 		self._rate = 1.0
@@ -107,7 +108,10 @@ class WebClient:
 			return		# stale report of a previous song
 		t = m.get('t')
 		if t == 'st':
-			self._time = float(m.get('time', 0))
+			tm = float(m.get('time', 0))
+			if time.time() < self._seek_until and abs(tm - self._seek_to) > 3:
+				return		# sent before the TV got the seek: would put the position back
+			self._time = tm
 			self._time_at = time.time()
 			if m.get('len'):
 				self._length = float(m['len'])
@@ -343,6 +347,7 @@ class WebClient:
 		pos = self._position() + float(s) if s[:1] in '+-' else float(s)
 		pos = max(0.0, min(pos, self._length - 0.5) if self._length else pos)
 		self._time, self._time_at = pos, time.time()
+		self._seek_to, self._seek_until = pos, time.time() + 2.0
 		self.send({'c': 'seek', 't': pos})
 		return True
 

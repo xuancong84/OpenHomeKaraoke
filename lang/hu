@@ -1,4 +1,4 @@
-Magyar
+magyar
 Helytelen admin jelszó!
 Kijelentkezve adminisztrátori módból!
 %s véletlenszerű szám hozzáadva
@@ -27,8 +27,8 @@ Hiba: Nem adtak meg fájlnév paramétereket!
 Ismeretlen
 Futás
 Megállt
- (csak CPU)
- (GPU engedélyezve)
+(csak CPU)
+(GPU engedélyezve)
 youtube-dl frissítés! Kellene egy-két perc...
 Nincs engedélyed a youtube-dl frissítésére
 Nincs engedélye a leállításra
@@ -60,7 +60,7 @@ Adminisztrációs mód engedélyezve!
 A növekvő hangkésleltetés több időt biztosít a dalszövegek elolvasására, mielőtt elénekelné a következő mondatot.
 A feliratok késleltetésének csökkentése több időt biztosít a dalszövegek elolvasására, mielőtt elénekelné a következő mondatot.
 A félhangot féllépésnek is nevezik. Ez a klasszikus nyugati zenében használt legkisebb hangköz, amely egy oktáv tizenketted részével vagy fél hangszínnel egyenlő.
-A DNN-alapú énekelosztó engedélyezve van. Az OpenHomeKaraoke a PyTorch-ot (a Facebooktól) használja egy mély neurális hálózat működtetésére, hogy az egyes számokban megoszthassa a hangszeres és az énekhangot, ami sztereó hangzást eredményez.
+A DNN-alapú énekelosztó engedélyezve van. Az OpenHomeKaraoke a PyTorch-ot (a Facebooktól) használja egy mély neurális hálózat működtetésére, hogy az egyes számokban megoszthassa a hangszeres és az énekhangot, így sztereó hangzás keletkezik.
 Játékos vezérlés
 Zene
 Vegyes
@@ -73,23 +73,23 @@ Ezt a dalt nem te adtad hozzá. Biztos, hogy kihagyja ezt a számot?
 Játékos vezérlés
 Most játszik
 Következő dal
-Törekednek:
+Keresni:
 Hang késleltetés (mp)
 Felirat késleltetése (mp)
 Indítsa újra a dalt
 Lejátszás/Szünet
 Aktuális dal kihagyása
-Lehalkít
+Hangerő csökkentése
 Hangerő beállítása
-Hangerő fel
+Hangerő növelése
 Csökkentse a felirat késleltetését
 Feliratkésleltetés beállítása
 Növelje a felirat késleltetését
 Hang késleltetés csökkentése
 Hangkésleltetés beállítása
 Növelje az audio késleltetést
- félhangok
-Kérem írja be a nevét. Ez az eszközről a sorba állított dalok mellett jelenik meg.
+félhangok
+Kérjük, adja meg a nevét. Ez az eszközről a sorba állított dalok mellett jelenik meg.
 A dal felkerült a sorba:
 A dal már sorban áll:
 Rendezés dátum szerint
@@ -98,7 +98,7 @@ Rendezés ábécé szerint
 Tallózás
 "Dátum" szerint rendezve
 Rendezés "ábécé" szerint
-dalok
+dalokat
 <b>{start} - {end}</b> {record_name} megjelenítése, összesen <b>{total}</b> {record_name}
 megtalálva: <b>{found}</b> {record_name}, megjelenítve: <b>{start} - {end}</b> {record_name}
 Dal szerkesztése
@@ -107,10 +107,10 @@ Lépjen lejjebb a sorban
 Biztos, hogy törölni akarja a sorból?
 Biztosan törli a TELJES sort?
 Adj hozzá 3 véletlenszerű dalt
-Mindent kitöröl
+Minden törlése
 A sor üres
 Sor
-Töröl
+Törölje
 Elérhető dalok a helyi könyvtárban
 Dal hozzáadva a sorhoz:
 A dal már a sorban van:
@@ -118,7 +118,7 @@ Keresés / Új hozzáadása
 Keresés
 Sor
 Csak karaoke meccsek keresése
-Fejlett
+Haladó
 Írjon be egy dalt (cím/előadó) az elérhető dalok kereséséhez, majd kattintson a „Várólista” gombra, hogy hozzáadja a lejátszási sorhoz.
 Ha a dal nem jelenik meg az „Elérhető dalok” legördülő listában, kattintson a „Keresés” gombra, hogy megtalálja a Youtube-on.
 Közvetlen letöltés YouTube url:
@@ -126,15 +126,15 @@ Letöltés után adja hozzá a várólistához
 Feliratok szerepeltetése
 Letöltés
 Keresés a YouTube-on
-Keresés eredménye
-További eredmények megjelenítéséhez kattintson a legördülő menüre
+Keresési eredmények a következőre:
+Kattintson a legördülő menüre további eredmények megjelenítéséhez
 Link:
 Elérhető dalok
 Meg akarja változtatni az eszközt használó személy megjelenített nevét? Ez a sorban álló dalok mellett fog megjelenni. Jelenlegi:
 Jelenlegi felhasználó
-Beállítások
+Beállítások elemre
 OpenHomeKaraoke
-Biztosan ki szeretne lépni?
+Biztos benne, hogy ki akar lépni?
 Biztosan le akarod kapcsolni?
 Biztos, hogy újra akarod indítani?
 Biztos, hogy most frissíteni szeretné a Youtube-dl-t? A jelenlegi és a függőben lévő letöltések sikertelenek lehetnek.
@@ -142,8 +142,8 @@ Biztosan bővíteni szeretné a fájlrendszert? Ezzel újraindítja a Raspberry 
 Információ
 Praktikus URL QR-kód, amelyet megoszthat egy haverjával:
 OS
-Lemez használat
-memória
+Lemezhasználat
+Memória
 Képernyőfelvétel
 Vocal Splitter
 Youtube-dl (yt-dlp) verzió
@@ -152,7 +152,7 @@ Speciális vezérlési beállítások
 Énekosztó mód:
 Használja az L-R/L+R
 Használja a DNN-t
-A szabványos MTV hang a két sztereó csatornát (L és R) úgy kódolja, hogy: L-R a hangszersáv, L+R az éneksáv. Így a két sztereó csatorna egyszerű kivonásával vagy összeadásával mono hangzásban kaphatjuk meg a hangszeres és a vokális sávot. Az OpenHomeKaraoke beépített DNN-alapú (mély neurális hálózat) énekelosztója mesterséges intelligencia algoritmust használ a hangszer és az énekhang felosztására minden sztereó sávban egymástól függetlenül, így sztereó hangszeres és éneksávokat eredményez.
+A szabványos MTV hang a két sztereó csatornát (L és R) úgy kódolja, hogy: L-R a hangszersáv, L+R az éneksáv. Így a két sztereó csatorna egyszerűen kivonásával vagy összeadásával mono hangzásban kaphatjuk meg a hangszeres és vokális sávot. Az OpenHomeKaraoke beépített DNN-alapú (mély neurális hálózat) énekelosztója mesterséges intelligencia algoritmust használ a hangszer és az énekhang felosztására minden sztereó sávban egymástól függetlenül, így sztereó hangszeres és éneksávokat eredményez.
 Állítsa le a Splittert
 Indítsa újra a Splittert
 Az énekelosztó (amely mind a DNN-alapú, mind a sztereó kivonást támogatja) külön folyamatként fut a háttérben, minden dalhoz instrumentális/ének hangfájlt generálva.
@@ -162,32 +162,32 @@ Indítsa újra a Streamert
 Ez csak a KTV webböngészőn keresztüli lejátszását érinti. A képernyőrögzítés és streaming újraindítása javítja az audio/video szinkronizálást, valamint csökkenti a szerver és a böngésző közötti késleltetést.
 A dallista frissítése:
 Olvassa be újra a dalkönyvtárat
-Ezt csak akkor kell megtennie, ha manuálisan másolta át a fájlokat a letöltési könyvtárba, miközben az OpenHomeKaraoke futott.
+Ezt csak akkor kell megtennie, ha manuálisan másolta a fájlokat a letöltési könyvtárba, miközben az OpenHomeKaraoke futott.
 Frissítések
 Ha a letöltések vagy a keresések leálltak, a youtube-dl frissítése valószínűleg megoldja. A jelenlegi telepített verzió:
 Frissítse a youtube-dl-t
 A fenti frissítési hivatkozás meghiúsulhat, ha nem rendelkezik megfelelő fájlengedélyekkel. Ellenőrizze az OpenHomeKaraoke naplóját, hogy vannak-e hibák.
-Leállitás
+Leállítás
 Ne csak a dugót húzza ki! Mindig megfelelően állítsa le a szervert, hogy elkerülje az adatsérülést.
 Lépjen ki az OpenHomeKaraoke-ból
 Rendszer újraindítása
 Leállító rendszer
 Egyéb
 Bontsa ki a Raspberry Pi fájlrendszert
-Ha most telepítette az előre beépített OpenHomeKaraoke pi képet, és az SD-kártya nagyobb, mint 4 GB, érdemes lehet bővíteni a fájlrendszert, hogy kihasználja a fennmaradó helyet. Ezt csak egyszer kell megtennie. Ezzel újraindul a rendszer.
+Ha most telepítette az előre beépített OpenHomeKaraoke pi képet, és az SD-kártyája nagyobb, mint 4 GB, érdemes lehet bővíteni a fájlrendszert, hogy kihasználja a fennmaradó helyet. Ezt csak egyszer kell megtennie. Ezzel újraindul a rendszer.
 Az adminisztrátori mód letiltása
 Adminisztrátori mód engedélyezése
-Kijelentkezés
-Belépés
-Rendszer információ
-itthon
-Válts nyelvet
+jelentkezzen ki
+jelentkezz be
+Rendszerinformáció
+Otthon
+Nyelv módosítása
 Kérjük, válasszon nyelvet
 Rendszer nyelve
 A rendszer jelenlegi nyelve:
 Ez megváltoztatja az OpenHomeKaraoke háttérrendszer nyelvét, amely megjelenik a TV képernyőjén; ezenfelül minden egyes csatlakozó felhasználó megváltoztathatja a megfelelő webes felhasználói felület nyelvét a jobb felső menüben található földgömb gombbal.
 A letöltés sikeresen befejeződött!
-Sikertelen letöltés!
+A letöltés nem sikerült!
 A dal felkerült a sorba!
 Nem sikerült sorba állítani a dalt!
 Rendszerinformációk és beállítások
@@ -197,35 +197,57 @@ Dalkönyvtár letöltési útvonala
 A dalok teljes száma
 Felirat megjelenítése/elrejtése
 Sebesség módosítása
-Gyorsabban vagy lassabban énekelheti a dalt, ha a lejátszási sebességet 0,8-1,2-szeresre módosítja a sebesség trackbar használatával; más lejátszási sebességhez kattintson a sebesség értékére a módosításhoz.
+Elénekelheti a dalt gyorsabban vagy lassabban, ha a lejátszási sebességet 0,8-1,2-szeresre módosítja a sebesség trackbar használatával; más lejátszási sebességhez kattintson a sebesség értékére a módosításhoz.
 Kattintson a lejátszási sebesség visszaállításához 1x-re
 Kattintson a lejátszási sebesség beállításához
 Kattintson a kulcs/hangmagasság visszaállításához
 Reset Key
 Sebesség visszaállítása
-Jó minőség
+Kiváló minőség
 A letöltés befejezése után adja hozzá a dalt az éneklési sorhoz
 Feliratok letöltése (csak beágyazva) minden nyelven, ha elérhető
 A jó minőségű videók letöltése nagyon sokáig tarthat
 Mentse el a lejátszási beállításokat
-Mentse el az egyes dalokhoz tartozó lejátszási beállításokat, beleértve a hang késleltetését, a felirat késleltetését és a feliratok megjelenítését.
+Mentse el az egyes dalok lejátszási beállításait, beleértve a hang késleltetését, a felirat késleltetését és a feliratok megjelenítését.
 Adjon hozzá dalt a dal címének kimondásával
 Kérjük, mondja ki a dal címét, és kattintson az OK gombra!
 Csak HTTPS-webhelyek férhetnek hozzá a mikrofonhoz. Szeretne átirányítani a HTTPS-webhelyre?
-Kérjük, adja meg a mikrofon hozzáférési engedélyét!
+Kérem, adja meg a mikrofon hozzáférési engedélyét!
 A dal nevének szerkesztése:
-Megment
+Mentés
 Törölje ezt a dalt
 Biztosan törli ezt a dalt a könyvtárból?
 Paraméterhiba kérése!
 Vágja le a dalt:
 A dal hangerejének beállítása:
 Kezdés időpontja:
-Idő vége:
-Eredeti hangerő (dB):
+Vége:
+Eredeti hangerő (dBFS):
 Nem található "%s" kifejezésnek megfelelő dal.
 "%s" hozzáadva a sorhoz.
 Kérjük, válassza ki a hozzáadni kívánt dalo(ka)t:
 VISSZA
 Bezárás
 Hozzáadás
+Videó időtartama:
+Keressen egy dalt a címének kimondásával
+Olyan Chrome böngészőt használ, amely támogatja a kezelés-insecure-origin-as-secure jelzőt. Szeretné hozzáadni az aktuális URL-t?
+Kérjük, másolja a „chrome://flags/#unsafely-treat-insecure-origin-as-secure” fájlt a vágólapra, és illessze be az új lapra.
+Módosítania kell a Firefox böngésző biztonsági beállításait, hogy engedélyezze a mikrofon-hozzáférést a HTTP webhelyen. Folytatja?
+Nyissa meg az „about:config” fájlt egy új lapon, és állítsa be a „media.getusermedia.insecure.enabled” és „media.devices.insecure.enabled” értékeket.
+Böngésző KTV lejátszó
+Az AUTO mpv-t használ telepítéskor (pitch-shift/audio-track változás a lejátszó újraindítása nélkül), egyébként VLC. A WEB bezárja a GUI KTV lejátszót, és egy weboldalon tárolja. A következő daltól lép érvénybe.
+TV böngésző hang
+A minőség dekódolja a műsorszámokat a TV-böngészőben, és keveri az ének- és nem éneksávokat (több memóriára és CPU-ra van szüksége). A Light egyszerre csak egy számot játszik le (gyenge TV-k esetén). A következő daltól lép érvénybe.
+Váltson a TV böngésző lejátszójára
+Nyissa meg ezt a címet a TV böngészőjében:
+Indítsa el most a karaokegép böngészőjében is? (A helyi lejátszó ablak mindkét esetben bezárul.)
+Igen
+Nem
+Mégse
+Állítsa vissza 0-ra
+AUTO
+WEB (TV böngésző)
+Minőség
+Fény
+Az összes dal megjelenítése

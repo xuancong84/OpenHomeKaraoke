@@ -1,4 +1,4 @@
-lëtzebuergesch
+Lëtzebuergesch
 Falsch Administrator Passwuert!
 Ausgeloggt vum Admin Modus!
 %s zoufälleg Bunnen dobäigesat
@@ -27,8 +27,8 @@ Feeler: Keng Dateinummparameter goufen uginn!
 Onbekannt
 Lafen
 Gestoppt
- (nëmmen CPU)
- (GPU aktivéiert)
+(nëmmen CPU)
+(GPU aktivéiert)
 Update youtube-dl! Sollt eng Minutt oder zwou daueren ...
 Dir hutt keng Erlaabnis fir youtube-dl ze aktualiséieren
 Dir hutt keng Erlaabnis fir auszeschalten
@@ -52,14 +52,14 @@ Dréckt F fir de Vollbild ze wiesselen
 Press ESC fir OpenHomeKaraoke opzehalen
 RaspiWifiConfig Setup Modus entdeckt!
 Connect en aneren Apparat/Smartphone mam Wifi AP: '%s'
-Gitt dann säi Browser op: '%s://%s%s' a befollegt d'Instruktioune.
+Da weist säi Browser op: '%s://%s%s' a befollegt d'Instruktioune.
 Nächst:
 Derbäigesat vun:
 Elo spillt:
 Admin Modus accordéiert!
 D'Erhéijung vun der Audioverzögerung gëtt Iech méi Zäit fir Texter ze liesen ier Dir den nächste Saz séngt.
 Ofsenkung vum Ënnertitelverzögerung gëtt Iech méi Zäit fir Texter ze liesen ier Dir den nächste Saz séngt.
-En Hallefton ass och als Hallefschrëtt bekannt. Et ass dee klengste Intervall, deen an der klassescher westlecher Musek benotzt gëtt, gläich wéi en zwieleften Oktav oder en halleft Toun.
+En Hallefton ass och als Hallefschrëtt bekannt. Et ass dee klengste Intervall, deen an der klassescher westlecher Musek benotzt gëtt, gläich wéi engem zwieleften Oktav oder en halleft Toun.
 DNN-baséiert Vokal Splitter ass aktivéiert. OpenHomeKaraoke benotzt PyTorch (vu Facebook) fir en déif neuralt Netzwierk auszeféieren fir instrumental a vokal Toun an all Streck opzedeelen, wat zu Stereo Sound entsteet.
 Spiller Kontroll
 Musek
@@ -88,8 +88,8 @@ Erhéijung Ënnertitel Verzögerung
 Audio Verzögerung reduzéieren
 Set Audio Delay
 Erhéijung Audio Verzögerung
- semitones
-Gitt weg Ären Numm. Dëst erschéngt nieft de Lidder déi Dir vun dësem Apparat setzt.
+semitones
+Gitt weg Ären Numm. Dëst erschéngt nieft de Lidder déi Dir vun dësem Apparat an der Schlaang steet.
 Lidd bäigefüügt an d'Schlaang:
 Lidd schonn an der Schlaang:
 Sortéiert no Datum
@@ -152,7 +152,7 @@ Fortgeschratt Kontroll Optiounen
 Vocal Splitter Modus:
 Benotzt L-R/L+R
 Benotzt DNN
-Standard MTV Audio huet déi zwee Stereo Kanäl (L a R) sou kodéiert datt: L-R d'Instrumentstreck ass, L+R d'Gesangstreck ass. Also, andeems mir déi zwee Stereo Kanäl einfach subtrahéieren oder derbäisetzen, kënne mir déi instrumental a Vokal Streck am Mono Sound kréien. OpenHomeKaraoke's agebauten DNN-baséierten (deep neuralen Netzwierk) Vokal Splitter benotzt AI Algorithmus fir instrumental a Vokal Sound an all Stereo Track onofhängeg ze spalten, wat zu Stereo instrumental a Vokal Tracks resultéiert.
+Standard MTV Audio huet déi zwee Stereo Kanäl (L a R) sou kodéiert datt: L-R d'Instrumentstreck ass, L+R d'Gesangstreck ass. Also, andeems mir déi zwee Stereo Kanäl einfach subtrahéieren oder derbäisetzen, kënne mir déi instrumental a Vokal Streck am Mono Sound kréien. OpenHomeKaraoke's agebauten DNN-baséierten (deep neuralen Netzwierk) Vokalsplitter benotzt AI Algorithmus fir den instrumentalen a Vokalen Sound an all Stereo-Streck onofhängeg ze spalten, wat zu Stereo-instrumental a Vokal Tracks resultéiert.
 Stop Splitter
 Restart Splitter
 De Gesangsplitter (deen souwuel DNN-baséiert wéi och Stereo-Subtraktioun ënnerstëtzt) leeft als separat Prozess am Hannergrond, generéiert instrumental / Vokal Audiodatei fir all Song.
@@ -162,12 +162,12 @@ Restart Streamer
 Dëst beaflosst nëmmen KTV iwwer Webbrowser ze spillen. Neistarten vum Bildschierm-Fang-a-Streaming verbessert d'Audio / Video Synchroniséierung, et reduzéiert och d'Latenz tëscht dem Server an dem Browser.
 D'Liddlëscht erfrëschen:
 Rescan Song Verzeechnes
-Dir sollt dat nëmmen maachen wann Dir Dateien manuell an den Downloadverzeichnis kopéiert hutt wärend OpenHomeKaraoke leeft.
+Dir sollt dëst nëmmen maachen wann Dir Dateien manuell an den Downloadverzeichnis kopéiert hutt wärend OpenHomeKaraoke leeft.
 Aktualiséierungen
 Wann d'Downloads oder d'Sichunge gestoppt hunn ze schaffen, wäert d'Aktualiséierung vun YouTube-dl et wahrscheinlech fixéieren. Déi aktuell installéiert Versioun ass:
 Update youtube-dl
-Dësen Updatelink uewendriwwer ka falen wann Dir net déi richteg Dateirechter hutt. Kuckt de OpenHomeKaraoke-Logbuch fir Feeler.
-Ausmaachen
+Dësen Update Link uewendriwwer ka falen wann Dir net déi richteg Dateirechter hutt. Kuckt de OpenHomeKaraoke-Logbuch fir Feeler.
+Ausschalten
 Net nëmmen de Stecker zéien! Schalt Äre Server ëmmer richteg aus fir Datenkorruptioun ze vermeiden.
 Opzemaachen OpenHomeKaraoke
 Restart System
@@ -185,11 +185,11 @@ Sprooch änneren
 Wielt w.e.g. Sprooch
 System Sprooch
 Aktuell System Sprooch:
-Dëst ännert d'Sprooch vum OpenHomeKaraoke Backend System deen op der Fernsehbildschierm ugewise gëtt; Desweideren, all konnektéieren Benotzer kann och hir jeeweileg Web UI Sprooch am Globus Knäppchen am riets-Top Menü änneren.
+Dëst ännert d'Sprooch vum OpenHomeKaraoke Backend System, deen op der Fernsehbildschierm ugewise gëtt; Desweideren, all konnektéieren Benotzer kann och hir jeeweileg Web UI Sprooch am Globus Knäppchen am riets-Top Menü änneren.
 Download erfollegräich ofgeschloss!
 Eroflueden gescheitert!
 Lidd dobäi an d'Schlaang!
-Ausgefall fir d'Lidd ze setzen!
+Ausgefall op d'Lidd an der Schlaang!
 System Info & Astellungen
 Volumen Normaliséierung
 Verschidde Lidder hunn dacks ënnerschiddlech Volumen. Wann Dir Volumennormaliséierung aktivéiert, leeft als éischt <i>ffmpeg</i> fir de globale Volume vun engem Lidd ze berechnen an automatesch de Spillervolumen unzepassen, sou datt all Lidd gläich haart kléngt.
@@ -197,10 +197,10 @@ Songbibliothéik Download Wee
 Total Zuel vu Lidder
 Ënnertitel weisen / verstoppen
 Geschwindegkeet änneren
-Dir kënnt d'Lidd méi séier oder méi lues sangen andeems Dir d'Wiedergabegeschwindegkeet op bannent 0,8x op 1,2x ännert andeems Dir d'Geschwindegkeet Trackbar benotzt; fir aner playback Vitesse, klickt op d'Vitesse Wäert ze änneren.
+Dir kënnt d'Lidd méi séier oder méi lues sangen andeems Dir d'Wiedergabegeschwindegkeet op innerhalb 0,8x op 1,2x ännert mat der Geschwindegkeet Trackbar; fir aner playback Vitesse, klickt op d'Vitesse Wäert ze änneren.
 Klickt fir d'Wiedergabegeschwindegkeet op 1x zréckzetrieden
 Klickt fir d'Wiedergabegeschwindegkeet ze setzen
-Klickt fir de Schlëssel / Pitch zréckzesetzen
+Klickt fir de Schlëssel / Pitch zréckzetrieden
 Reset Schlëssel
 Reset Speed
 Héich Qualitéit
@@ -222,10 +222,32 @@ Trimm d'Lidd:
 Upassung vum Song Volumen:
 Startzeit:
 Enn Zäit:
-Originalvolumen (dB):
+Originalvolumen (dBFS):
 Kann kee Lidd fannen dat entsprécht "%s".
 "%s" an der Schlaang bäigefüügt.
 Wielt w.e.g. d'Lidd(en) fir derbäi ze ginn:
 UNDO
 Zoumaachen
 Addéieren
+Video Dauer:
+Sich no engem Lidd andeems Dir säin Titel schwätzt
+Dir benotzt de Chrome Browser deen treat-insecure-origin-as-secure Fändel ënnerstëtzt, wëllt Dir déi aktuell URL derbäi addéieren?
+Kopéiert w.e.g. 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' an de Clipboard a paste se an neien Tab.
+Dir musst d'Sécherheetsastellung am Firefox Browser änneren fir Mikrofonzougang op HTTP Websäit z'erméiglechen, wëllt Dir weidergoen?
+Gitt w.e.g. 'about:config' an engem neien Tab op a setzt 'media.getusermedia.insecure.enabled' an 'media.devices.insecure.enabled'.
+Browser KTV Spiller
+AUTO benotzt mpv wann se installéiert sinn (Pitch-Shift / Audio-Streck änneren ouni de Spiller nei ze starten), soss VLC. WEB schléisst GUI KTV Player zou an host et op enger Websäit. Kritt Effekt vum nächste Song.
+TV Browser Audio
+Qualitéit decodéiert d'Linnen am Fernsehbrowser a vermëscht Vokal / Net-Vokal Tracks (braucht méi Erënnerung a CPU). Liicht spillt eng Streck gläichzäiteg (fir schwaach Fernseher). Kritt Effekt vum nächste Lidd.
+Wiesselt op den TV Browser Player
+Öffnen dës Adress am Webbrowser vum Fernseh:
+Och starten et an engem Browser op der Karaokeszelt Maschinn elo? (Déi lokal Spillerfenster gëtt entweder zougemaach.)
+Jo
+Nee
+Ofbriechen
+Zerécksetzen op 0
+AUTO
+WEB (TV Browser)
+Qualitéit
+Liicht
+Show all Lidder

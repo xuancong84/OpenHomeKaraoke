@@ -24,11 +24,11 @@ Hata: Bu şarkı şu anda çalındığı için düzenlenemiyor:
 Dosyayı yeniden adlandırma hatası: '%s' - '%s'. Dosya adı zaten mevcut.
 Dosya yeniden adlandırıldı: '%s' - '%s'
 Hata: Hiçbir dosya adı parametresi belirtilmedi!
-Bilinmeyen
-Koşma
+Bilinmiyor
+Koşu
 Durduruldu
- (Yalnızca CPU)
- (GPU etkin)
+(Yalnızca CPU)
+(GPU etkin)
 Youtube-dl güncelleniyor! Bir veya iki dakikanızı alır...
 youtube-dl'yi güncelleme izniniz yok
 Kapatma izniniz yok
@@ -53,9 +53,9 @@ OpenHomeKaraoke'den çıkmak için ESC'ye basın
 RaspiWifiConfig kurulum modu algılandı!
 Başka bir cihazı/akıllı telefonu Wifi AP'ye bağlayın: '%s'
 Daha sonra tarayıcısını şu adrese yönlendirin: '%s://%s%s' ve talimatları izleyin.
-Bir sonraki:
+Sırada:
 Tarafından eklendi:
-Şimdi oynuyor:
+Şimdi oynuyorum:
 Yönetici modu verildi!
 Ses gecikmesini artırmak, bir sonraki cümleyi söylemeden önce şarkı sözlerini okumak için size daha fazla zaman verecektir.
 Altyazı gecikmesini azaltmak, bir sonraki cümleyi söylemeden önce şarkı sözlerini okumak için size daha fazla zaman verecektir.
@@ -71,31 +71,31 @@ Hiçbir şarkı sıraya alınmadı.
 Bu şarkı sizin tarafınızdan eklenmemiştir. Bu parçayı yeniden başlatmak istediğinizden emin misiniz?
 Bu şarkı sizin tarafınızdan eklenmemiştir. Bu parçayı atlamak istediğinizden emin misiniz?
 Oyuncu Kontrolü
-Şimdi oynuyor
-Sıradaki şarkı
-İçin aramak:
+Şimdi Oynanıyor
+Sonraki Şarkı
+Şuraya Ara:
 Ses Gecikmesi (sn)
 Altyazı Gecikmesi (sn)
 Şarkıyı Yeniden Başlat
-Oynat durdur
+Oynat/Duraklat
 Geçerli Şarkıyı Atla
-Sesi kıs
+Sesi Kısma
 Sesi Ayarla
-Sesi aç
+Sesi Artırma
 Altyazı Gecikmesini Azalt
 Altyazı Gecikmesini Ayarla
 Altyazı Gecikmesini Artırın
 Ses Gecikmesini Azaltın
 Ses Gecikmesini Ayarla
 Ses Gecikmesini Artırın
- yarım tonlar
-Lütfen adınızı giriniz. Bu, bu cihazdan sıraya koyduğunuz şarkıların yanında görünecektir.
+yarım tonlar
+Lütfen isminizi giriniz. Bu, bu cihazdan sıraya koyduğunuz şarkıların yanında görünecektir.
 Şarkı sıraya eklendi:
 Şarkı zaten kuyrukta:
-Tarihe göre sırala
+Tarihe Göre Sırala
 Alfabetik sıraya göre sırala
 '%s'yi sıraya ekle
-Araştır
+Göz at
 'Tarih'e göre sıralandı
 'Alfabetik'e göre sıralandı
 şarkılar
@@ -107,15 +107,15 @@ Sırada aşağı git
 Sıradan silmek istediğinizden emin misiniz?
 TÜM kuyruğu temizlemek istediğinizden emin misiniz?
 3 rastgele şarkı ekle
-Hepsini temizle
+Tümünü temizle
 Sıra boş
 Sıra
-Silmek
+Sil
 Yerel kütüphanede mevcut şarkılar
 Şarkı sıraya eklendi:
 Şarkı zaten sırada:
 Ara / Yeni Ekle
-Aramak
+Ara
 Sıra
 Yalnızca Karaoke eşleşmelerinde ara
 Gelişmiş
@@ -124,27 +124,27 @@ Mevcut şarkıları aramak için bir şarkı (başlık/sanatçı) yazın ve onu 
 Doğrudan indirme YouTube URL'si:
 İndirdikten sonra sıraya ekle
 Altyazıları ekle
-İndirmek
+İndir
 YouTube'da arama yapılıyor
-için arama sonuçları
+Şunun için arama sonuçları:
 Daha fazla sonuç göstermek için açılır menüyü tıklayın
 Bağlantı:
 Mevcut Şarkılar
-Bu cihazı kullanan kişinin ekran adını değiştirmek istiyor musunuz? Bu, sıradaki şarkıların yanında görünecektir. Akım:
-Şu anki kullanıcı
+Bu cihazı kullanan kişinin görünen adını değiştirmek istiyor musunuz? Bu, sıradaki şarkıların yanında görünecektir. Güncel:
+Geçerli kullanıcı
 Ayarlar
 OpenHomeKaraoke
-Çıkmak istediğinden emin misin?
+Vazgeçmek istediğinden emin misin?
 Kapatmak istediğinizden emin misiniz?
 Yeniden başlatmak istediğinizden emin misiniz?
 Şu anda Youtube-dl'yi güncellemek istediğinizden emin misiniz? Mevcut ve bekleyen indirmeler başarısız olabilir.
 Dosya sistemini genişletmek istediğinizden emin misiniz? Bu, Raspberry Pi'nizi yeniden başlatacaktır.
 Bilgi
 Arkadaşınızla paylaşmak için kullanışlı URL QR kodu:
-işletim sistemi
-Disk kullanımı
-Hafıza
-Ekran görüntüsü
+İşletim Sistemi
+Disk Kullanımı
+Bellek
+Ekran Yakalama
 Vokal Ayırıcı
 Youtube-dl (yt-dlp) sürümü
 OpenHomeKaraoke versiyonu
@@ -165,34 +165,34 @@ Bu yalnızca KTV'nin web tarayıcısı üzerinden oynatılmasını etkiler. Ekra
 Bunu yalnızca OpenHomeKaraoke çalışırken dosyaları indirme dizinine manuel olarak kopyaladıysanız yapmanız gerekir.
 Güncellemeler
 İndirmeler veya aramalar çalışmayı durdurduysa youtube-dl'yi güncellemek muhtemelen sorunu çözecektir. Şu anda yüklü olan sürüm:
-youtube-dl'yi güncelle
+Youtube-dl'yi güncelleyin
 Uygun dosya izinleriniz yoksa yukarıdaki güncelleme bağlantısı başarısız olabilir. Hatalar için OpenHomeKaraoke günlüğünü kontrol edin.
-Kapat
-Sadece fişi çekmeyin! Veri bozulmasını önlemek için sunucunuzu her zaman düzgün şekilde kapatın.
+Kapatma
+Sadece fişi çekmeyin! Veri bozulmasını önlemek için sunucunuzu her zaman düzgün bir şekilde kapatın.
 OpenHomeKaraoke'den çık
-Sistemi yeniden başlatma
-Sistemi kapat
+Sistemi Yeniden Başlat
+Kapatma Sistemi
 Diğer
 Raspberry Pi dosya sistemini genişletin
-Önceden oluşturulmuş OpenHomeKaraoke pi görüntüsünü yeni yüklediyseniz ve SD kartınız 4 GB'tan büyükse, kalan alanı kullanmak için dosya sistemini genişletmek isteyebilirsiniz. Bunu sadece bir kez yapmanız gerekir. Bu sistemi yeniden başlatacaktır.
+Önceden oluşturulmuş OpenHomeKaraoke pi görüntüsünü yeni yüklediyseniz ve SD kartınız 4 GB'tan büyükse, kalan alanı kullanmak için dosya sistemini genişletmek isteyebilirsiniz. Bunu yalnızca bir kez yapmanız gerekir. Bu sistemi yeniden başlatacaktır.
 Yönetici modunu devre dışı bırak
 Yönetici modunu etkinleştir
-çıkış Yap
-giriş yapmak
-Sistem bilgisi
-Ev
-Dili değiştir
+oturumu kapat
+giriş yap
+Sistem Bilgisi
+Ana sayfa
+Dili Değiştir
 Lütfen dili seçin
 Sistem Dili
 Mevcut sistem dili:
 Bu, TV ekranında görüntülenen OpenHomeKaraoke arka uç sisteminin dilini değiştirir; ayrıca bağlanan her kullanıcı, sağ üst menüdeki dünya düğmesinden kendi Web Kullanıcı Arayüzü dilini de değiştirebilir.
 İndirme başarıyla tamamlandı!
-Yükleme başarısız!
+İndirme başarısız oldu!
 Şarkı sıraya eklendi!
 Şarkı sıraya alınamadı!
 Sistem Bilgisi ve Ayarları
 Hacim Normalleştirmesi
-Farklı şarkıların genellikle farklı ses seviyeleri vardır. Ses düzeyi normalleştirmesinin etkinleştirilmesi, ilk olarak bir şarkının genel ses düzeyini hesaplamak için <i>ffmpeg</i>'i çalıştıracak ve her şarkının eşit derecede yüksek ses çıkarması için oynatıcı ses düzeyini otomatik olarak ayarlayacaktır.
+Farklı şarkıların genellikle farklı ses seviyeleri vardır. Ses düzeyi normalleştirmesinin etkinleştirilmesi, bir şarkının genel ses düzeyini hesaplamak için ilk olarak <i>ffmpeg</i>'i çalıştırır ve her şarkının eşit derecede yüksek ses çıkarması için oynatıcı ses düzeyini otomatik olarak ayarlar.
 Şarkı kitaplığı indirme yolu
 Toplam şarkı sayısı
 Altyazıyı Göster/Gizle
@@ -201,9 +201,9 @@ Hız izleme çubuğunu kullanarak oynatma hızını 0,8x ile 1,2x arasında değ
 Oynatma hızını 1x'e sıfırlamak için tıklayın
 Oynatma hızını ayarlamak için tıklayın
 Anahtarı/perdeyi sıfırlamak için tıklayın
-Resetleme tuşu
+Anahtarı Sıfırla
 Hızı Sıfırla
-Yüksek kalite
+Yüksek Kalite
 İndirme işlemi tamamlandıktan sonra şarkıyı şarkı söyleme sırasına ekleyin
 Varsa tüm dillerdeki altyazıları (yalnızca gömülü) indirin
 Yüksek kaliteli videoların indirilmesi çok uzun zaman alabilir
@@ -214,18 +214,40 @@ Lütfen şarkının adını söyleyin ve Tamam'a tıklayın!
 Yalnızca HTTPS web siteleri mikrofona erişebilir, HTTPS web sitesine yönlendirmek istiyor musunuz?
 Lütfen mikrofona erişim izni verin!
 Şarkı Adını Düzenle:
-Kaydetmek
+Kaydet
 Bu şarkıyı sil
 Bu şarkıyı kitaplıktan silmek istediğinizden emin misiniz?
 Parametre hatası isteyin!
 Şarkıyı kesin:
 Şarkı ses düzeyini ayarlayın:
-Başlangıç ​​zamanı:
+Başlangıç zamanı:
 Bitiş zamanı:
-Orijinal Ses Düzeyi (dB):
+Orijinal Birim (dBFS):
 "%s" ile eşleşen herhangi bir şarkı bulunamadı.
 "%s" sıraya eklendi.
 Lütfen eklenecek şarkıyı/şarkıları seçin:
-GERİ ALMA
-Kapalı
-Eklemek
+GERİ AL
+Kapat
+Ekle
+Video süresi:
+Bir şarkıyı başlığını söyleyerek arayın
+Güvenli olmayan kaynağı güvenli olarak değerlendir işaretini destekleyen Chrome tarayıcı kullanıyorsunuz, mevcut URL'yi buna eklemek istiyor musunuz?
+Lütfen 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' ifadesini panoya kopyalayın ve yeni sekmeye yapıştırın.
+HTTP web sitesinde mikrofon erişimine izin vermek için Firefox tarayıcısının güvenlik ayarını değiştirmeniz gerekiyor, devam etmek istiyor musunuz?
+Lütfen 'about:config'i yeni bir sekmede açın ve 'media.getusermedia.insecure.enabled' ve 'media.devices.insecure.enabled'ı ayarlayın.
+Tarayıcı KTV oynatıcı
+AUTO kurulduğunda mpv'yi kullanır (oynatıcıyı yeniden başlatmadan perde değiştirme/ses parçası değiştirme), aksi takdirde VLC. WEB, GUI KTV oynatıcısını kapatır ve onu bir web sayfasında barındırır. Bir sonraki şarkıdan itibaren geçerli olur.
+TV tarayıcı sesi
+Kalite, TV tarayıcısındaki parçaların kodunu çözer ve vokal/vokal olmayan parçaları harmanlar (daha fazla bellek ve CPU gerektirir). Işık aynı anda bir parçayı çalar (zayıf TV'ler için). Bir sonraki şarkıdan itibaren geçerli olur.
+TV tarayıcı oynatıcısına geçin
+Bu adresi TV'nin web tarayıcısında açın:
+Ayrıca şimdi karaoke makinesindeki bir tarayıcıda mı başlatılsın? (Yerel oynatıcı penceresi her iki durumda da kapatılacaktır.)
+Evet
+Hayır
+İptal
+0'a sıfırla
+OTOMATİK
+WEB (TV tarayıcısı)
+Kalite
+Işık
+Tüm şarkıları göster

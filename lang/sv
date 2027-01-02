@@ -27,8 +27,8 @@ Fel: Inga filnamnsparametrar har angetts!
 Okänd
 Löpning
 Slutade
- (endast CPU)
- (GPU aktiverad)
+(endast CPU)
+(GPU aktiverad)
 Uppdaterar youtube-dl! Borde ta en minut eller två...
 Du har inte behörighet att uppdatera youtube-dl
 Du har inte behörighet att stänga av
@@ -51,19 +51,19 @@ För TV-visning, anslut till
 Tryck på F för att växla helskärm
 Tryck på ESC för att avsluta OpenHomeKaraoke
 RaspiWifiConfig-inställningsläge upptäckt!
-Anslut en annan enhet/smarttelefon till Wifi AP: '%s'
+Anslut en annan enhet/smartphone till Wifi AP: '%s'
 Rikta sedan webbläsaren till: '%s://%s%s' och följ instruktionerna.
-Strax:
-Tillagd av:
-Nu spelas:
+Nästa:
+Tillagt av:
+Spelar nu:
 Adminläge beviljat!
 Ökad ljudfördröjning ger dig mer tid att läsa texter innan du sjunger ut nästa mening.
 Om du minskar fördröjningen av undertexter får du mer tid att läsa texterna innan du sjunger ut nästa mening.
 En halvton är också känd som ett halvsteg. Det är det minsta intervallet som används i klassisk västerländsk musik, lika med en tolftedel av en oktav eller en halv ton.
-DNN-baserad röstsplitter är aktiverad. OpenHomeKaraoke använder PyTorch (av Facebook) för att driva ett djupt neuralt nätverk för att dela instrumental- och vokalljud i varje spår som ger upphov till stereoljud.
+DNN-baserad röstsplitter är aktiverad. OpenHomeKaraoke använder PyTorch (av Facebook) för att köra ett djupt neuralt nätverk för att dela upp instrumental- och vokalljud i varje spår som ger upphov till stereoljud.
 Spelarkontroll
-musik
-Blandad
+Musik
+Blandat
 Röst
 Ändra nyckel
 Ingenting spelar just nu.
@@ -71,7 +71,7 @@ Ingen låt står i kö.
 Den här låten har inte lagts till av dig. Är du säker på att du vill starta om det här spåret?
 Den här låten har inte lagts till av dig. Är du säker på att du vill hoppa över det här spåret?
 Spelarkontroll
-Nu spelas
+Spelar nu
 Nästa låt
 Sök till:
 Ljudfördröjning (sek)
@@ -79,17 +79,17 @@ Undertextfördröjning (sek)
 Starta om låten
 Spela/Pausa
 Hoppa över aktuell låt
-Sänk volymen
+Volym ner
 Ställ in volym
-Höj volymen
+Volym upp
 Minska undertextfördröjningen
 Ställ in undertextfördröjning
 Öka undertextfördröjningen
 Minska ljudfördröjningen
 Ställ in ljudfördröjning
 Öka ljudfördröjningen
- halvtoner
-Vänligen fyll i ditt namn. Detta kommer att visas bredvid låtarna du köar från den här enheten.
+halvtoner
+Vänligen ange ditt namn. Detta kommer att visas bredvid låtarna du köar från den här enheten.
 Låten har lagts till i kön:
 Låten redan i kön:
 Sortera efter datum
@@ -110,7 +110,7 @@ Lägg till 3 slumpmässiga låtar
 Rensa alla
 Kön är tom
 Kö
-Radera
+Ta bort
 Tillgängliga låtar i det lokala biblioteket
 Lade till låt i kön:
 Låten finns redan i kön:
@@ -118,7 +118,7 @@ Sök / Lägg till ny
 Sök
 Kö
 Sök endast Karaoke-matchningar
-Avancerad
+Avancerat
 Skriv en låt (titel/artist) för att söka efter tillgängliga låtar och klicka på "Kö" för att lägga till den i kön.
 Om låten inte visas i rullgardinsmenyn "Tillgängliga låtar", klicka på "Sök" för att hitta den på Youtube.
 Direktnedladdning YouTube url:
@@ -130,9 +130,9 @@ Sökresultat för
 Klicka på rullgardinsmenyn för att visa fler resultat
 Länk:
 Tillgängliga låtar
-Vill du ändra visningsnamnet på personen som använder den här enheten? Detta kommer att visas bredvid de köade låtarna. Nuvarande:
-Nuvarande användaren
-inställningar
+Vill du ändra visningsnamnet på personen som använder den här enheten? Detta kommer att visas bredvid de köade låtarna. Aktuell:
+Nuvarande användare
+Inställningar
 OpenHomeKaraoke
 Är du säker på att du vill sluta?
 Är du säker på att du vill stänga av?
@@ -144,7 +144,7 @@ Praktisk URL QR-kod att dela med en kompis:
 OS
 Diskanvändning
 Minne
-Skärminspelning
+Skärmdump
 Vocal Splitter
 Youtube-dl (yt-dlp) version
 OpenHomeKaraoke-version
@@ -159,7 +159,7 @@ Röstdelaren (som stöder både DNN-baserad och stereosubtraktion) körs som en 
 Synkronisera om ljud och video:
 Stoppa Streamer
 Starta om Streamer
-Detta påverkar endast att spela KTV via webbläsaren. Om du startar om screen-capture-and-streaming förbättras ljud/video-synkroniseringen, det minskar också latensen mellan servern och webbläsaren.
+Detta påverkar endast att spela KTV via webbläsare. Om du startar om screen-capture-and-streaming förbättras ljud/video-synkroniseringen, det minskar också latensen mellan servern och webbläsaren.
 Uppdatera låtlistan:
 Skanna sångkatalogen igen
 Du ska bara behöva göra detta om du manuellt kopierade filer till nedladdningskatalogen medan OpenHomeKaraoke kördes.
@@ -167,27 +167,27 @@ Uppdateringar
 Om nedladdningar eller sökningar slutade fungera, kommer uppdatering av youtube-dl förmodligen att fixa det. Den nuvarande installerade versionen är:
 Uppdatera youtube-dl
 Den här uppdateringslänken ovan kan misslyckas om du inte har rätt filbehörighet. Kontrollera OpenHomeKaraoke-loggen för fel.
-Stänga av
+Avstängning
 Dra inte bara ur kontakten! Stäng alltid av din server ordentligt för att undvika datakorruption.
 Avsluta OpenHomeKaraoke
-Omstart-system
+Starta om systemet
 Avstängningssystem
-Övrig
+Annat
 Expandera Raspberry Pi-filsystemet
 Om du precis har installerat den förbyggda OpenHomeKaraoke pi-bilden och ditt SD-kort är större än 4 GB, kanske du vill utöka filsystemet för att utnyttja det återstående utrymmet. Du behöver bara göra detta en gång. Detta kommer att starta om systemet.
 Inaktivera adminläge
 Aktivera administratörsläge
 logga ut
 logga in
-System information
+Systeminformation
 Hem
-Ändra språk
+Byt språk
 Välj språk
 Systemspråk
 Aktuellt systemspråk:
 Detta ändrar språket för OpenHomeKaraoke-backend-systemet som visas på TV-skärmen; dessutom kan varje anslutande användare också ändra sitt respektive webbgränssnittsspråk i globknappen i menyn högst upp till höger.
 Nedladdningen har slutförts!
-Nedladdning misslyckad!
+Nedladdning misslyckades!
 Låten har lagts till i kön!
 Det gick inte att köa låten!
 Systeminformation och inställningar
@@ -222,10 +222,32 @@ Trimma låten:
 Justera låtvolymen:
 Starttid:
 Sluttid:
-Originalvolym (dB):
+Originalvolym (dBFS):
 Kan inte hitta någon låt som matchar "%s".
 Lade till "%s" i kön.
 Välj låten/låtarna att lägga till:
-ÅNGRA
-Stänga
+ÅNgra
+Stäng
 Lägg till
+Videons längd:
+Sök efter en låt genom att säga dess titel
+Du använder webbläsaren Chrome som stöder flaggan behandla-insecure-origin-as-secure, vill du lägga till den aktuella webbadressen i den?
+Vänligen kopiera "chrome://flags/#unsafely-treat-insecure-origin-as-secure" till urklipp och klistra in den på ny flik.
+Du måste ändra säkerhetsinställningen i webbläsaren Firefox för att tillåta mikrofonåtkomst på HTTP-webbplatsen, vill du fortsätta?
+Öppna 'about:config' på en ny flik och ställ in 'media.getusermedia.insecure.enabled' och 'media.devices.insecure.enabled'.
+Webbläsare KTV-spelare
+AUTO använder mpv när den är installerad (byte av pitch-shift/ljudspår utan att starta om spelaren), annars VLC. WEB stänger GUI KTV-spelaren och lagrar den på en webbsida. Gäller från nästa låt.
+TV-läsarljud
+Kvalitet avkodar spåren i TV-webbläsaren och blandar sång/icke-vokala spår (behöver mer minne och CPU). Light spelar ett spår i taget (för svaga TV-apparater). Gäller från nästa låt.
+Växla till TV-webbläsarens spelare
+Öppna den här adressen i TV:ns webbläsare:
+Även starta den i en webbläsare på karaokemaskinen nu? (Det lokala spelarfönstret kommer att stängas åt båda hållen.)
+Ja
+Nej
+Avbryt
+Återställ till 0
+AUTO
+WEB (TV-webbläsare)
+Kvalitet
+Ljus
+Visa alla låtar

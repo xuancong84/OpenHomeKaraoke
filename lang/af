@@ -27,8 +27,8 @@ Fout: Geen lêernaamparameters is gespesifiseer nie!
 Onbekend
 Hardloop
 Gestop
- (Slegs CPU)
- (GPU geaktiveer)
+(Slegs CPU)
+(GPU geaktiveer)
 Dateer tans youtube-dl op! Behoort 'n minuut of twee te neem...
 Jy het nie toestemming om youtube-dl op te dateer nie
 Jy het nie toestemming om af te sluit nie
@@ -73,7 +73,7 @@ Hierdie liedjie is nie deur jou bygevoeg nie. Is jy seker jy wil hierdie snit oo
 Speler beheer
 Speel nou
 Volgende Liedjie
-Poog om:
+Soek na:
 Oudiovertraging (sek.)
 Onderskrifvertraging (sek.)
 Herbegin liedjie
@@ -88,14 +88,14 @@ Verhoog onderskrifvertraging
 Verminder oudiovertraging
 Stel oudiovertraging in
 Verhoog oudiovertraging
- halftone
+halftone
 Voer asseblief jou naam in. Dit sal verskyn langs die liedjies wat jy van hierdie toestel af in tou staan.
 Liedjie is by die ry gevoeg:
 Liedjie reeds in die ry:
 Sorteer volgens Datum
 Sorteer volgens Alfabeties
 Voeg '%s' by die tou
-Snuffel
+Blaai deur
 Gesorteer volgens 'Datum'
 Gesorteer volgens 'Alfabeties'
 liedjies
@@ -124,9 +124,9 @@ As die liedjie nie in die "Beskikbare liedjies" aftreklys verskyn nie, klik 'Soe
 Direkte aflaai YouTube url:
 Voeg by tou na aflaai
 Sluit onderskrifte in
-Aflaai
+Laai af
 Soek YouTube vir
-Soek resultate vir
+Soekresultate vir
 Klik aftreklys om meer resultate te wys
 Skakel:
 Beskikbare liedjies
@@ -134,7 +134,7 @@ Wil jy die vertoonnaam verander van die persoon wat hierdie toestel gebruik? Dit
 Huidige gebruiker
 Instellings
 OpenHome Karaoke
-Is jy seker jy wil opgee?
+Is jy seker jy wil ophou?
 Is jy seker jy wil afskakel?
 Is jy seker jy wil herselflaai?
 Is jy seker jy wil YouTube-dl nou opdateer? Huidige en hangende aflaaie kan misluk.
@@ -144,7 +144,7 @@ Handige URL QR-kode om met 'n maat te deel:
 OS
 Skyfgebruik
 Geheue
-Sketmskoot
+Skermopname
 Vokale Splitter
 Youtube-dl (yt-dlp) weergawe
 OpenHomeKaraoke weergawe
@@ -155,7 +155,7 @@ Gebruik DNN
 Standaard MTV-klank het die twee stereokanale (L en R) so geënkodeer dat: L-R die instrumentsnit is, L+R die vokale snit is. Dus, deur eenvoudig die twee stereokanale af te trek of by te voeg, kan ons die instrumentale en vokale snit in monoklank kry. OpenHomeKaraoke se ingeboude DNN-gebaseerde (diep neurale netwerk) vokale splitter gebruik AI-algoritme om instrumentele en vokale klank in elke stereosnit onafhanklik te verdeel, wat lei tot stereo-instrumentele en vokale snitte.
 Stop Splitter
 Herbegin Splitter
-Die vokale splitter (wat beide DNN-gebaseerde en stereo-aftrekking ondersteun) loop as 'n aparte proses in die agtergrond, wat instrumentale/vokale klanklêer vir elke liedjie genereer.
+Die vokale splitter (wat beide DNN-gebaseerde en stereo-aftrekking ondersteun) loop as 'n aparte proses in die agtergrond, wat instrumentale / vokale klanklêer vir elke liedjie genereer.
 Hersinchroniseer oudio en video:
 Stop Streamer
 Herbegin Streamer
@@ -177,8 +177,8 @@ Brei Raspberry Pi-lêerstelsel uit
 As jy sopas die voorafgeboude OpenHomeKaraoke pi-beeld geïnstalleer het en jou SD-kaart is groter as 4GB, wil jy dalk die lêerstelsel uitbrei om die oorblywende spasie te benut. Jy hoef dit net een keer te doen. Dit sal die stelsel herlaai.
 Deaktiveer adminmodus
 Aktiveer adminmodus
-teken uit
-teken aan
+uitteken
+meld aan
 Stelsel inligting
 Tuis
 Verander taal
@@ -221,11 +221,33 @@ Versoek parameter fout!
 Knip die liedjie:
 Pas liedjievolume aan:
 Begin tyd:
-Eind tyd:
-Oorspronklike volume (dB):
+Eindtyd:
+Oorspronklike volume (dBFS):
 Kan geen liedjie vind wat by "%s" pas nie.
 Het "%s" by die tou gevoeg.
 Kies asseblief die lied(e) om by te voeg:
 ONGEDIEN
-Naby
+Maak toe
 Voeg by
+Video duur:
+Soek vir 'n liedjie deur die titel daarvan uit te spreek
+Jy gebruik Chrome-blaaier wat treat-insecure-origin-as-secure vlag ondersteun, wil jy die huidige URL daarby voeg?
+Kopieer asseblief 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' in die knipbord en plak dit in 'n nuwe oortjie.
+Jy moet die sekuriteitinstelling in Firefox-blaaier verander om mikrofoontoegang in HTTP-webwerf toe te laat, wil jy voortgaan?
+Maak asseblief 'about:config' oop in 'n nuwe oortjie en stel 'media.getusermedia.insecure.enabled' en 'media.devices.insecure.enabled'.
+Browser KTV-speler
+AUTO gebruik mpv wanneer dit geïnstalleer is (toonhoogteverskuiwing/klanksnitverandering sonder om die speler weer te begin), anders VLC. WEB sluit GUI KTV-speler en huisves dit op 'n webblad. Tree in werking vanaf die volgende liedjie.
+TV-blaaier klank
+Kwaliteit dekodeer die snitte in die TV-blaaier en meng vokale/nie-vokale snitte (benodig meer geheue en SVE). Lig speel een snit op 'n slag (vir swak TV's). Tree in werking vanaf die volgende liedjie.
+Skakel oor na die TV-blaaierspeler
+Maak hierdie adres oop in die TV se webblaaier:
+Begin dit ook nou in 'n blaaier op die karaokemasjien? (Die plaaslike spelervenster sal in elk geval gesluit wees.)
+Ja
+Nee
+Kanselleer
+Stel terug na 0
+AUTO
+WEB (TV-blaaier)
+Kwaliteit
+Lig
+Wys alle liedjies

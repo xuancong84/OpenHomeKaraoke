@@ -1,4 +1,4 @@
-Slovenščina
+slovenski
 Napačno skrbniško geslo!
 Odjavljen iz skrbniškega načina!
 Dodanih %s naključnih skladb
@@ -27,8 +27,8 @@ Napaka: Podani niso bili parametri imena datoteke!
 Neznano
 tek
 ustavil
- (samo procesor)
- (GPU omogočen)
+(samo procesor)
+(GPU omogočen)
 Posodabljanje youtube-dl! Trajalo bi minuto ali dve ...
 Nimate dovoljenja za posodobitev youtube-dl
 Nimate dovoljenja za izklop
@@ -46,16 +46,16 @@ VLC poti ni mogoče najti!
 pot do omxplayerja ni najdena!
 Ustvarjanje poti za prenos:
 Wifi/omrežje ni povezano. Izklop čez 10s...
-Za izbiro skladb skenirajte QR ali se povežite z
+Za izbiro pesmi skenirajte QR ali se povežite z
 Za TV-prikaz povežite z
 Pritisnite F za preklop na celozaslonski način
 Pritisnite ESC, da zapustite OpenHomeKaraoke
 Zaznan način nastavitve RaspiWifiConfig!
 Povežite drugo napravo/pametni telefon z Wifi AP: '%s'
 Nato usmerite brskalnik na: '%s://%s%s' in sledite navodilom.
-Naslednje:
+Sledi:
 dodal:
-Zdaj igra:
+Trenutno se predvaja:
 Skrbniški način odobren!
 Če povečate zakasnitev zvoka, boste imeli več časa za branje besedila, preden zapojete naslednji stavek.
 Če zmanjšate zakasnitev podnapisov, boste imeli več časa za branje besedila, preden zapojete naslednji stavek.
@@ -67,11 +67,11 @@ Mešano
 Glas
 Spremeni ključ
 Trenutno se nič ne predvaja.
-Nobena skladba ni v čakalni vrsti.
+Nobena pesem ni v čakalni vrsti.
 Te pesmi niste dodali vi. Ali ste prepričani, da želite znova zagnati to skladbo?
 Te pesmi niste dodali vi. Ali ste prepričani, da želite preskočiti to skladbo?
 Nadzor igralca
-Zdaj igra
+Zdaj se predvaja
 Naslednja pesem
 Išči do:
 Zakasnitev zvoka (s)
@@ -79,16 +79,16 @@ Zakasnitev podnapisov (s)
 Znova zaženi pesem
 Predvajaj/Premor
 Preskoči trenutno pesem
-Znižaj glasnost
+Zmanjšanje glasnosti
 Nastavite glasnost
-Povečaj glasnost
+Glasnost
 Zmanjšajte zakasnitev podnapisov
 Nastavite zakasnitev podnapisov
 Povečajte zakasnitev podnapisov
 Zmanjšajte zakasnitev zvoka
 Nastavite zakasnitev zvoka
 Povečaj zakasnitev zvoka
- poltoni
+poltoni
 Prosim vnesite svoje ime. To bo prikazano poleg skladb, ki jih postavite v čakalno vrsto iz te naprave.
 Pesem dodana v čakalno vrsto:
 Pesem je že v čakalni vrsti:
@@ -119,14 +119,14 @@ Iskanje
 Čakalna vrsta
 Išči samo ujemanja karaok
 Napredno
-Vnesite pesem (naslov/izvajalca), da poiščete razpoložljive skladbe, in kliknite »Čakalna vrsta«, da jo dodate v čakalno vrsto.
-Če skladba ni prikazana v spustnem meniju »Razpoložljive pesmi«, kliknite »Išči«, da jo poiščete na Youtube.
+Vnesite pesem (naslov/izvajalec), da poiščete razpoložljive skladbe, in kliknite »Čakalna vrsta«, da jo dodate v čakalno vrsto.
+Če skladba ni prikazana v spustnem meniju »Razpoložljive pesmi«, kliknite »Iskanje«, da jo poiščete na Youtube.
 URL neposrednega prenosa YouTube:
 Dodaj v čakalno vrsto po prenosu
 Vključi podnapise
-Prenesi
+Prenos
 Iskanje YouTube za
-Rezultati iskanja
+Rezultati iskanja za
 Kliknite spustni meni za prikaz več rezultatov
 Povezava:
 Razpoložljive pesmi
@@ -134,8 +134,8 @@ Ali želite spremeniti prikazno ime osebe, ki uporablja to napravo? To bo prikaz
 Trenutni uporabnik
 nastavitve
 OpenHomeKaraoke
-Si prepričan, da želiš odnehati?
-Ali ste prepričani, da želite zapreti?
+Ste prepričani, da želite odnehati?
+Ste prepričani, da želite zapreti?
 Ali ste prepričani, da želite znova zagnati?
 Ali ste prepričani, da želite takoj posodobiti Youtube-dl? Trenutni in čakajoči prenosi morda ne bodo uspeli.
 Ali ste prepričani, da želite razširiti datotečni sistem? S tem boste znova zagnali vaš raspberry pi.
@@ -152,10 +152,10 @@ Napredne možnosti nadzora
 Način razdelitve glasu:
 Uporabi L-R/L+R
 Uporabite DNN
-Standardni zvok MTV ima dva stereo kanala (L in R), kodirana tako, da: L-R je instrumentalna skladba, L+R je vokalna skladba. Tako lahko s preprostim odštevanjem ali dodajanjem dveh stereo kanalov dobimo instrumentalno in vokalno skladbo v mono zvoku. Vgrajeni vokalni razdelilnik OpenHomeKaraoke, ki temelji na DNN (globokem nevronskem omrežju), uporablja algoritem umetne inteligence za razdelitev instrumentalnih in vokalnih zvokov v vsaki stereo skladbi neodvisno, kar povzroči stereo instrumentalne in vokalne skladbe.
+Standardni zvok MTV ima dva stereo kanala (L in R), kodirana tako, da: L-R je instrumentalna skladba, L+R je vokalna skladba. Tako lahko s preprostim odštevanjem ali dodajanjem dveh stereo kanalov dobimo instrumentalno in vokalno skladbo v mono zvoku. Vgrajeni vokalni razdelilnik OpenHomeKaraoke, ki temelji na DNN (globoko nevronsko omrežje), uporablja algoritem umetne inteligence za razdelitev instrumentalnih in vokalnih zvokov v vsaki stereo skladbi neodvisno, kar povzroči stereo instrumentalne in vokalne skladbe.
 Stop Splitter
 Ponovno zaženite Splitter
-Vokalni razdelilnik (ki podpira tako DNN-osnovano kot stereo odštevanje) teče kot ločen proces v ozadju in ustvari instrumentalno/vokalno zvočno datoteko za vsako pesem.
+Vokalni razdelilnik (ki podpira odštevanje na osnovi DNN in stereo) teče kot ločen proces v ozadju in ustvari instrumentalno/vokalno zvočno datoteko za vsako pesem.
 Ponovno sinhronizirajte zvok in video:
 Ustavi Streamer
 Znova zaženite Streamer
@@ -167,18 +167,18 @@ Posodobitve
 Če so prenosi ali iskanja prenehali delovati, bo to verjetno popravljeno s posodobitvijo youtube-dl. Trenutno nameščena različica je:
 Posodobite youtube-dl
 Ta zgornja povezava za posodobitev morda ne bo uspela, če nimate ustreznih dovoljenj za datoteke. Preverite dnevnik OpenHomeKaraoke za napake.
-Ugasniti
-Ne izvlecite vtiča! Strežnik vedno pravilno zaustavite, da preprečite poškodbe podatkov.
+Izklop
+Ne izvlecite vtikača! Strežnik vedno pravilno zaustavite, da preprečite poškodbe podatkov.
 Zaprite OpenHomeKaraoke
 Znova zaženi sistem
 Sistem za zaustavitev
 drugo
 Razširite datotečni sistem Raspberry Pi
-Če ste pravkar namestili vnaprej zgrajeno sliko pi OpenHomeKaraoke in je vaša kartica SD večja od 4 GB, boste morda želeli razširiti datotečni sistem, da boste izkoristili preostali prostor. To morate storiti samo enkrat. To bo znova zagnalo sistem.
+Če ste pravkar namestili vnaprej zgrajeno sliko OpenHomeKaraoke pi in je vaša kartica SD večja od 4 GB, boste morda želeli razširiti datotečni sistem, da boste izkoristili preostali prostor. To morate storiti samo enkrat. To bo znova zagnalo sistem.
 Onemogoči skrbniški način
 Omogoči skrbniški način
-Odjava
-Vpiši se
+odjava
+prijavite se
 Informacije o sistemu
 domov
 Spremeni jezik
@@ -192,7 +192,7 @@ Pesem dodana v čakalno vrsto!
 Skladbe ni bilo mogoče postaviti v čakalno vrsto!
 Sistemske informacije in nastavitve
 Normalizacija glasnosti
-Različne pesmi imajo pogosto različno glasnost. Če omogočite normalizacijo glasnosti, se bo najprej zagnal <i>ffmpeg</i>, da izračuna globalno glasnost pesmi in samodejno prilagodi glasnost predvajalnika, tako da vsaka pesem zveni enako glasno.
+Različne pesmi imajo pogosto različno glasnost. Če omogočite normalizacijo glasnosti, boste najprej zagnali <i>ffmpeg</i> za izračun splošne glasnosti pesmi in samodejno prilagoditev glasnosti predvajalnika, tako da bo vsaka pesem zvenela enako glasno.
 Pot prenosa knjižnice pesmi
 Skupno število pesmi
 Prikaži/skrij podnapis
@@ -203,7 +203,7 @@ Kliknite za nastavitev hitrosti predvajanja
 Kliknite za ponastavitev ključa/tona
 Ključ za ponastavitev
 Ponastavi hitrost
-Visoka kvaliteta
+Visoka kakovost
 Po končanem prenosu dodajte skladbo v čakalno vrsto za petje
 Prenesite podnapise (samo vdelane) v vseh jezikih, če so na voljo
 Prenos videoposnetkov visoke kakovosti lahko traja zelo dolgo
@@ -222,10 +222,32 @@ Obreži pesem:
 Prilagodite glasnost pesmi:
 Začetni čas:
 Končni čas:
-Prvotna glasnost (dB):
+Prvotna glasnost (dBFS):
 Ni mogoče najti nobene pesmi, ki bi ustrezala "%s".
 »%s« je dodan v čakalno vrsto.
-Izberite pesem(e), ki jo želite dodati:
+Izberite skladbo(e), ki jo želite dodati:
 RAZVEL
 Zapri
 Dodaj
+Trajanje videa:
+Poiščite pesem tako, da izgovorite njen naslov
+Uporabljate brskalnik Chrome, ki podpira zastavico obravnavanje nezanesljivega izvora kot varnega. Ali želite vanj dodati trenutni URL?
+Kopirajte »chrome://flags/#unsafely-treat-insecure-origin-as-secure« v odložišče in ga prilepite v nov zavihek.
+Spremeniti morate varnostne nastavitve v brskalniku Firefox, da omogočite dostop do mikrofona na spletnem mestu HTTP. Ali želite nadaljevati?
+Odprite »about:config« v novem zavihku in nastavite »media.getusermedia.insecure.enabled« in »media.devices.insecure.enabled«.
+KTV predvajalnik brskalnika
+AUTO uporablja mpv, ko je nameščen (premik višine/zvočni posnetek brez ponovnega zagona predvajalnika), sicer VLC. WEB zapre predvajalnik GUI KTV in ga gosti na spletni strani. Učinkuje od naslednje skladbe.
+Zvok brskalnika TV
+Kakovost dekodira skladbe v TV brskalniku in združi vokalne/nevokalne skladbe (potrebuje več pomnilnika in CPE). Light predvaja eno skladbo naenkrat (za šibke televizorje). Učinkuje od naslednje skladbe.
+Preklopite na predvajalnik TV brskalnika
+Odprite ta naslov v spletnem brskalniku televizorja:
+Ali ga zdaj tudi zaženete v brskalniku na napravi za karaoke? (Okno lokalnega predvajalnika bo v vsakem primeru zaprto.)
+ja
+št
+Prekliči
+Ponastavi na 0
+AUTO
+SPLET (TV brskalnik)
+Kakovost
+Svetloba
+Prikaži vse pesmi

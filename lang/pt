@@ -26,9 +26,9 @@ Arquivo renomeado: '%s' para '%s'
 Erro: Nenhum parâmetro de nome de arquivo foi especificado!
 Desconhecido
 Correndo
-Parou
- (somente CPU)
- (GPU habilitada)
+Parado
+(somente CPU)
+(GPU habilitada)
 Atualizando youtube-dl! Deve demorar um ou dois minutos...
 Você não tem permissão para atualizar o youtube-dl
 Você não tem permissão para desligar
@@ -63,7 +63,7 @@ Um semitom também é conhecido como meio tom. É o menor intervalo usado na mú
 O divisor vocal baseado em DNN está habilitado. OpenHomeKaraoke usa PyTorch (do Facebook) para executar uma rede neural profunda para dividir o som instrumental e vocal em cada faixa, dando origem ao som estéreo.
 Controle do jogador
 Música
-Misturado
+Misto
 Voz
 Alterar chave
 Nada está tocando agora.
@@ -77,9 +77,9 @@ Procure:
 Atraso de áudio (seg)
 Atraso de legenda (seg)
 Reiniciar música
-A pausa
+Reproduzir/Pausar
 Pular música atual
-Volume baixo
+Diminuir volume
 Definir volume
 Aumentar o volume
 Diminuir o atraso da legenda
@@ -88,8 +88,8 @@ Aumentar o atraso da legenda
 Diminuir atraso de áudio
 Definir atraso de áudio
 Aumentar o atraso do áudio
- semitons
-Por favor, insira seu nome. Isso aparecerá ao lado das músicas que você colocou na fila deste dispositivo.
+semitons
+Por favor, digite seu nome. Isso aparecerá ao lado das músicas que você colocou na fila deste dispositivo.
 Música adicionada à fila:
 Música já na fila:
 Classificar por data
@@ -115,7 +115,7 @@ Músicas disponíveis na biblioteca local
 Música adicionada à fila:
 A música já está na fila:
 Pesquisar/Adicionar novo
-Procurar
+Pesquisar
 Fila
 Pesquisar apenas correspondências de karaokê
 Avançado
@@ -124,17 +124,17 @@ Se a música não aparecer no menu suspenso "Músicas disponíveis", clique em '
 URL de download direto do YouTube:
 Adicionar à fila após o download
 Incluir legendas
-Download
+Baixar
 Pesquisando no YouTube por
-Resultados da busca por
+Resultados da pesquisa por
 Clique no menu suspenso para mostrar mais resultados
-Link:
+Ligação:
 Músicas disponíveis
 Deseja alterar o nome de exibição da pessoa que usa este dispositivo? Isso aparecerá ao lado das músicas na fila. Atual:
 Usuário atual
 Configurações
 OpenHomeKaraokê
-Você tem certeza que quer sair?
+Tem certeza de que deseja desistir?
 Tem certeza de que deseja encerrar?
 Tem certeza de que deseja reiniciar?
 Tem certeza de que deseja atualizar o Youtube-dl agora? Os downloads atuais e pendentes podem falhar.
@@ -167,10 +167,10 @@ Atualizações
 Se os downloads ou pesquisas pararem de funcionar, atualizar o youtube-dl provavelmente resolverá o problema. A versão atualmente instalada é:
 Atualizar youtube-dl
 Este link de atualização acima pode falhar se você não tiver as permissões de arquivo adequadas. Verifique se há erros no log do OpenHomeKaraoke.
-Desligar
+Desligamento
 Não basta puxar a tomada! Sempre desligue seu servidor corretamente para evitar corrupção de dados.
 Sair do OpenHomeKaraokê
-Reiniciar sistema
+Reinicializar o sistema
 Sistema de desligamento
 Outro
 Expanda o sistema de arquivos Raspberry Pi
@@ -178,16 +178,16 @@ Se você acabou de instalar a imagem pi OpenHomeKaraoke pré-construída e seu c
 Desativar modo de administrador
 Ativar modo de administrador
 sair
-Conecte-se
-Informação do sistema
-Lar
-Mudar idioma
+faça login
+Informações do sistema
+Página inicial
+Alterar idioma
 Por favor escolha o idioma
 Idioma do sistema
 Idioma atual do sistema:
 Isso altera o idioma do sistema backend OpenHomeKaraoke que é exibido na tela da TV; além disso, cada usuário conectado também pode alterar o respectivo idioma da interface da Web no botão do globo no menu superior direito.
 Download concluído com sucesso!
-Download falhou!
+Falha no download!
 Música adicionada à fila!
 Falha ao colocar a música na fila!
 Informações e configurações do sistema
@@ -201,7 +201,7 @@ Você pode cantar a música mais rápido ou mais devagar alterando a velocidade 
 Clique para redefinir a velocidade de reprodução para 1x
 Clique para definir a velocidade de reprodução
 Clique para redefinir tonalidade/afinação
-Botão de reset
+Redefinir chave
 Redefinir velocidade
 Alta qualidade
 Adicione a música à fila de canto após o término do download
@@ -221,11 +221,33 @@ Erro de parâmetro de solicitação!
 Corte a música:
 Ajustar o volume da música:
 Hora de início:
-Fim do tempo:
-Volume Original (dB):
+Hora de término:
+Volume Original (dBFS):
 Não foi possível encontrar nenhuma música correspondente a "%s".
 Adicionado "%s" à fila.
 Escolha a(s) música(s) a adicionar:
 DESFAZER
 Fechar
 Adicionar
+Duração do vídeo:
+Procure uma música falando seu título
+Você está usando o navegador Chrome que oferece suporte ao sinalizador tratar-origem insegura como segura. Deseja adicionar o URL atual a ele?
+Copie 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' na área de transferência e cole-o em uma nova guia.
+Você precisa alterar a configuração de segurança no navegador Firefox para permitir o acesso ao microfone no site HTTP. Quer continuar?
+Abra 'about:config' em uma nova guia e defina 'media.getusermedia.insecure.enabled' e 'media.devices.insecure.enabled'.
+Navegador KTV player
+AUTO usa mpv quando instalado (mudança de pitch/trilha de áudio sem reiniciar o player), caso contrário, VLC. WEB fecha o reprodutor GUI KTV e o hospeda em uma página da web. Entra em vigor a partir da próxima música.
+Áudio do navegador de TV
+A qualidade decodifica as faixas no navegador da TV e combina faixas vocais/não vocais (precisa de mais memória e CPU). Light reproduz uma faixa por vez (para TVs fracas). Entra em vigor a partir da próxima música.
+Mude para o player do navegador de TV
+Abra este endereço no navegador da TV:
+Também iniciá-lo em um navegador na máquina de karaokê agora? (A janela do player local será fechada de qualquer maneira.)
+Sim
+Não
+Cancelar
+Redefinir para 0
+AUTOMÁTICO
+WEB (navegador de TV)
+Qualidade
+Luz
+Mostrar todas as músicas

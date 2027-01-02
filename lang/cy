@@ -27,8 +27,8 @@ Gwall: Ni phennwyd paramedrau enw ffeil!
 Anhysbys
 Rhedeg
 Wedi stopio
- (CPU yn unig)
- (GPU wedi'i alluogi)
+(CPU yn unig)
+(GPU wedi'i alluogi)
 Yn diweddaru youtube-dl! Dylai gymryd munud neu ddwy...
 Nid oes gennych ganiatâd i ddiweddaru youtube-dl
 Nid oes gennych ganiatâd i gau i lawr
@@ -55,7 +55,7 @@ Cysylltwch dyfais/ffôn clyfar arall i'r AP Wifi: '%s'
 Yna pwyntiwch ei borwr at: '%s://%s%s' a dilynwch y cyfarwyddiadau.
 I fyny nesaf:
 Ychwanegwyd gan:
-Nawr yn chwarae:
+Yn chwarae nawr:
 Modd gweinyddol wedi'i ganiatáu!
 Bydd oedi cynyddol sain yn rhoi mwy o amser i chi ddarllen geiriau cyn canu'r frawddeg nesaf.
 Bydd oedi is-deitlau yn rhoi mwy o amser i chi ddarllen geiriau cyn canu'r frawddeg nesaf.
@@ -71,7 +71,7 @@ Nid oes unrhyw gân yn ciwio.
 Nid yw'r gân hon yn cael ei hychwanegu gennych chi. Ydych chi'n siŵr eich bod am ailgychwyn y trac hwn?
 Nid yw'r gân hon yn cael ei hychwanegu gennych chi. Ydych chi'n siŵr eich bod am hepgor y trac hwn?
 Rheoli Chwaraewr
-Nawr yn chwarae
+Yn Chwarae Nawr
 Can Nesaf
 Ceisio:
 Oedi Sain (eiliad)
@@ -79,7 +79,7 @@ Oedi Isdeitl (eiliad)
 Ailgychwyn y Gân
 Chwarae/Saib
 Hepgor y Gân Gyfredol
-Cyfrol Lawr
+Cyfrol i Lawr
 Gosod Cyfrol
 Cyfrol i Fyny
 Lleihau Oedi Isdeitl
@@ -88,7 +88,7 @@ Cynyddu Oedi Isdeitl
 Lleihau Oedi Sain
 Gosod Oedi Sain
 Cynyddu Oedi Sain
- hanner tonau
+hanner tonau
 Rhowch eich enw. Bydd hyn yn ymddangos wrth ymyl y caneuon rydych chi'n eu ciwio o'r ddyfais hon.
 Cân wedi'i hychwanegu at y ciw:
 Cân eisoes yn y ciw:
@@ -119,7 +119,7 @@ Chwiliwch
 Ciw
 Chwilio gemau Karaoke yn unig
 Uwch
-Teipiwch gân (teitl/artist) i chwilio'r caneuon sydd ar gael a chliciwch ar 'Queue' i'w hychwanegu at y ciw.
+Teipiwch gân (teitl/artist) i chwilio'r caneuon sydd ar gael a chliciwch ar 'Ciw' i'w hychwanegu at y ciw.
 Os nad yw'r gân yn ymddangos yn y gwymplen "Available Songs", cliciwch ar 'Chwilio' i ddod o hyd iddi ar Youtube.
 Lawrlwytho url YouTube yn uniongyrchol:
 Ychwanegu at y ciw ar ôl llwytho i lawr
@@ -152,7 +152,7 @@ Opsiynau Rheoli Uwch
 Modd hollti lleisiol:
 Defnyddiwch L-R/L+R
 Defnyddiwch DNN
-Mae gan sain MTV safonol y ddwy sianel stereo (L ac R) wedi'u hamgodio yn y fath fodd fel: LR yw'r trac offeryn, L + R yw'r trac lleisiol. Felly, trwy dynnu neu ychwanegu'r ddwy sianel stereo yn unig, gallwn gael y trac offerynnol a lleisiol mewn sain mono. Mae holltwr lleisiol wedi'i seilio ar DNN (rhwydwaith niwral dwfn) OpenHomeKaraoke yn defnyddio algorithm AI i hollti sain offerynnol a lleisiol ym mhob trac stereo yn annibynnol gan arwain at draciau stereo offerynnol a lleisiol.
+Mae gan sain MTV safonol y ddwy sianel stereo (L ac R) wedi'u hamgodio yn y fath fodd fel: LR yw'r trac offeryn, L + R yw'r trac lleisiol. Felly, trwy dynnu neu ychwanegu'r ddwy sianel stereo yn unig, gallwn gael y trac offerynnol a lleisiol mewn sain mono. Mae holltwr lleisiol sydd wedi'i seilio ar DNN (rhwydwaith niwral dwfn) OpenHomeKaraoke yn defnyddio algorithm AI i hollti sain offerynnol a lleisiol ym mhob trac stereo yn annibynnol gan arwain at draciau stereo offerynnol a lleisiol.
 Stopiwch Hollti
 Ailgychwyn Hollti
 Mae'r holltwr lleisiol (sy'n cefnogi tynnu seiliedig ar DNN a stereo) yn rhedeg fel proses ar wahân yn y cefndir, gan gynhyrchu ffeil sain offerynnol / lleisiol ar gyfer pob cân.
@@ -164,9 +164,9 @@ Adnewyddu'r rhestr caneuon:
 Ailsganio cyfeiriadur caneuon
 Dim ond os gwnaethoch chi gopïo ffeiliau â llaw i'r cyfeiriadur lawrlwytho tra roedd OpenHomeKaraoke yn rhedeg y dylai fod angen i chi wneud hyn.
 Diweddariadau
-Pe bai lawrlwythiadau neu chwiliadau yn stopio gweithio, mae'n debyg y bydd diweddaru youtube-dl yn ei drwsio. Y fersiwn sydd wedi'i gosod ar hyn o bryd yw:
+Pe bai lawrlwythiadau neu chwiliadau'n stopio gweithio, mae'n debyg y bydd diweddaru youtube-dl yn ei drwsio. Y fersiwn sydd wedi'i gosod ar hyn o bryd yw:
 Diweddaru youtube-dl
-Mae'n bosibl y bydd y ddolen diweddaru hon uchod yn methu os nad oes gennych ganiatâd ffeil priodol. Gwiriwch log OpenHomeKaraoke am wallau.
+Mae'n bosibl y bydd y ddolen ddiweddaru hon uchod yn methu os nad oes gennych ganiatâd ffeil priodol. Gwiriwch log OpenHomeKaraoke am wallau.
 Cau i lawr
 Peidiwch â thynnu'r plwg yn unig! Caewch eich gweinydd yn iawn bob amser er mwyn osgoi llygredd data.
 Rhoi'r gorau i OpenHomeKaraoke
@@ -178,7 +178,7 @@ Os ydych chi newydd osod y ddelwedd pi OpenHomeKaraoke a adeiladwyd ymlaen llaw 
 Analluogi modd gweinyddol
 Galluogi modd gweinyddol
 allgofnodi
-Mewngofnodi
+mewngofnodi
 Gwybodaeth System
 Cartref
 Newid Iaith
@@ -203,7 +203,7 @@ Cliciwch i osod cyflymder chwarae
 Cliciwch i ailosod allwedd/traw
 Ailosod Allwedd
 Ailosod Cyflymder
-Ansawdd uchel
+Ansawdd Uchel
 Ychwanegwch y gân i'r ciw canu ar ôl i'r lawrlwythiad ddod i ben
 Lawrlwythwch isdeitlau (wedi'u mewnosod yn unig) ym mhob iaith os ydynt ar gael
 Efallai y bydd yn cymryd amser hir iawn i lawrlwytho fideos o ansawdd uchel
@@ -222,10 +222,32 @@ Torrwch y gân:
 Addasu cyfaint y gân:
 Amser cychwyn:
 Amser gorffen:
-Cyfrol Wreiddiol (dB):
+Cyfrol Wreiddiol (dBFS):
 Methu canfod unrhyw gân sy'n cyfateb i "%s".
 Wedi ychwanegu "%s" i'r ciw.
 Dewiswch y gân(nau) i'w hychwanegu:
 UNDO
 Cau
 Ychwanegu
+Hyd fideo:
+Chwiliwch am gân trwy ddweud ei theitl
+Rydych chi'n defnyddio porwr Chrome sy'n cefnogi baner trin-ansicr-tarddiad-fel-diogel, a ydych chi am ychwanegu'r URL cyfredol ynddo?
+Copïwch 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' i'r clipfwrdd a'i gludo mewn tab newydd.
+Mae angen i chi newid y gosodiad diogelwch ym mhorwr Firefox i ganiatáu mynediad meicroffon ar wefan HTTP, a ydych chi am symud ymlaen?
+Agorwch 'about:config' mewn tab newydd a gosodwch 'media.getusermedia.insecure.enabled' a 'media.devices.insecure.enabled'.
+Chwaraewr KTV porwr
+Mae AUTO yn defnyddio mpv wrth ei osod (newid traw / trac sain heb ailgychwyn chwaraewr), fel arall VLC. Mae WEB yn cau chwaraewr GUI KTV ac yn ei gynnal ar dudalen we. Daw effaith o'r gân nesaf.
+Sain porwr teledu
+Mae ansawdd yn dadgodio'r traciau yn y porwr teledu ac yn asio traciau lleisiol / di-lais (angen mwy o gof a CPU). Mae golau yn chwarae un trac ar y tro (ar gyfer setiau teledu gwan). Daw effaith o'r gân nesaf.
+Newidiwch i chwaraewr y porwr teledu
+Agorwch y cyfeiriad hwn ym mhorwr gwe'r teledu:
+Hefyd ei lansio mewn porwr ar y peiriant karaoke nawr? (Bydd y ffenestr chwaraewr lleol ar gau y naill ffordd neu'r llall.)
+Oes
+Nac ydw
+Canslo
+Ailosod i 0
+AWTO
+WEB (porwr teledu)
+Ansawdd
+Ysgafn
+Dangoswch yr holl ganeuon

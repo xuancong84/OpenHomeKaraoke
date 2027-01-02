@@ -1,4 +1,4 @@
-ʻŌlelo Hawaiʻi
+Hawaii
 Ua hewa ka ʻōlelo huna admin!
 Haʻalele ʻia mai ke ʻano admin!
 Hoʻohui ʻia %s mau mele ʻākeʻakeʻa
@@ -27,8 +27,8 @@ Hapa: ʻAʻole i kuhikuhi ʻia nā ʻāpana inoa waihona!
 ʻAʻole ʻike ʻia
 Ke holo nei
 Ua kū
- (CPU wale nō)
- (Hāʻia ka GPU)
+(CPU wale nō)
+(Hāʻia ka GPU)
 Ke hōʻano hou nei iā youtube-dl! Pono e lawe i hoʻokahi minute a ʻelua paha ...
 ʻAʻohe ou ʻae e hoʻohou iā youtube-dl
 ʻAʻohe ou ʻae e pani
@@ -50,8 +50,8 @@ No ke koho ʻana i nā mele, scan QR a i ʻole hoʻopili iā
 No ka hōʻike TV, hoʻohui i
 E kaomi i ka F e hoʻololi i ka pale piha
 E kaomi iā ESC e haʻalele i ka OpenHomeKaraoke
-Ua ʻike ʻia ke ʻano hoʻonohonoho RaspiWifiConfig!
-Hoʻohui i kahi mea hana ʻē aʻe/smartphone i ka Wifi AP: '%s'
+ʻIke ʻia ke ʻano hoʻonohonoho RaspiWifiConfig!
+Hoʻohui i kekahi mea ʻē aʻe/smartphone i ka Wifi AP: '%s'
 A laila e kuhikuhi i kāna polokalamu kele pūnaewele i: '%s://%s%s' a hahai i nā kuhikuhi.
 Ma luna aʻe:
 Hoʻohui ʻia e:
@@ -69,7 +69,7 @@ Hoʻololi kī
 ʻAʻohe mea e pāʻani nei i kēia manawa.
 ʻAʻohe mele i laina.
 ʻAʻole ʻoe i hoʻohui ʻia kēia mele. Makemake ʻoe e hoʻomaka hou i kēia mele?
-ʻAʻole ʻoe i hoʻohui ʻia kēia mele. Makemake ʻoe e hoʻokuʻu i kēia mele?
+ʻAʻole ʻoe i hoʻohui ʻia kēia mele. Makemake ʻoe e hoʻolei i kēia mele?
 Hoʻomalu Mea pāʻani
 Ke pāʻani nei
 Mele Aʻe
@@ -88,7 +88,7 @@ E hoʻonui i ka hoʻopaneʻe inoa
 E hoemi i ka lohi leo
 E hoʻopaʻa i ka hoʻopaneʻe leo
 Hoʻonui i ka lohi leo
- semitones
+semitones
 E ʻoluʻolu e hoʻokomo i kou inoa. E hōʻike ʻia kēia ma ka ʻaoʻao o nā mele āu e pila ai mai kēia hāmeʻa.
 Hoʻohui ʻia ke mele i ka pila:
 Mele i ka lālani:
@@ -104,7 +104,7 @@ loaʻa iā <b>{found}</b> {record_name}, e hōʻike ana i <b>{start} - {end}</b>
 Hoʻoponopono mele
 E neʻe i luna ma ka pila
 E neʻe i lalo i ka pila
-Makemake ʻoe e holoi mai ka pila
+Makemake ʻoe e holoi i ka pila
 Makemake ʻoe e holoi i ka pila ENTIRE?
 E hoʻohui i 3 mau mele maʻamau
 Holoi i nā mea a pau
@@ -130,7 +130,7 @@ Huli nā hualoaʻa no
 Kaomi i ka hāʻule i lalo e hōʻike i nā hopena hou aʻe
 loulou:
 Loaʻa nā Mele
-Makemake ʻoe e hoʻololi i ka inoa hōʻike o ke kanaka e hoʻohana nei i kēia hāmeʻa? E hōʻike ʻia kēia ma hope o nā mele i hoʻonohonoho ʻia. I kēia manawa:
+Makemake ʻoe e hoʻololi i ka inoa hōʻike o ka mea hoʻohana i kēia hāmeʻa? E hōʻike ʻia kēia ma hope o nā mele i hoʻonohonoho ʻia. I kēia manawa:
 Mea hoʻohana i kēia manawa
 Nā hoʻonohonoho
 OpenHomeKaraoke
@@ -138,7 +138,7 @@ Makemake ʻoe e haʻalele?
 Makemake ʻoe e pani?
 Makemake ʻoe e hoʻomaka hou?
 Makemake ʻoe e hoʻohou iā Youtube-dl i kēia manawa? Hiki ʻole ke hoʻoiho ʻia i kēia manawa a me nā mea e kali nei.
-Makemake ʻoe e hoʻonui i ka waihona waihona? E hoʻomaka hou kēia i kāu raspberry pi.
+Makemake ʻoe e hoʻonui i ka ʻōnaehana waihona? E hoʻomaka hou kēia i kāu raspberry pi.
 ʻIkepili
 He helu QR URL maʻalahi e kaʻana like me kahi hoaaloha:
 OS
@@ -148,14 +148,14 @@ Paʻi Paʻi
 Hoʻokaʻawale leo
 Youtube-dl (yt-dlp) mana
 OpenHomeKaraoke version
-Koho Mana Kiekie
+Nā Koho Mana Kiʻekiʻe
 ʻano hoʻokaʻawale leo:
 E hoʻohana iā L-R/L+R
 E hoʻohana i ka DNN
-Loaʻa i ka leo MTV maʻamau nā ʻāpana stereo ʻelua (L a me R) i hoʻopaʻa ʻia ma ke ʻano: ʻo L-R ke mele mea kani, ʻo L+R ke mele leo. No laila, ma ka unuhi wale ʻana a i ʻole ka hoʻohui ʻana i nā kaila stereo ʻelua, hiki iā mākou ke kiʻi i ke ala kani a me ka leo i ke kani mono. Hoʻohana ʻo OpenHomeKaraoke i ka DNN-based (deep neural network) vocal splitter hoʻohana iā AI algorithm e hoʻokaʻawale i nā mea kani a me nā leo leo i kēlā me kēia mele kani kaʻawale e hopena i nā mea kani a me nā mele leo.
+Loaʻa i ka leo MTV maʻamau nā ʻāpana stereo ʻelua (L a me R) i hoʻopaʻa ʻia ma ke ʻano: ʻo L-R ke mele mea kani, ʻo L+R ke mele leo. No laila, ma ka unuhi wale ʻana a i ʻole ka hoʻohui ʻana i nā kaila stereo ʻelua, hiki iā mākou ke kiʻi i ke ala kani a me ka leo i ke kani mono. Hoʻohana ʻo OpenHomeKaraoke i ka DNN-based (deep neural network) vocal splitter hoʻohana iā AI algorithm e hoʻokaʻawale i nā mea kani a me nā leo leo i kēlā me kēia mele stereo me ke kūʻokoʻa e hopena i nā mea kani a me nā mele leo.
 Hooki i ka Splitter
 Hoʻomaka hou i ka Splitter
-Hoʻokaʻawale ʻia ka mea hoʻokaʻawale leo (e kākoʻo ana i ka DNN-based a me ka stereo subtraction) ma ke ʻano he kaʻina kaʻawale ma ke kua, e hana ana i nā faila leo kani no kēlā me kēia mele.
+Hoʻokaʻawale ʻia ka mea hoʻokaʻawale leo (e kākoʻo ana i ka DNN-based a me ka hoʻoemi stereo) ma ke ʻano he kaʻina kaʻawale ma ke kua, e hana ana i nā faila leo mea kani/leo no kēlā me kēia mele.
 Hoʻonohonoho hou i ka leo a me ka wikiō:
 Kāohi Streamer
 Hoʻomaka hou i ka Streamer
@@ -167,17 +167,17 @@ Nā mea hou
 Inā pau ka hana ʻana a i ʻole ka huli ʻana, e hoʻoponopono paha ka hoʻonui ʻana iā youtube-dl. ʻO ka mana i hoʻokomo ʻia i kēia manawa:
 Hōʻano hou iā youtube-dl
 Hiki ʻole paha kēia loulou hōʻano hou ma luna inā ʻaʻole ʻae ʻoe i nā faila kūpono. E nānā i ka log OpenHomeKaraoke no nā hewa.
-E hoʻopio
+Paʻa
 Mai huki wale i ke kaula! E pani mau i kāu kikowaena pono e pale i ka palaho ʻikepili.
 Haʻalele iā OpenHomeKaraoke
 Pūnaehana hou
 Pūnaehana pani
 'ē aʻe
 E hoʻonui i ka ʻōnaehana file Raspberry Pi
-Inā ʻoe i hoʻokomo i ke kiʻi OpenHomeKaraoke pi i kūkulu mua ʻia a ʻoi aku ka nui o kāu kāleka SD ma mua o 4GB, makemake paha ʻoe e hoʻonui i ka waihona waihona e hoʻohana i ke koena. Pono wale ʻoe e hana i kēia. E hoʻomaka hou kēia i ka ʻōnaehana.
+Inā ʻoe i hoʻokomo i ke kiʻi OpenHomeKaraoke pi i kūkulu mua ʻia a ʻoi aku ka nui o kāu kāleka SD ma mua o 4GB, makemake paha ʻoe e hoʻonui i ka ʻōnaehana waihona e hoʻohana i ke koena. Pono wale ʻoe e hana i kēia. E hoʻomaka hou kēia i ka ʻōnaehana.
 Hoʻopau i ke ʻano hoʻokele
 E hoʻā i ke ʻano hoʻokele
-lele
+puka i waho
 komo i loko
 ʻIke Pūnaewele
 Home
@@ -192,7 +192,7 @@ Hoʻohui ʻia ke mele i ka pila!
 ʻAʻole hiki ke hoʻonohonoho i ke mele!
 ʻIke Pūnaewele & Hoʻonohonoho
 Hoʻo·mau leo
-He ʻokoʻa ka leo o nā mele like ʻole. ʻO ka ʻae ʻana i ka hoʻomaʻamaʻa leo e holo mua i <i>ffmpeg</i> e helu i ka leo honua o kahi mele a hoʻoponopono ʻakomi i ka leo mea pāʻani i like ke kani ʻana o kēlā me kēia mele.
+He ʻokoʻa ka leo o nā mele like ʻole. ʻO ka ʻae ʻana i ka hoʻoponopono ʻana i ka leo e holo mua i <i>ffmpeg</i> e helu i ka leo honua o kahi mele a hoʻoponopono ʻakomi i ka leo mea pāʻani i like ke kani ʻana o kēlā me kēia mele.
 Ala hoʻoiho hale waihona mele
 Huina helu o na mele
 Hōʻike/Hūna i ke poʻo inoa
@@ -222,10 +222,32 @@ E ʻoki i ke mele:
 Hoʻoponopono i ka leo mele:
 Hoʻomaka manawa:
 Ka manawa pau:
-Ka leo kumu (dB):
+Volume Kumu (dBFS):
 ʻAʻole hiki ke loaʻa kekahi mele e pili ana me "%s".
 Hoʻohui ʻia "%s" i ka pila.
 E ʻoluʻolu e koho i nā mele e hoʻohui ai:
 HOOHOLO
 Pani
 Hoʻohui
+Ka lōʻihi o ka wikiō:
+E ʻimi i kahi mele ma ka haʻi ʻana i kona poʻo
+Ke hoʻohana nei ʻoe i ka polokalamu kele pūnaewele Chrome e kākoʻo ana i ka hae treat-insecure-origin-as-secure, makemake ʻoe e hoʻohui i ka URL o kēia manawa i loko?
+E ʻoluʻolu e kope i ka 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' i loko o ka papapaʻi a paʻi ma ka pā hou.
+Pono ʻoe e hoʻololi i ka hoʻonohonoho palekana ma ka polokalamu kele Firefox e ʻae i ke komo ʻana i ka microphone i ka pūnaewele HTTP, makemake ʻoe e hoʻomau?
+E ʻoluʻolu e wehe iā 'about:config' i kahi pā hou a hoʻonoho iā 'media.getusermedia.insecure.enabled' a me 'media.devices.insecure.enabled'.
+Mea hoʻokani KTV polokalamu kele pūnaewele
+Hoʻohana ʻo AUTO i ka mpv i ka wā i hoʻokomo ʻia (pitch-shift/audio-track change me ka hoʻomaka hou ʻana i ka mea pāʻani), a i ʻole VLC. Hoʻopau ʻo WEB i ka mea pāʻani GUI KTV a hoʻokipa iā ia ma kahi ʻaoʻao pūnaewele. Loaʻa ka hopena mai ke mele aʻe.
+Leo polokalamu kele TV
+Hoʻokaʻawale ka maikaʻi i nā mele ma ka polokalamu kele TV a hoʻohui i nā mele leo/non-vocal (pono hou ka hoʻomanaʻo a me ka CPU). Hoʻokani ka māmā i hoʻokahi mele i ka manawa (no nā TV nāwaliwali). Loaʻa ka hopena mai ke mele aʻe.
+E hoʻololi i ka polokalamu kele pūnaewele TV
+E wehe i kēia helu wahi ma ka polokalamu kele pūnaewele TV:
+Hoʻomaka pū ia ma kahi polokalamu kele ma ka mīkini karaoke i kēia manawa? (E pani ʻia ka pukaaniani mea pāʻani kūloko.)
+ʻAe
+ʻAʻole
+Hoʻopau
+Hoʻihoʻi hou i ka 0
+AUTO
+WEB (mea hoʻokele TV)
+ʻAno maikaʻi
+Māmā
+Hōʻike i nā mele a pau

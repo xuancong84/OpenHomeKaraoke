@@ -25,10 +25,10 @@ Hitilafu katika Kubadilisha Jina la faili: '%s' hadi '%s'. Jina la faili tayari 
 Faili iliyobadilishwa jina: '%s' hadi '%s'
 Hitilafu: Hakuna vigezo vya jina la faili vilivyobainishwa!
 Haijulikani
-Kimbia
+Kukimbia
 Imesimamishwa
- (CPU pekee)
- (GPU imewashwa)
+(CPU pekee)
+(GPU imewashwa)
 Inasasisha youtube-dl! Inapaswa kuchukua dakika moja au mbili...
 Huna ruhusa ya kusasisha youtube-dl
 Huna ruhusa ya kuzima
@@ -41,7 +41,7 @@ Huna ruhusa ya Kuwasha Upya
 Kupanua mfumo wa faili na mfumo wa kuwasha upya sasa!
 Haiwezi kupanua fs kwenye vifaa visivyo vya raspberry pi!
 Huna ruhusa ya kubadilisha ukubwa wa mfumo wa faili
-Njia ya Youtube-dl haijapatikana na bomba imeshindwa kuisakinisha!
+Njia ya Youtube-dl haijapatikana na pip imeshindwa kuisakinisha!
 Njia ya VLC haijapatikana!
 njia ya omxplayer haijapatikana!
 Kuunda njia ya kupakua:
@@ -51,11 +51,11 @@ Kwa onyesho la TV, unganisha kwa
 Bonyeza F ili kugeuza skrini nzima
 Bonyeza ESC ili kuacha OpenHomeKaraoke
 Hali ya usanidi ya RaspiWifiConfig imegunduliwa!
-Unganisha kifaa/simu mahiri nyingine kwenye Wifi AP: '%s'
+Unganisha kifaa/simu mahiri nyingine kwenye AP ya Wifi: '%s'
 Kisha uelekeze kivinjari chake kwa: '%s://%s%s' na ufuate maagizo.
 Inayofuata:
 Imeongezwa na:
-Inacheza sasa:
+Sasa inacheza:
 Hali ya msimamizi imekubaliwa!
 Kuongezeka kwa ucheleweshaji wa sauti kutakupa muda zaidi wa kusoma maneno kabla ya kuimba sentensi inayofuata.
 Kupunguza ucheleweshaji wa manukuu kutakupa muda zaidi wa kusoma maneno kabla ya kuimba sentensi inayofuata.
@@ -68,10 +68,10 @@ Sauti
 Badilisha Kitufe
 Hakuna kinachocheza sasa hivi.
 Hakuna wimbo uliowekwa kwenye foleni.
-Wimbo huu haujauongeza. Je, una uhakika unataka kuanzisha upya wimbo huu?
-Wimbo huu haujauongeza. Je, una uhakika unataka kuruka wimbo huu?
+Wimbo huu haujaongezwa na wewe. Je, una uhakika unataka kuanzisha upya wimbo huu?
+Wimbo huu haujaongezwa na wewe. Je, una uhakika unataka kuruka wimbo huu?
 Udhibiti wa Mchezaji
-Inacheza sasa
+Sasa Inacheza
 Wimbo Unaofuata
 Tafuta Kwa:
 Kuchelewa kwa Sauti (sekunde)
@@ -79,7 +79,7 @@ Kuchelewa kwa Manukuu (sekunde)
 Anzisha Wimbo upya
 Cheza/Sitisha
 Ruka Wimbo wa Sasa
-Punguza sauti
+Sauti Chini
 Weka Kiasi
 Volume Up
 Punguza Ucheleweshaji wa Manukuu
@@ -88,7 +88,7 @@ Ongeza Ucheleweshaji wa Manukuu
 Punguza Ucheleweshaji wa Sauti
 Weka Ucheleweshaji wa Sauti
 Ongeza Ucheleweshaji wa Sauti
- semitones
+semitones
 Tafadhali weka jina lako. Hii itaonekana karibu na nyimbo unazopanga kwenye foleni kutoka kwa kifaa hiki.
 Wimbo umeongezwa kwenye foleni:
 Wimbo tayari uko kwenye foleni:
@@ -98,7 +98,7 @@ Ongeza '%s' kwenye foleni
 Vinjari
 Imepangwa kwa 'Tarehe'
 Imepangwa kwa 'Kialfabeti'
-Nyimbo
+nyimbo
 inaonyesha <b>{start} - {end}</b> {record_name}, kwa jumla <b>{total}</b> {record_name}
 imepata <b>{imepata}</b> {record_name}, ikionyesha <b>{start} - {end}</b> {record_name}
 Hariri wimbo
@@ -120,7 +120,7 @@ Foleni
 Tafuta mechi za Karaoke pekee
 Advanced
 Andika wimbo (kichwa/msanii) kutafuta nyimbo zinazopatikana na ubofye 'Foleni' ili kuiongeza kwenye foleni.
-Ikiwa wimbo hauonekani kwenye menyu kunjuzi ya "Nyimbo Zinazopatikana", bofya 'Tafuta' ili kuipata kwenye Youtube.
+Ikiwa wimbo hauonekani katika menyu kunjuzi ya "Nyimbo Zinazopatikana", bofya 'Tafuta' ili kuipata kwenye Youtube.
 Pakua moja kwa moja url ya YouTube:
 Ongeza kwenye foleni baada ya kupakua
 Jumuisha manukuu
@@ -130,11 +130,11 @@ Matokeo ya utafutaji
 Bofya menyu kunjuzi ili kuonyesha matokeo zaidi
 Kiungo:
 Nyimbo Zinazopatikana
-Je, ungependa kubadilisha jina la onyesho la mtu anayetumia kifaa hiki? Hii itaonekana karibu na nyimbo zilizowekwa kwenye foleni. Sasa:
+Je, ungependa kubadilisha jina la onyesho la mtu anayetumia kifaa hiki? Hii itaonekana karibu na nyimbo zilizowekwa kwenye foleni. Ya sasa:
 Mtumiaji wa sasa
 Mipangilio
 OpenHomeKaraoke
-Una uhakika unataka kuacha?
+Je, una uhakika unataka kuacha?
 Je, una uhakika unataka kuzima?
 Je, una uhakika unataka kuwasha upya?
 Je, una uhakika ungependa kusasisha Youtube-dl sasa hivi? Vipakuliwa vya sasa na vinavyosubiri vinaweza kushindwa.
@@ -152,10 +152,10 @@ Chaguzi za Udhibiti wa hali ya juu
 Njia ya kugawanya sauti:
 Tumia L-R/L+R
 Tumia DNN
-Sauti ya kawaida ya MTV ina chaneli mbili za stereo (L na R) zilizosimbwa kwa njia ambayo: L-R ni wimbo wa ala, L+R ni wimbo wa sauti. Kwa hivyo, kwa kupunguza au kuongeza chaneli mbili za stereo, tunaweza kupata wimbo wa ala na sauti katika sauti ya mono. Kipasuaji cha sauti cha OpenHomeKaraoke kilichojengwa ndani ya DNN (mtandao wa neva wa kina) hutumia algoriti ya AI kugawanya sauti ya ala na ya sauti katika kila wimbo wa stereo na kusababisha ala za stereo na sauti.
+Sauti ya kawaida ya MTV ina chaneli mbili za stereo (L na R) zilizosimbwa kwa njia ambayo: L-R ni wimbo wa ala, L+R ni wimbo wa sauti. Kwa hivyo, kwa kupunguza au kuongeza chaneli mbili za stereo, tunaweza kupata wimbo wa ala na sauti katika sauti ya mono. Kipasuaji cha sauti cha OpenHomeKaraoke kilichojengwa ndani ya DNN (mtandao wa kina wa neva) hutumia algoriti ya AI kugawanya sauti ya ala na ya sauti katika kila wimbo wa stereo kwa kujitegemea kusababisha ala za stereo na sauti.
 Acha Kugawanyika
 Anzisha tena Splitter
-Kigawanyiko cha sauti (kinachoauni utoaji wa DNN na stereo) huendesha kama mchakato tofauti chinichini, na kutengeneza faili ya sauti ya ala/ya sauti kwa kila wimbo.
+Kigawanyiko cha sauti (ambacho kinaauni utoaji wa msingi wa DNN na stereo) huendesha kama mchakato tofauti chinichini, na kutengeneza faili ya sauti ya ala/ya sauti kwa kila wimbo.
 Sawazisha upya sauti na video:
 Acha Kitiririshaji
 Anzisha tena Kipeperushi
@@ -167,7 +167,7 @@ Sasisho
 Ikiwa upakuaji au utafutaji utaacha kufanya kazi, kusasisha youtube-dl kunaweza kurekebisha. Toleo la sasa lililowekwa ni:
 Sasisha youtube-dl
 Kiungo hiki cha sasisho hapo juu kinaweza kushindwa ikiwa huna ruhusa zinazofaa za faili. Angalia logi ya OpenHomeKaraoke kwa makosa.
-Kuzimisha
+Zima
 Usivute tu kuziba! Zima seva yako kila wakati ili kuzuia uharibifu wa data.
 Acha OpenHomeKaraoke
 Anzisha tena Mfumo
@@ -178,7 +178,7 @@ Ikiwa umesakinisha picha ya OpenHomeKaraoke pi iliyojengwa awali na kadi yako ya
 Zima hali ya msimamizi
 Washa hali ya msimamizi
 ingia nje
-Ingia
+ingia
 Maelezo ya Mfumo
 Nyumbani
 Badilisha Lugha
@@ -203,14 +203,14 @@ Bofya ili kuweka kasi ya kucheza tena
 Bofya ili kuweka upya ufunguo/ sauti
 Weka Ufunguo Upya
 Weka upya Kasi
-Ubora wa juu
+Ubora wa Juu
 Ongeza wimbo kwenye foleni ya uimbaji baada ya upakuaji kukamilika
 Pakua manukuu (yaliyopachikwa pekee) katika lugha zote kama yanapatikana
 Kupakua video za ubora wa juu kunaweza kuchukua muda mrefu sana
 Hifadhi Mipangilio ya Google Play
 Hifadhi mipangilio ya kucheza kwa kila wimbo, hii inajumuisha: kuchelewa kwa sauti, kucheleweshwa kwa manukuu, na ikiwa itaonyesha manukuu.
 Ongeza wimbo kwa kuzungumza jina la wimbo
-Tafadhali sema kichwa cha wimbo na ubofye Sawa!
+Tafadhali zungumza jina la wimbo na ubofye Sawa!
 Tovuti za HTTPS pekee ndizo zinaweza kufikia maikrofoni, je, ungependa kuelekeza kwenye tovuti ya HTTPS?
 Tafadhali toa ruhusa ya kufikia maikrofoni!
 Hariri Jina la Wimbo:
@@ -222,10 +222,32 @@ Punguza wimbo:
 Rekebisha sauti ya wimbo:
 Wakati wa kuanza:
 Wakati wa mwisho:
-Kiasi Asili (dB):
+Kiasi Asili (dBFS):
 Haiwezi kupata wimbo wowote unaolingana na "%s".
 Imeongeza "%s" kwenye foleni.
 Tafadhali chagua nyimbo za kuongeza:
 TENDWA
 Funga
 Ongeza
+Muda wa video:
+Tafuta wimbo kwa kuzungumza kichwa chake
+Unatumia kivinjari cha Chrome kinachoauni alama ya kutibu-asili-salama-asili-salama, ungependa kuongeza URL ya sasa ndani yake?
+Tafadhali nakili 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' kwenye ubao wa kunakili na ubandike kwenye kichupo kipya.
+Unahitaji kubadilisha mpangilio wa usalama katika kivinjari cha Firefox ili kuruhusu ufikiaji wa maikrofoni kwenye tovuti ya HTTP, ungependa kuendelea?
+Tafadhali fungua 'kuhusu:config' katika kichupo kipya na uweke 'media.getusermedia.insecure.enabled' na 'media.devices.insecure.enabled'.
+Kicheza KTV cha kivinjari
+AUTO hutumia mpv inaposakinishwa (badiliko la sauti-shift/sauti bila kuwasha upya kichezaji), vinginevyo VLC. WEB hufunga kicheza GUI KTV na kukipangia kwenye ukurasa wa tovuti. Inatumika kutoka kwa wimbo unaofuata.
+Sauti ya kivinjari cha TV
+Ubora huamua nyimbo katika kivinjari cha TV na kuchanganya nyimbo za sauti/zisizo za sauti (zinahitaji kumbukumbu zaidi na CPU). Mwanga hucheza wimbo mmoja kwa wakati mmoja (kwa TV dhaifu). Inatumika kutoka kwa wimbo unaofuata.
+Badilisha hadi kicheza kivinjari cha TV
+Fungua anwani hii kwenye kivinjari cha wavuti cha TV:
+Pia uzindue kwenye kivinjari kwenye mashine ya karaoke sasa? (Dirisha la mchezaji wa ndani litafungwa kwa njia yoyote ile.)
+Ndiyo
+Hapana
+Ghairi
+Weka upya hadi 0
+AUTO
+WEB (kivinjari cha TV)
+Ubora
+Mwanga
+Onyesha nyimbo zote

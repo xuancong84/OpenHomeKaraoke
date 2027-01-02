@@ -98,7 +98,9 @@ class Karaoke:
 		self.vlcclient = None
 		self.mpvclient = None
 		self.webclient = None
-		self.web_only = (self.player_pref == 'web')	# started with --player web: the player choice is hidden in the UI
+		self.hide_splash_arg = bool(self.hide_splash_screen)	# --hide-splash-screen; the window is also hidden while the web player is active
+		self.window_event = threading.Event()
+		self.tv_browser = None
 		self.player = None
 		self.omxclient = None
 		self.screen = None
@@ -158,6 +160,7 @@ class Karaoke:
 				self.mpvclient = mpvclient.MPVClient(path = self.mpv_path, qrcode = qr, url = self.url, extra_args = self.mpv_extra_args)
 			self.webclient = webclient.WebClient(self.download_path, getattr(self, 'web_audio', 'quality'))
 			self.select_player()
+			self.hide_splash_screen = self.hide_splash_arg or self.is_web	# started with --player web: no local window
 		else:
 			self.omxclient = omxclient.OMXClient(path = self.omxplayer_path, adev = self.omxplayer_adev,
 			                                     dual_screen = self.dual_screen, volume_offset = self.volume_offset)
@@ -308,7 +311,9 @@ class Karaoke:
 			else:
 				self.screen = pygame.display.set_mode([self.WIDTH*3//4, self.HEIGHT*3//4], pygame.RESIZABLE)
 			self.restrict_events()
-			if self.is_file_playing():
+			if getattr(self, 'opening_window', False):
+				pass
+			elif self.is_file_playing():
 				self.play_transposed(self.now_playing_transpose)
 			else:
 				self.render_splash_screen()
@@ -640,6 +645,8 @@ class Karaoke:
 			self.player = self.vlcclient
 		else:
 			self.player = self.mpvclient or self.vlcclient or self.webclient
+		if old is not None and old is not self.player and old is self.webclient:
+			self.close_tv_browser()
 		if old is not None and old is not self.player and not old.is_running():
 			old.kill()	# release the idle process of the backend that is no longer used
 		return self.player
@@ -654,6 +661,68 @@ class Karaoke:
 		if not self.is_file_playing():
 			self.select_player()  # otherwise it takes effect from the next song
 		return True
+
+	def launch_tv_browser(self):
+		# open the /tv page in a browser on this machine (for a screen that is attached to the karaoke machine itself)
+		self.close_tv_browser()
+		url = "%s://127.0.0.1:%s/tv" % (('https' if self.ssl else 'http'), self.port)
+		env = dict(os.environ)
+		if self.platform != 'windows' and self.platform != 'osx' and not env.get('DISPLAY') and not env.get('WAYLAND_DISPLAY'):
+			env['DISPLAY'] = ':0'
+		for name in ('chromium-browser', 'chromium', 'google-chrome', 'google-chrome-stable', 'chrome'):
+			exe = shutil.which(name)
+			if exe:
+				args = [exe, '--user-data-dir=' + os.path.join(os.path.expanduser('~'), '.cache', 'pikaraoke-tv-browser'), '--no-first-run',
+				        '--autoplay-policy=no-user-gesture-required', '--start-fullscreen', '--ignore-certificate-errors', url]
+				try:
+					self.tv_browser = subprocess.Popen(args, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+					return True
+				except Exception as e:
+					logging.error("Cannot start %s: %s" % (exe, e))
+		try:
+			import webbrowser
+			os.environ.update({k: v for k, v in env.items() if k == 'DISPLAY'})
+			return bool(webbrowser.open(url))
+		except Exception as e:
+			logging.error("Cannot open a browser: %s" % e)
+			return False
+
+	def close_tv_browser(self):
+		p, self.tv_browser = self.tv_browser, None
+		if p is not None and p.poll() is None:
+			p.kill()
+
+	def ensure_window(self):
+		# Open/close the pygame window to match the active backend. pygame/SDL must be driven from the main thread, so
+		# a caller on another thread (play_file) asks the run loop and waits for it.
+		if (self.hide_splash_arg or self.is_web) == self.hide_splash_screen:
+			return
+		if threading.current_thread() is threading.main_thread():
+			self._sync_window()
+		else:
+			self.window_event.clear()
+			self.window_event.wait(5)
+
+	def _sync_window(self):
+		hide = self.hide_splash_arg or self.is_web
+		if hide == self.hide_splash_screen:
+			self.window_event.set()
+			return
+		if hide:
+			logging.info("Closing the local window (web player)")
+			self.hide_splash_screen = True
+			self.screen = None
+			pygame.display.quit()
+		else:
+			logging.info("Opening the local window")
+			self.hide_splash_screen = False
+			self.opening_window = True
+			try:
+				self.initialize_screen(not getattr(self, 'windowed', False))
+			finally:
+				self.opening_window = False
+			self.render_splash_screen()
+		self.window_event.set()
 
 	@property
 	def is_mpv(self):
@@ -678,6 +747,7 @@ class Karaoke:
 	def kill_player(self):
 		if self.use_vlc:
 			logging.debug("Killing old player processes")
+			self.close_tv_browser()
 			for c in (self.vlcclient, self.mpvclient, self.webclient):
 				if c != None:
 					c.kill()
@@ -688,6 +758,7 @@ class Karaoke:
 		self.switchingSong = True
 		if self.use_vlc and not extra_params:  # extra_params is non-empty only when VLC is respawned mid-song
 			self.select_player()
+			self.ensure_window()
 		if self.use_vlc and self.is_mpv:
 			self._play_file_mpv(file_path)
 		elif self.use_vlc:
@@ -1238,6 +1309,7 @@ class Karaoke:
 		self.running = False
 
 	def handle_run_loop(self):
+		self._sync_window()
 		if self.hide_splash_screen:		# no pygame window
 			time.sleep(0.1)
 			return

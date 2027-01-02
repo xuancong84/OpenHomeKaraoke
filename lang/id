@@ -24,11 +24,11 @@ Edit File Lagu
 Kesalahan Mengganti nama file: '%s' menjadi '%s'. Nama file sudah ada.
 Berganti nama file: '%s' menjadi '%s'
 Kesalahan: Tidak ada parameter nama file yang ditentukan!
-Tidak dikenal
+Tidak diketahui
 Berlari
 Berhenti
- (hanya CPU)
- (GPU diaktifkan)
+(hanya CPU)
+(GPU diaktifkan)
 Memperbarui youtube-dl! Perlu waktu satu atau dua menit...
 Anda tidak memiliki izin untuk memperbarui youtube-dl
 Anda tidak memiliki izin untuk mematikan
@@ -53,9 +53,9 @@ Tekan ESC untuk keluar dari OpenHomeKaraoke
 Mode pengaturan RaspiWifiConfig terdeteksi!
 Hubungkan perangkat/smartphone lain ke Wifi AP: '%s'
 Lalu arahkan browsernya ke: '%s://%s%s' dan ikuti petunjuknya.
-Berikutnya:
+Selanjutnya:
 Ditambahkan oleh:
-Sedang dimainkan:
+Sedang diputar:
 Mode admin diberikan!
 Meningkatkan penundaan audio akan memberi Anda lebih banyak waktu untuk membaca lirik sebelum menyanyikan kalimat berikutnya.
 Mengurangi penundaan subtitle akan memberi Anda lebih banyak waktu untuk membaca lirik sebelum menyanyikan kalimat berikutnya.
@@ -71,9 +71,9 @@ Tidak ada lagu yang dimasukkan dalam antrean.
 Lagu ini tidak Anda tambahkan. Apakah Anda yakin ingin memulai ulang trek ini?
 Lagu ini tidak Anda tambahkan. Apakah Anda yakin ingin melewati jalur ini?
 Kontrol Pemain
-Sedang dimainkan
-Lagu berikutnya
-Mencari:
+Sedang Dimainkan
+Lagu Berikutnya
+Carilah:
 Penundaan Audio (detik)
 Penundaan Subtitle (dtk)
 Mulai Ulang Lagu
@@ -88,8 +88,8 @@ Tingkatkan Penundaan Subtitle
 Kurangi Penundaan Audio
 Setel Penundaan Audio
 Tingkatkan Penundaan Audio
- seminada
-Silahkan masukan nama anda. Ini akan muncul di samping lagu yang Anda antri dari perangkat ini.
+seminada
+Silakan masukkan nama Anda. Ini akan muncul di samping lagu yang Anda antri dari perangkat ini.
 Lagu ditambahkan ke antrian:
 Lagu sudah ada dalam antrian:
 Urutkan berdasarkan Tanggal
@@ -107,18 +107,18 @@ Pindah ke bawah dalam antrian
 Apakah Anda yakin ingin menghapus dari antrean
 Apakah Anda yakin ingin menghapus SELURUH antrean?
 Tambahkan 3 lagu acak
-Bersihkan semua
+Hapus semuanya
 Antriannya kosong
-Antre
-Menghapus
+Antrian
+Hapus
 Lagu yang tersedia di perpustakaan setempat
 Menambahkan lagu ke antrian:
 Lagu sudah ada dalam antrian:
 Cari / Tambah Baru
-Mencari
-Antre
+Cari
+Antrian
 Cari pertandingan Karaoke saja
-Canggih
+Lanjutan
 Ketik lagu (judul/artis) untuk mencari lagu yang tersedia dan klik 'Antrian' untuk menambahkannya ke antrean.
 Jika lagu tidak muncul di menu tarik-turun "Lagu yang Tersedia", klik 'Cari' untuk menemukannya di Youtube.
 Unduh langsung url YouTube:
@@ -126,7 +126,7 @@ Tambahkan ke antrian setelah diunduh
 Sertakan subtitle
 Unduh
 Mencari YouTube untuk
-Hasil pencarian
+Hasil pencarian untuk
 Klik tarik-turun untuk menampilkan hasil lainnya
 Tautan:
 Lagu yang Tersedia
@@ -143,8 +143,8 @@ Informasi
 Kode QR URL yang berguna untuk dibagikan dengan teman:
 sistem operasi
 Penggunaan Disk
-Penyimpanan
-Cuplikan Layar
+Memori
+Tangkapan Layar
 Pemisah Vokal
 Versi Youtube-dl (yt-dlp).
 Versi OpenHomeKaraoke
@@ -178,10 +178,10 @@ Jika Anda baru saja menginstal image OpenHomeKaraoke pi bawaan dan kartu SD Anda
 Nonaktifkan mode admin
 Aktifkan mode admin
 keluar
-Gabung
-Sistem Informasi
+masuk
+Informasi Sistem
 Rumah
-Ganti BAHASA
+Ubah Bahasa
 Silakan pilih bahasa
 Bahasa Sistem
 Bahasa sistem saat ini:
@@ -192,7 +192,7 @@ Lagu ditambahkan ke antrian!
 Gagal mengantri lagu!
 Info & Pengaturan Sistem
 Normalisasi Volume
-Lagu yang berbeda seringkali memiliki volume yang berbeda. Mengaktifkan normalisasi volume akan menjalankan <i>ffmpeg</i> terlebih dahulu untuk menghitung volume global sebuah lagu dan secara otomatis menyesuaikan volume pemutar sehingga setiap lagu terdengar sama kerasnya.
+Lagu yang berbeda seringkali memiliki volume yang berbeda. Mengaktifkan normalisasi volume pertama-tama akan menjalankan <i>ffmpeg</i> untuk menghitung volume global sebuah lagu dan secara otomatis menyesuaikan volume pemutar sehingga setiap lagu terdengar sama kerasnya.
 Jalur pengunduhan perpustakaan lagu
 Jumlah total lagu
 Tampilkan/Sembunyikan Subjudul
@@ -203,7 +203,7 @@ Klik untuk mengatur kecepatan pemutaran
 Klik untuk mengatur ulang kunci/pitch
 Atur Ulang Kunci
 Atur Ulang Kecepatan
-Kualitas tinggi
+Kualitas Tinggi
 Tambahkan lagu ke antrian bernyanyi setelah pengunduhan selesai
 Unduh subtitle (hanya tersemat) dalam semua bahasa jika tersedia
 Mengunduh video berkualitas tinggi mungkin memerlukan waktu yang sangat lama
@@ -214,18 +214,40 @@ Silakan ucapkan judul lagunya dan klik OK!
 Hanya situs web HTTPS yang dapat memiliki akses ke mikrofon, apakah Anda ingin mengalihkan ke situs web HTTPS?
 Harap berikan izin untuk mengakses mikrofon!
 Sunting Nama Lagu:
-Menyimpan
+Simpan
 Hapus lagu ini
 Apakah Anda yakin ingin menghapus lagu ini dari perpustakaan?
 Kesalahan parameter permintaan!
 Pangkas lagunya:
 Sesuaikan volume lagu:
 Waktu mulai:
-Akhir waktu:
-Volume Asli (dB):
+Waktu berakhir:
+Volume Asli (dBFS):
 Tidak dapat menemukan lagu yang cocok dengan "%s".
 Menambahkan "%s" ke dalam antrian.
 Silakan pilih lagu yang ingin ditambahkan:
-MEMBUKA
-Menutup
-Menambahkan
+BATALKAN
+Tutup
+Tambahkan
+Durasi video:
+Cari lagu dengan menyebutkan judulnya
+Anda menggunakan browser Chrome yang mendukung tanda perlakukan-asal-tidak aman-sebagai-aman, apakah Anda ingin menambahkan URL saat ini ke dalamnya?
+Silakan salin 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' ke clipboard dan tempel di tab baru.
+Anda perlu mengubah pengaturan keamanan di browser Firefox untuk mengizinkan akses mikrofon di situs web HTTP, apakah Anda ingin melanjutkan?
+Silakan buka 'about:config' di tab baru dan atur 'media.getusermedia.insecure.enabled' dan 'media.devices.insecure.enabled'.
+Pemutar KTV peramban
+AUTO menggunakan mpv saat diinstal (pergeseran nada/perubahan trek audio tanpa memulai ulang pemutar), jika tidak, VLC. WEB menutup pemutar GUI KTV dan menyimpannya di halaman web. Berlaku mulai lagu berikutnya.
+Audio peramban TV
+Kualitas menerjemahkan trek di browser TV dan memadukan trek vokal/non-vokal (membutuhkan lebih banyak memori dan CPU). Light memutar satu track pada satu waktu (untuk TV yang lemah). Berlaku mulai lagu berikutnya.
+Beralih ke pemutar browser TV
+Buka alamat ini di browser web TV:
+Luncurkan juga di browser di mesin karaoke sekarang? (Jendela pemain lokal akan ditutup.)
+Ya
+Tidak
+Batalkan
+Setel ulang ke 0
+OTOMATIS
+WEB (peramban TV)
+Kualitas
+Ringan
+Tampilkan semua lagu

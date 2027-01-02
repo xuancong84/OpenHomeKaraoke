@@ -1,4 +1,4 @@
-Español
+español
 ¡Contraseña de administrador incorrecta!
 ¡Salí del modo administrador!
 Se agregaron %s pistas aleatorias
@@ -19,16 +19,16 @@ Al finalizar, aparecerá en la lista de "canciones disponibles".
 Error: no se puede eliminar esta canción porque está en la cola actual:
 Canción eliminada:
 Error: ¡No se ha especificado ningún parámetro de canción!
-Error: No se puede editar esta canción porque se está reproduciendo actualmente:
+Error: no se puede editar esta canción porque se está reproduciendo actualmente:
 Editar archivo de canción
 Error al cambiar el nombre del archivo: '%s' a '%s'. El nombre del archivo ya existe.
 Archivo renombrado: '%s' a '%s'
 Error: ¡No se especificaron parámetros de nombre de archivo!
 Desconocido
-Correr
-Interrumpido
- (solo CPU)
- (GPU habilitada)
+corriendo
+Detenido
+(solo CPU)
+(GPU habilitada)
 Actualizando youtube-dl! Debería tomar uno o dos minutos...
 No tienes permiso para actualizar youtube-dl
 No tienes permiso para cerrar
@@ -53,17 +53,17 @@ Presione ESC para salir de OpenHomeKaraoke
 ¡Se detectó el modo de configuración de RaspiWifiConfig!
 Conecte otro dispositivo/teléfono inteligente al AP Wifi: '%s'
 Luego apunte su navegador a: '%s://%s%s' y siga las instrucciones.
-Hasta la próxima:
+A continuación:
 Añadido por:
-Jugando ahora:
+Ahora jugando:
 ¡Modo administrador concedido!
 Aumentar el retraso del audio te dará más tiempo para leer la letra antes de cantar la siguiente frase.
 Reducir el retraso de los subtítulos te dará más tiempo para leer la letra antes de cantar la siguiente frase.
 Un semitono también se conoce como medio paso. Es el intervalo más pequeño utilizado en la música clásica occidental, igual a una duodécima de octava o medio tono.
 El divisor de voz basado en DNN está habilitado. OpenHomeKaraoke utiliza PyTorch (de Facebook) para ejecutar una red neuronal profunda para dividir el sonido instrumental y vocal en cada pista dando lugar a un sonido estéreo.
 Control del jugador
-Música
-Mezclado
+musica
+Mixto
 Voz
 Cambiar clave
 No se reproduce nada en este momento.
@@ -71,25 +71,25 @@ No hay ninguna canción en cola.
 Esta canción no la agregaste tú. ¿Estás seguro de que quieres reiniciar esta pista?
 Esta canción no la agregaste tú. ¿Estás seguro de que quieres saltarte esta pista?
 Control del jugador
-Jugando ahora
+Ahora jugando
 Siguiente canción
-Tratar de:
+Busca:
 Retardo de audio (seg.)
 Retraso de subtítulos (seg)
 Reiniciar canción
-Reproducir pausar
+Reproducir/Pausar
 Saltar canción actual
 Bajar volumen
 Establecer volumen
-Sube el volumen
+Subir volumen
 Disminuir el retraso de los subtítulos
 Establecer retraso de subtítulos
 Aumentar el retraso de los subtítulos
 Disminuir el retraso del audio
 Establecer retraso de audio
 Aumentar el retraso del audio
- semitonos
-Por favor, escriba su nombre. Esto aparecerá junto a las canciones que pongas en cola desde este dispositivo.
+semitonos
+Por favor ingrese su nombre. Esto aparecerá junto a las canciones que pongas en cola desde este dispositivo.
 Canción agregada a la cola:
 Canción que ya está en la cola:
 Ordenar por fecha
@@ -107,16 +107,16 @@ Bajar en la cola
 ¿Estás seguro de que deseas eliminar de la cola?
 ¿Está seguro de que desea borrar TODA la cola?
 Agrega 3 canciones aleatorias
-Limpiar todo
+Borrar todo
 La cola esta vacia
-Cola
-Borrar
+cola
+Eliminar
 Canciones disponibles en la biblioteca local.
 Canción agregada a la cola:
 La canción ya está en la cola:
 Buscar / Agregar nuevo
 Buscar
-Cola
+cola
 Buscar solo coincidencias de Karaoke
 Avanzado
 Escriba una canción (título/artista) para buscar las canciones disponibles y haga clic en "Cola" para agregarla a la cola.
@@ -132,9 +132,9 @@ Enlace:
 Canciones disponibles
 ¿Quieres cambiar el nombre para mostrar de la persona que usa este dispositivo? Esto aparecerá junto a las canciones en cola. Actual:
 Usuario actual
-Ajustes
+Configuración
 OpenHomeKaraoke
-¿Seguro que quieres salir?
+¿Estás seguro de que quieres dejar de fumar?
 ¿Estás seguro de que quieres cerrar?
 ¿Estás seguro de que quieres reiniciar?
 ¿Estás seguro de que quieres actualizar Youtube-dl ahora mismo? Las descargas actuales y pendientes pueden fallar.
@@ -144,7 +144,7 @@ Práctico código QR URL para compartir con un amigo:
 SO
 Uso del disco
 Memoria
-La captura de pantalla
+Captura de pantalla
 divisor vocal
 Versión youtube-dl (yt-dlp)
 Versión OpenHomeKaraoke
@@ -152,7 +152,7 @@ Opciones de control avanzadas
 Modo divisor de voz:
 Utilice L-R/L+R
 Usar DNN
-El audio estándar de MTV tiene dos canales estéreo (L y R) codificados de tal manera que: L-R es la pista del instrumento, L+R es la pista vocal. Así, simplemente restando o sumando los dos canales estéreo, podremos obtener la pista instrumental y vocal en sonido mono. El divisor vocal integrado basado en DNN (red neuronal profunda) de OpenHomeKaraoke utiliza un algoritmo de IA para dividir el sonido instrumental y vocal en cada pista estéreo de forma independiente, lo que da como resultado pistas vocales e instrumentales estéreo.
+El audio estándar de MTV tiene dos canales estéreo (L y R) codificados de tal manera que: L-R es la pista del instrumento, L+R es la pista vocal. Así, simplemente restando o sumando los dos canales estéreo, podremos obtener la pista instrumental y vocal en sonido mono. El divisor de voz integrado basado en DNN (red neuronal profunda) de OpenHomeKaraoke utiliza un algoritmo de inteligencia artificial para dividir el sonido instrumental y vocal en cada pista estéreo de forma independiente, lo que da como resultado pistas vocales e instrumentales estéreo.
 Detener divisor
 Reiniciar el divisor
 El divisor vocal (que admite resta estéreo y basada en DNN) se ejecuta como un proceso separado en segundo plano, generando archivos de audio instrumental/vocal para cada canción.
@@ -167,27 +167,27 @@ Actualizaciones
 Si las descargas o búsquedas dejaron de funcionar, la actualización de youtube-dl probablemente lo solucionará. La versión instalada actualmente es:
 Actualizar youtube-dl
 Este enlace de actualización anterior puede fallar si no tiene los permisos de archivo adecuados. Consulte el registro de OpenHomeKaraoke para ver si hay errores.
-Cerrar
+Apagar
 ¡No simplemente desconectes el enchufe! Apague siempre su servidor correctamente para evitar la corrupción de datos.
 Salir de OpenHomeKaraoke
 Reiniciar el sistema
-Sistema apagado
+Sistema de apagado
 Otro
 Expandir el sistema de archivos Raspberry Pi
 Si acaba de instalar la imagen prediseñada de OpenHomeKaraoke pi y su tarjeta SD tiene más de 4 GB, es posible que desee ampliar el sistema de archivos para utilizar el espacio restante. Sólo necesitas hacer esto una vez. Esto reiniciará el sistema.
 Desactivar el modo administrador
 Habilitar el modo administrador
 cerrar sesión
-acceso
+iniciar sesión
 Información del sistema
-Hogar
+Inicio
 Cambiar idioma
 Por favor elige idioma
-Lenguaje del sistema
+Idioma del sistema
 Idioma actual del sistema:
 Esto cambia el idioma del sistema backend de OpenHomeKaraoke que se muestra en la pantalla del televisor; Además, cada usuario que se conecta también puede cambiar el idioma de su respectiva interfaz de usuario web en el botón del globo en el menú superior derecho.
 ¡Descarga completada exitosamente!
-¡Descarga fracasó!
+¡La descarga falló!
 ¡Canción agregada a la cola!
 ¡No se pudo poner la canción en cola!
 Información y configuración del sistema
@@ -214,7 +214,7 @@ Agregue una canción diciendo el título de la canción
 Solo los sitios web HTTPS pueden tener acceso al micrófono. ¿Quieres redirigir al sitio web HTTPS?
 ¡Por favor conceda permiso para acceder al micrófono!
 Editar nombre de la canción:
-Ahorrar
+Guardar
 eliminar esta cancion
 ¿Estás seguro de que quieres eliminar esta canción de la biblioteca?
 ¡Error de parámetro de solicitud!
@@ -222,10 +222,32 @@ Recorta la canción:
 Ajustar el volumen de la canción:
 Hora de inicio:
 Hora de finalización:
-Volumen original (dB):
+Volumen original (dBFS):
 No se puede encontrar ninguna canción que coincida con "%s".
 Se agregó "%s" a la cola.
 Por favor elija la(s) canción(es) para agregar:
 DESHACER
-Cerca
-Agregar
+Cerrar
+Añadir
+Duración del vídeo:
+Busca una canción diciendo su título.
+Está utilizando el navegador Chrome que admite la bandera tratar-origen-inseguro-como-seguro, ¿desea agregarle la URL actual?
+Copie 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' en el portapapeles y péguelo en una nueva pestaña.
+Necesita cambiar la configuración de seguridad en el navegador Firefox para permitir el acceso al micrófono en el sitio web HTTP. ¿Quiere continuar?
+Abra 'about:config' en una nueva pestaña y configure 'media.getusermedia.insecure.enabled' y 'media.devices.insecure.enabled'.
+Reproductor KTV con navegador
+AUTO usa mpv cuando está instalado (cambio de tono/cambio de pista de audio sin reiniciar el reproductor); de lo contrario, VLC. WEB cierra el reproductor GUI KTV y lo aloja en una página web. Tiene efecto a partir de la siguiente canción.
+audio del navegador de televisión
+Quality decodifica las pistas en el navegador de TV y combina pistas vocales y no vocales (necesita más memoria y CPU). La luz reproduce una pista a la vez (para televisores débiles). Tiene efecto a partir de la siguiente canción.
+Cambiar al reproductor del navegador de TV
+Abra esta dirección en el navegador web del televisor:
+¿También iniciarlo en un navegador en la máquina de karaoke ahora? (La ventana del reproductor local se cerrará de cualquier manera).
+si
+No
+Cancelar
+Restablecer a 0
+AUTOMÁTICO
+WEB (navegador de televisión)
+Calidad
+Luz
+Mostrar todas las canciones

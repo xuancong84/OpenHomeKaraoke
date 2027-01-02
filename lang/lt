@@ -15,7 +15,7 @@ Ištrinta iš eilės:
 Klaida ištrinant iš eilės:
 Atsisiuntimas pradėtas:
 Užbaigus, jis bus įtrauktas į eilę.
-Užbaigus jis bus rodomas „galimų dainų“ sąraše.
+Užbaigus, jis bus rodomas „galimų dainų“ sąraše.
 Klaida: negalima ištrinti šios dainos, nes ji yra dabartinėje eilėje:
 Daina ištrinta:
 Klaida: nenurodytas dainos parametras!
@@ -27,8 +27,8 @@ Klaida: nebuvo nurodyti failo pavadinimo parametrai!
 Nežinoma
 Bėgimas
 Sustojo
- (tik CPU)
- (įjungtas GPU)
+(tik CPU)
+(įjungtas GPU)
 Atnaujinamas youtube-dl! Turėtų užtrukti minutę ar dvi...
 Neturite leidimo atnaujinti youtube-dl
 Neturite leidimo išjungti
@@ -52,15 +52,15 @@ Norėdami perjungti viso ekrano režimą, paspauskite F
 Paspauskite ESC, kad išeitumėte iš OpenHomeKaraoke
 Aptiktas „RaspiWifiConfig“ sąrankos režimas!
 Prijunkite kitą įrenginį / išmanųjį telefoną prie „Wi-Fi“ AP: „%s“
-Tada nukreipkite naršyklę į: '%s://%s%s' ir vykdykite instrukcijas.
-Kitas:
+Tada nukreipkite naršyklę į: „%s://%s%s“ ir vykdykite instrukcijas.
+Toliau:
 Pridėjo:
 Dabar žaidžia:
 Administratoriaus režimas suteiktas!
 Didėjant garso delsai, turėsite daugiau laiko perskaityti dainų tekstus prieš išdainuojant kitą sakinį.
 Sumažėjus subtitrų delsai, turėsite daugiau laiko perskaityti dainų tekstus prieš išdainuojant kitą sakinį.
-Pustonis taip pat žinomas kaip pusė žingsnio. Tai mažiausias klasikinėje Vakarų muzikoje naudojamas intervalas, lygus oktavos dvyliktajai daliai arba pusei tono.
-DNN pagrįstas balso skirstytuvas įjungtas. „OpenHomeKaraoke“ naudoja „PyTorch“ („Facebook“), kad paleistų gilųjį neuroninį tinklą, kad kiekviename takelyje būtų padalintas instrumentinis ir vokalinis garsas, sukuriantis stereo garsą.
+Pustonis taip pat žinomas kaip pusė žingsnio. Tai mažiausias klasikinėje Vakarų muzikoje naudojamas intervalas, lygus dvyliktajai oktavos arba pusei tono.
+DNN pagrįstas balso skirstytuvas įjungtas. „OpenHomeKaraoke“ naudoja „PyTorch“ („Facebook“), kad paleistų gilųjį neuroninį tinklą, kad būtų padalintas instrumentinis ir vokalinis kiekvieno takelio garsas, sukuriantis stereo garsą.
 Žaidėjo valdymas
 Muzika
 Mišrus
@@ -71,7 +71,7 @@ Nė viena daina nėra eilėje.
 Šios dainos nepridėjote jūs. Ar tikrai norite iš naujo paleisti šį takelį?
 Šios dainos nepridėjote jūs. Ar tikrai norite praleisti šį takelį?
 Žaidėjo valdymas
-Dabar žaidžia
+Dabar žaidžiama
 Kita daina
 Siekti:
 Garso delsa (sek.)
@@ -79,16 +79,16 @@ Subtitrų delsa (sek.)
 Iš naujo paleisti dainą
 Leisti / pristabdyti
 Praleisti dabartinę dainą
-Patildyti
+Sumažinti garsumą
 Nustatykite garsumą
-Pagarsink
+Padidinti garsumą
 Sumažinti subtitrų delsą
 Nustatykite subtitrų delsą
 Padidinkite subtitrų delsą
 Sumažinti garso delsą
 Nustatykite garso delsą
 Padidinkite garso delsą
- pustonius
+pustonius
 Įveskite savo vardą. Tai bus rodoma šalia dainų, kurias įtrauksite į eilę iš šio įrenginio.
 Daina įtraukta į eilę:
 Daina jau eilėje:
@@ -115,7 +115,7 @@ Galimos dainos vietinėje bibliotekoje
 Daina įtraukta į eilę:
 Daina jau eilėje:
 Ieškoti / Pridėti naują
-Paieška
+Ieškoti
 Eilė
 Ieškoti tik karaoke rungtynių
 Išplėstinė
@@ -124,9 +124,9 @@ Jei daina nerodoma išskleidžiamajame meniu „Galimos dainos“, spustelėkite
 Tiesioginio atsisiuntimo „YouTube“ URL:
 Pridėti į eilę po atsisiuntimo
 Įtraukti subtitrus
-parsisiųsti
+Atsisiųsti
 „YouTube“ ieškoma
-Pieškos rezultatai
+Paieškos rezultatai pagal
 Spustelėkite išskleidžiamąjį meniu, kad pamatytumėte daugiau rezultatų
 Nuoroda:
 Galimos dainos
@@ -144,7 +144,7 @@ Patogus URL QR kodas, kurį norite bendrinti su draugu:
 OS
 Disko naudojimas
 Atmintis
-Ekrano nuotrauka
+Ekrano fiksavimas
 Vokalo skirstytuvas
 Youtube-dl (yt-dlp) versija
 OpenHomeKaraoke versija
@@ -152,7 +152,7 @@ Išplėstinės valdymo parinktys
 Balso skirstytuvo režimas:
 Naudokite L-R/L+R
 Naudokite DNN
-Standartiniame MTV garse yra du stereo kanalai (L ir R), užkoduoti taip, kad: L-R yra instrumento takelis, L+R yra balso takelis. Taigi, tiesiog atėmus arba pridėjus du stereo kanalus, instrumentinį ir vokalinį takelį galime gauti mono garsu. „OpenHomeKaraoke“ integruotas DNN (giliojo neuroninio tinklo) balso skirstytuvas naudoja AI algoritmą, kad atskirtų instrumentinį ir vokalinį garsą kiekviename stereo takelyje atskirai, todėl sukuriami stereo instrumentiniai ir vokaliniai takeliai.
+Standartiniame MTV garse yra du stereo kanalai (L ir R), užkoduoti taip, kad: L-R yra instrumento takelis, L+R yra balso takelis. Taigi, tiesiog atėmus arba pridėjus du stereo kanalus, instrumentinį ir vokalinį takelį galime gauti mono garsu. „OpenHomeKaraoke“ integruotas DNN (giliojo neuroninio tinklo) balso skirstytuvas naudoja dirbtinio intelekto algoritmą, kad atskirtų instrumentinį ir vokalinį garsą kiekviename stereo takelyje atskirai, todėl sukuriami stereo instrumentiniai ir vokaliniai takeliai.
 Sustabdykite skirstytuvą
 Iš naujo paleiskite skirstytuvą
 Balso skirstytuvas (kuris palaiko tiek DNN, tiek stereo atimtį) veikia kaip atskiras procesas fone, kiekvienai dainai generuodamas instrumentinį / vokalinį garso failą.
@@ -167,7 +167,7 @@ Atnaujinimai
 Jei atsisiuntimai ar paieškos nustojo veikti, atnaujinus youtube-dl tikriausiai tai išspręs. Dabartinė įdiegta versija yra:
 Atnaujinti youtube-dl
 Ši aukščiau pateikta naujinimo nuoroda gali neveikti, jei neturite tinkamų failo teisių. Patikrinkite, ar „OpenHomeKaraoke“ žurnale nėra klaidų.
-Išjungti
+Išjungimas
 Netraukite tik už kištuko! Visada tinkamai išjunkite serverį, kad išvengtumėte duomenų sugadinimo.
 Išeikite iš „OpenHomeKaraoke“.
 Perkraukite sistemą
@@ -177,22 +177,22 @@ Išplėskite Raspberry Pi failų sistemą
 Jei ką tik įdiegėte iš anksto sukurtą OpenHomeKaraoke pi vaizdą ir jūsų SD kortelė yra didesnė nei 4 GB, galbūt norėsite išplėsti failų sistemą, kad išnaudotumėte likusią vietą. Tai padaryti reikia tik vieną kartą. Tai iš naujo paleis sistemą.
 Išjungti administratoriaus režimą
 Įjungti administratoriaus režimą
-Atsijungti
-Prisijungti
+atsijungti
+prisijungti
 Sistemos informacija
-Namai
-Pakeisti KALBĄ
+Pradžia
+Keisti kalbą
 Pasirinkite kalbą
 Sistemos kalba
 Dabartinė sistemos kalba:
 Tai pakeičia „OpenHomeKaraoke“ foninės sistemos, kuri rodoma televizoriaus ekrane, kalbą; be to, kiekvienas besijungiantis vartotojas taip pat gali pakeisti atitinkamą žiniatinklio vartotojo sąsajos kalbą spustelėjus gaublio mygtuką viršutiniame dešiniajame meniu.
 Atsisiuntimas sėkmingai baigtas!
-Atsisiuntimas nepavyko!
+Atsisiųsti nepavyko!
 Daina įtraukta į eilę!
 Nepavyko įrašyti dainos eilės!
 Sistemos informacija ir nustatymai
 Garso normalizavimas
-Įvairių dainų garsumas dažnai skiriasi. Įgalinus garsumo normalizavimą, pirmiausia bus paleista <i>ffmpeg</i>, kad būtų apskaičiuotas bendras dainos garsumas ir automatiškai sureguliuotas grotuvo garsumas, kad kiekviena daina skambėtų vienodai garsiai.
+Įvairių dainų garsumas dažnai skiriasi. Įgalinus garsumo normalizavimą pirmiausia bus paleista <i>ffmpeg</i>, kad būtų apskaičiuotas bendras dainos garsumas ir automatiškai sureguliuotas grotuvo garsumas, kad kiekviena daina skambėtų vienodai garsiai.
 Dainų bibliotekos atsisiuntimo kelias
 Bendras dainų skaičius
 Rodyti/slėpti subtitrus
@@ -212,9 +212,9 @@ Išsaugokite kiekvienos dainos atkūrimo nustatymus, įskaitant: garso delsą, s
 Pridėkite dainą ištardami dainos pavadinimą
 Ištarkite dainos pavadinimą ir spustelėkite Gerai!
 Tik HTTPS svetainės gali turėti prieigą prie mikrofono. Ar norite peradresuoti į HTTPS svetainę?
-Suteikite leidimą pasiekti mikrofoną!
+Suteikite leidimą prieiti prie mikrofono!
 Redaguoti dainos pavadinimą:
-Sutaupyti
+Išsaugoti
 Ištrinti šią dainą
 Ar tikrai norite ištrinti šią dainą iš bibliotekos?
 Prašyti parametro klaidos!
@@ -222,10 +222,32 @@ Apkarpyti dainą:
 Sureguliuokite dainos garsumą:
 Pradžios laikas:
 Pabaigos laikas:
-Originalus garsas (dB):
+Originalus tomas (dBFS):
 Nepavyko rasti dainos, atitinkančios „%s“.
 „%s“ įtraukta į eilę.
 Pasirinkite dainą (-as), kurią norite pridėti:
 ATŠAUKTI
 Uždaryti
-Papildyti
+Pridėti
+Vaizdo įrašo trukmė:
+Ieškokite dainos ištardami jos pavadinimą
+Naudojate „Chrome“ naršyklę, kuri palaiko žymą „apdoroti nesaugią kilmę kaip saugią“, ar norite prie jos pridėti dabartinį URL?
+Nukopijuokite „chrome://flags/#unsafely-treat-insecure-origin-as-secure“ į mainų sritį ir įklijuokite į naują skirtuką.
+Turite pakeisti „Firefox“ naršyklės saugos nustatymą, kad HTTP svetainėje būtų suteikta prieiga prie mikrofono, ar norite tęsti?
+Atidarykite „about:config“ naujame skirtuke ir nustatykite „media.getusermedia.insecure.enabled“ ir „media.devices.insecure.enabled“.
+Naršyklė KTV grotuvas
+AUTO naudoja mpv, kai įdiegta (pitch-shift / garso takelio keitimas nepaleidžiant grotuvo iš naujo), kitu atveju VLC. WEB uždaro GUI KTV grotuvą ir priglobia jį tinklalapyje. Įsigalioja nuo kitos dainos.
+TV naršyklės garsas
+Kokybė iššifruoja takelius televizoriaus naršyklėje ir sujungia vokalinius / nevokalinius takelius (reikia daugiau atminties ir procesoriaus). Light leidžia po vieną takelį (silpniems televizoriams). Įsigalioja nuo kitos dainos.
+Perjunkite į TV naršyklės grotuvą
+Atidarykite šį adresą televizoriaus žiniatinklio naršyklėje:
+Taip pat dabar paleiskite jį karaokės aparato naršyklėje? (Vietinis grotuvo langas bus uždarytas bet kuriuo atveju.)
+Taip
+Nr
+Atšaukti
+Iš naujo nustatyti į 0
+AUTO
+WEB (TV naršyklė)
+Kokybė
+Šviesa
+Rodyti visas dainas

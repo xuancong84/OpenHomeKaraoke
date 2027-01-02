@@ -27,8 +27,8 @@ Kļūda: netika norādīti faila nosaukuma parametri!
 Nezināms
 Skriešana
 Apstājās
- (tikai centrālais procesors)
- (GPU iespējots)
+(tikai centrālais procesors)
+(GPU iespējots)
 Notiek youtube-dl atjaunināšana! Vajadzētu kādu minūti vai divas...
 Jums nav atļaujas atjaunināt youtube-dl
 Jums nav atļaujas izslēgt
@@ -53,11 +53,11 @@ Nospiediet ESC, lai aizvērtu OpenHomeKaraoke
 Konstatēts RaspiWifiConfig iestatīšanas režīms!
 Savienojiet citu ierīci/viedtālruni ar Wifi AP: '%s'
 Pēc tam norādiet pārlūkprogrammu uz: '%s://%s%s' un izpildiet norādījumus.
-Nākošais:
+Tālāk:
 Pievienoja:
 Tagad spēlē:
 Administrēšanas režīms ir piešķirts!
-Palielinot audio aizkavi, jums būs vairāk laika, lai lasītu dziesmu tekstus pirms nākamā teikuma izdziedāšanas.
+Palielināta audio aizkave dos jums vairāk laika, lai lasītu dziesmu tekstus pirms nākamā teikuma izdziedāšanas.
 Subtitru aizkaves samazināšana dos jums vairāk laika, lai lasītu dziesmu tekstus pirms nākamā teikuma izdziedāšanas.
 Pustonis ir pazīstams arī kā pussolis. Tas ir mazākais klasiskajā Rietumu mūzikā izmantotais intervāls, kas vienāds ar oktāvas divpadsmito daļu vai pustoni.
 Ir iespējots DNN balss sadalītājs. OpenHomeKaraoke izmanto PyTorch (no Facebook), lai palaistu dziļu neironu tīklu, lai sadalītu instrumentālo un vokālo skaņu katrā ierakstā, radot stereo skaņu.
@@ -79,17 +79,17 @@ Subtitru aizkave (s)
 Restartēt dziesmu
 Atskaņot/Pauzēt
 Izlaist pašreizējo dziesmu
-Skaļums uz leju
+Skaļuma samazināšana
 Iestatīt skaļumu
-Skaļāk
+Skaļuma palielināšana
 Samaziniet subtitru aizkavi
 Iestatiet subtitru aizkavi
 Palieliniet subtitru aizkavi
 Samaziniet audio aizkavi
 Iestatiet audio aizkavi
 Palieliniet audio aizkavi
- pustoņi
-Lūdzu, ievadiet savu vārdu. Tas tiks parādīts blakus dziesmām, kuras ievietojat rindā no šīs ierīces.
+pustoņi
+Lūdzu, ievadiet savu vārdu. Tas tiks rādīts blakus dziesmām, kuras ievietojat rindā no šīs ierīces.
 Rindai pievienota dziesma:
 Dziesma jau rindā:
 Kārtot pēc datuma
@@ -107,7 +107,7 @@ Pārvietojieties uz leju rindā
 Vai tiešām vēlaties dzēst no rindas
 Vai tiešām vēlaties notīrīt VISU rindu?
 Pievienojiet 3 nejaušas dziesmas
-Iztīrīt visu
+Notīrīt visu
 Rinda ir tukša
 Rinda
 Dzēst
@@ -126,7 +126,7 @@ Pievienot rindai pēc lejupielādes
 Iekļaut subtitrus
 Lejupielādēt
 Notiek YouTube meklēšana
-Meklēšanas rezultāti
+Meklēšanas rezultāti vaicājumam
 Noklikšķiniet uz nolaižamās izvēlnes, lai parādītu vairāk rezultātu
 Saite:
 Pieejamās dziesmas
@@ -167,7 +167,7 @@ Atjauninājumi
 Ja lejupielāde vai meklēšana pārstāja darboties, youtube-dl atjaunināšana, iespējams, to novērsīs. Pašreizējā instalētā versija ir:
 Atjaunināt youtube-dl
 Ja jums nav atbilstošu faila atļauju, šī atjaunināšanas saite var nedarboties. Pārbaudiet, vai OpenHomeKaraoke žurnālā nav kļūdu.
-Izslēgt
+Izslēgšana
 Nevelciet tikai aiz kontaktdakšas! Vienmēr pareizi izslēdziet serveri, lai izvairītos no datu sabojāšanas.
 Aizveriet OpenHomeKaraoke
 Restartējiet sistēmu
@@ -177,11 +177,11 @@ Paplašiniet Raspberry Pi failu sistēmu
 Ja tikko instalējāt iepriekš izveidoto OpenHomeKaraoke pi attēlu un jūsu SD karte ir lielāka par 4 GB, iespējams, vēlēsities paplašināt failu sistēmu, lai izmantotu atlikušo vietu. Jums tas jādara tikai vienu reizi. Tādējādi sistēma tiks restartēta.
 Atspējot administratora režīmu
 Iespējot administratora režīmu
-izlogoties
-Pieslēgties
+iziet
+piesakieties
 Sistēmas informācija
-Mājas
-Mainīt VALODU
+Sākums
+Mainīt valodu
 Lūdzu, izvēlieties valodu
 Sistēmas valoda
 Pašreizējā sistēmas valoda:
@@ -197,14 +197,14 @@ Dziesmu bibliotēkas lejupielādes ceļš
 Kopējais dziesmu skaits
 Rādīt/slēpt subtitrus
 Mainīt ātrumu
-Varat dziedāt dziesmu ātrāk vai lēnāk, mainot atskaņošanas ātrumu uz 0,8x līdz 1,2x, izmantojot ātruma kursorjoslu; lai iegūtu citu atskaņošanas ātrumu, noklikšķiniet uz ātruma vērtības, lai to mainītu.
+Varat dziedāt dziesmu ātrāk vai lēnāk, mainot atskaņošanas ātrumu no 0,8x līdz 1,2x, izmantojot ātruma kursorjoslu; lai iegūtu citu atskaņošanas ātrumu, noklikšķiniet uz ātruma vērtības, lai to mainītu.
 Noklikšķiniet, lai atiestatītu atskaņošanas ātrumu uz 1x
 Noklikšķiniet, lai iestatītu atskaņošanas ātrumu
 Noklikšķiniet, lai atiestatītu taustiņu/soli
 Atiestatīšanas atslēga
 Atiestatīt ātrumu
-Augstas kvalitātes
-Kad lejupielāde ir pabeigta, pievienojiet dziesmu dziedāšanas rindai
+Augsta kvalitāte
+Pēc lejupielādes pabeigšanas pievienojiet dziesmu dziedāšanas rindai
 Lejupielādējiet subtitrus (tikai iegultos) visās valodās, ja iespējams
 Augstas kvalitātes video lejupielāde var aizņemt ļoti ilgu laiku
 Saglabājiet Play iestatījumus
@@ -222,10 +222,32 @@ Apgrieziet dziesmu:
 Pielāgojiet dziesmas skaļumu:
 Sākuma laiks:
 Beigu laiks:
-Sākotnējais skaļums (dB):
+Sākotnējais skaļums (dBFS):
 Nevar atrast nevienu dziesmu, kas atbilst "%s".
 Pievienots "%s" rindā.
 Lūdzu, izvēlieties dziesmu(-as), ko pievienot:
 ATCELT
 Aizvērt
 Pievienot
+Video ilgums:
+Meklējiet dziesmu, izrunājot tās nosaukumu
+Jūs izmantojat pārlūkprogrammu Chrome, kas atbalsta karodziņu traktēt-insecure-origin-as-secure. Vai vēlaties tai pievienot pašreizējo URL?
+Lūdzu, kopējiet starpliktuvē "chrome://flags/#unsafely-treat-insecure-origin-as-secure" un ielīmējiet to jaunā cilnē.
+Lai HTTP vietnē atļautu piekļuvi mikrofonam, pārlūkprogrammā Firefox ir jāmaina drošības iestatījums. Vai vēlaties turpināt?
+Lūdzu, atveriet "about:config" jaunā cilnē un iestatiet "media.getusermedia.insecure.enabled" un "media.devices.insecure.enabled".
+Pārlūks KTV atskaņotājs
+AUTO izmanto mpv, kad tas ir instalēts (pitch-shift/audio celiņa maiņa bez atskaņotāja restartēšanas), pretējā gadījumā VLC. WEB aizver GUI KTV atskaņotāju un mitina to tīmekļa lapā. Stājas spēkā no nākamās dziesmas.
+TV pārlūkprogrammas audio
+Kvalitāte atkodē ierakstus televizora pārlūkprogrammā un sajauc vokālos/nevokālos ierakstus (nepieciešams vairāk atmiņas un CPU). Light atskaņo pa vienam ierakstam (vājiem televizoriem). Stājas spēkā no nākamās dziesmas.
+Pārslēdzieties uz TV pārlūkprogrammas atskaņotāju
+Televizora tīmekļa pārlūkprogrammā atveriet šo adresi:
+Tagad arī palaist to karaoke iekārtas pārlūkprogrammā? (Vietējais atskaņotāja logs tiks aizvērts jebkurā gadījumā.)
+Jā
+Nē
+Atcelt
+Atiestatīt uz 0
+AUTO
+WEB (TV pārlūkprogramma)
+Kvalitāte
+Gaisma
+Rādīt visas dziesmas

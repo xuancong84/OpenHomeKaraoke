@@ -1,4 +1,4 @@
-Italiano
+italiano
 Password amministratore errata!
 Disconnesso dalla modalità amministratore!
 Aggiunte %s tracce casuali
@@ -25,10 +25,10 @@ Errore durante la ridenominazione del file: da '%s' a '%s'. Il nome file esiste 
 File rinominato: da '%s' a '%s'
 Errore: non è stato specificato alcun parametro per il nome del file!
 Sconosciuto
-Corsa
+Correre
 Fermato
- (Solo CPU)
- (GPU abilitata)
+(Solo CPU)
+(GPU abilitata)
 Aggiornamento di youtube-dl! Dovrebbero volerci un minuto o due...
 Non hai l'autorizzazione per aggiornare youtube-dl
 Non hai il permesso di spegnere
@@ -53,7 +53,7 @@ Premi ESC per uscire da OpenHomeKaraoke
 Rilevata modalità di configurazione RaspiWifiConfig!
 Connetti un altro dispositivo/smartphone all'AP Wifi: '%s'
 Quindi puntare il browser su: '%s://%s%s' e seguire le istruzioni.
-Avanti il ​​prossimo:
+Prossimo:
 Aggiunto da:
 Ora in riproduzione:
 Modalità amministratore concessa!
@@ -72,14 +72,14 @@ Questa canzone non è stata aggiunta da te. Sei sicuro di voler riavviare questa
 Questa canzone non è stata aggiunta da te. Sei sicuro di voler saltare questa traccia?
 Controllo del giocatore
 Ora in riproduzione
-Prossima canzone
-Cercare di:
+Canzone successiva
+Cerca a:
 Ritardo audio (sec)
 Ritardo sottotitoli (sec)
 Riavvia la canzone
-Play pausa
+Riproduci/Pausa
 Salta il brano corrente
-Volume basso
+Volume giù
 Imposta il volume
 Aumenta il volume
 Diminuisci il ritardo dei sottotitoli
@@ -88,14 +88,14 @@ Aumenta il ritardo dei sottotitoli
 Diminuisci il ritardo audio
 Imposta il ritardo audio
 Aumenta il ritardo audio
- semitoni
+semitoni
 Per favore inserisci il tuo nome. Questo verrà visualizzato accanto ai brani che metti in coda da questo dispositivo.
 Canzone aggiunta alla coda:
 Canzone già in coda:
-Ordinare per data
+Ordina per data
 Ordina per ordine alfabetico
 Aggiungi '%s' alla coda
-Navigare
+Sfoglia
 Ordinati per "Data"
 Ordinati per 'alfabetico'
 canzoni
@@ -110,27 +110,27 @@ Aggiungi 3 brani casuali
 Cancella tutto
 La coda è vuota
 Coda
-Eliminare
+Elimina
 Canzoni disponibili nella libreria locale
 Aggiunto brano alla coda:
 La canzone è già in coda:
 Cerca/Aggiungi nuovo
-Ricerca
+Cerca
 Coda
 Cerca solo partite di karaoke
-Avanzate
+Avanzato
 Digita un brano (titolo/artista) per cercare i brani disponibili e fai clic su "Coda" per aggiungerlo alla coda.
 Se il brano non viene visualizzato nel menu a discesa "Brani disponibili", fai clic su "Cerca" per trovarlo su Youtube.
 URL di YouTube per il download diretto:
 Aggiungi alla coda dopo il download
 Includi i sottotitoli
-Scaricamento
+Scarica
 Stai cercando su YouTube
-cerca risultati per
+Risultati della ricerca per
 Fai clic sul menu a discesa per mostrare più risultati
 Collegamento:
 Canzoni disponibili
-Vuoi modificare il nome visualizzato della persona che utilizza questo dispositivo? Questo apparirà accanto ai brani in coda. Attuale:
+Vuoi modificare il nome visualizzato della persona che utilizza questo dispositivo? Questo apparirà accanto ai brani in coda. Corrente:
 Utente attuale
 Impostazioni
 OpenHomeKaraoke
@@ -139,10 +139,10 @@ Sei sicuro di voler chiudere?
 Sei sicuro di voler riavviare?
 Sei sicuro di voler aggiornare Youtube-dl adesso? I download correnti e in sospeso potrebbero non riuscire.
 Sei sicuro di voler espandere il filesystem? Questo riavvierà il tuo Raspberry Pi.
-Informazione
+Informazioni
 Comodo codice QR URL da condividere con un amico:
 sistema operativo
-Uso del disco
+Utilizzo del disco
 Memoria
 Cattura schermo
 Splitter vocale
@@ -155,7 +155,7 @@ Utilizza DNN
 L'audio standard di MTV ha i due canali stereo (L e R) codificati in modo tale che: L-R è la traccia dello strumento, L+R è la traccia vocale. Quindi, semplicemente sottraendo o sommando i due canali stereo, possiamo ottenere la traccia strumentale e quella vocale in suono mono. Lo splitter vocale integrato basato su DNN (rete neurale profonda) di OpenHomeKaraoke utilizza l'algoritmo AI per dividere il suono strumentale e vocale in ciascuna traccia stereo in modo indipendente risultando in tracce strumentali e vocali stereo.
 Arresta lo spaccalegna
 Riavvia lo splitter
-Lo splitter vocale (che supporta sia la sottrazione basata su DNN che quella stereo) viene eseguito come processo separato in background, generando file audio strumentali/vocali per ogni canzone.
+Lo splitter vocale (che supporta sia la sottrazione basata su DNN che quella stereo) viene eseguito come processo separato in background, generando file audio strumentale/vocale per ogni canzone.
 Risincronizzare audio e video:
 Interrompere lo streaming
 Riavvia lo streamer
@@ -167,10 +167,10 @@ Aggiornamenti
 Se i download o le ricerche smettono di funzionare, l'aggiornamento di youtube-dl probabilmente risolverà il problema. La versione attualmente installata è:
 Aggiorna youtube-dl
 Questo collegamento di aggiornamento sopra potrebbe non riuscire se non disponi delle autorizzazioni file adeguate. Controlla la presenza di errori nel registro di OpenHomeKaraoke.
-Fermare
+Spegnimento
 Non staccare semplicemente la spina! Spegni sempre il server correttamente per evitare il danneggiamento dei dati.
 Esci da OpenHomeKaraoke
-Riavvio del sistema
+Riavvia il sistema
 Sistema di arresto
 Altro
 Espandi il file system Raspberry Pi
@@ -178,16 +178,16 @@ Se hai appena installato l'immagine OpenHomeKaraoke pi precostruita e la tua sch
 Disabilita la modalità amministratore
 Abilita la modalità amministratore
 disconnettersi
-login
+accedi
 Informazioni sul sistema
 Casa
 Cambia lingua
-Per favore scegli la lingua
+Scegli la lingua
 Lingua del sistema
 Lingua del sistema attuale:
 Ciò cambia la lingua del sistema backend OpenHomeKaraoke che viene visualizzata sullo schermo TV; inoltre, ciascun utente che si connette può anche modificare la rispettiva lingua dell'interfaccia utente Web utilizzando il pulsante del globo nel menu in alto a destra.
 Download completato con successo!
-Scaricamento fallito!
+Download non riuscito!
 Canzone aggiunta alla coda!
 Impossibile mettere in coda la canzone!
 Informazioni e impostazioni di sistema
@@ -221,11 +221,33 @@ Errore nei parametri della richiesta!
 Taglia la canzone:
 Regola il volume del brano:
 Ora di inizio:
-Tempo scaduto:
-Volume originale (dB):
+Ora di fine:
+Volume originale (dBFS):
 Impossibile trovare alcun brano corrispondente a "%s".
 Aggiunto "%s" in coda.
 Scegli il/i brano/i da aggiungere:
-DISFARE
-Vicino
-Aggiungere
+ANNULLA
+Chiudi
+Aggiungi
+Durata del video:
+Cerca una canzone pronunciandone il titolo
+Stai utilizzando il browser Chrome che supporta il flag "tratta l'origine non sicura come sicura", vuoi aggiungervi l'URL corrente?
+Copia "chrome://flags/#unsafely-treat-insecure-origin-as-secure" negli appunti e incollalo in una nuova scheda.
+È necessario modificare le impostazioni di sicurezza nel browser Firefox per consentire l'accesso al microfono nel sito Web HTTP, procedere?
+Apri "about:config" in una nuova scheda e imposta "media.getusermedia.insecure.enabled" e "media.devices.insecure.enabled".
+Lettore KTV browser
+AUTO utilizza mpv quando installato (cambiamento di tono/traccia audio senza riavviare il lettore), altrimenti VLC. WEB chiude il lettore KTV della GUI e lo ospita su una pagina web. Ha effetto dal brano successivo.
+Audio del browser TV
+La qualità decodifica le tracce nel browser della TV e unisce tracce vocali/non vocali (richiede più memoria e CPU). Light riproduce una traccia alla volta (per televisori deboli). Ha effetto dal brano successivo.
+Passa al lettore del browser TV
+Apri questo indirizzo nel browser web della TV:
+Lanciarlo adesso anche in un browser sul karaoke? (La finestra del lettore locale verrà chiusa in ogni caso.)
+Sì
+No
+Annulla
+Reimposta su 0
+AUTOMATICO
+WEB (browser TV)
+Qualità
+Luce
+Mostra tutte le canzoni

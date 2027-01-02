@@ -24,11 +24,11 @@ Chỉnh sửa tập tin bài hát
 Lỗi khi đổi tên tập tin: '%s' thành '%s'. Tên tập tin đã tồn tại.
 Đã đổi tên tập tin: '%s' thành '%s'
 Lỗi: Không có tham số tên tệp nào được chỉ định!
-không xác định
+Không xác định
 Đang chạy
 Đã dừng
- (chỉ CPU)
- (Đã bật GPU)
+(chỉ CPU)
+(Đã bật GPU)
 Đang cập nhật youtube-dl! Sẽ mất một hoặc hai phút...
 Bạn không có quyền cập nhật youtube-dl
 Bạn không có quyền tắt
@@ -63,8 +63,8 @@ Nửa cung còn được gọi là nửa cung. Đó là quãng nhỏ nhất đư
 Bộ chia giọng hát dựa trên DNN được bật. OpenHomeKaraoke sử dụng PyTorch (của Facebook) để chạy một mạng lưới thần kinh sâu nhằm phân chia âm thanh nhạc cụ và giọng hát trong mỗi bản nhạc để tạo ra âm thanh nổi.
 Kiểm soát người chơi
 Âm nhạc
-Trộn
-Tiếng nói
+Hỗn hợp
+Giọng nói
 Thay đổi khóa
 Hiện tại không có nội dung nào đang phát.
 Không có bài hát nào được xếp hàng đợi.
@@ -77,7 +77,7 @@ Tìm kiếm:
 Độ trễ âm thanh (giây)
 Độ trễ phụ đề (giây)
 Khởi động lại bài hát
-Tạm dừng chơi
+Phát/Tạm dừng
 Bỏ qua bài hát hiện tại
 Giảm âm lượng
 Đặt âm lượng
@@ -88,11 +88,11 @@ Tăng độ trễ phụ đề
 Giảm độ trễ âm thanh
 Đặt độ trễ âm thanh
 Tăng độ trễ âm thanh
- nửa cung
-Xin hãy nhập tên của bạn. Điều này sẽ hiển thị bên cạnh các bài hát bạn xếp hàng từ thiết bị này.
+nửa cung
+Vui lòng nhập tên của bạn. Điều này sẽ hiển thị bên cạnh các bài hát bạn xếp hàng từ thiết bị này.
 Bài hát được thêm vào hàng đợi:
 Bài hát đã có trong hàng đợi:
-Lọc theo ngày
+Sắp xếp theo ngày
 Sắp xếp theo bảng chữ cái
 Thêm '%s' vào hàng đợi
 Duyệt qua
@@ -107,18 +107,18 @@ Di chuyển xuống hàng đợi
 Bạn có chắc chắn muốn xóa khỏi hàng đợi
 Bạn có chắc chắn muốn xóa TOÀN BỘ hàng đợi không?
 Thêm 3 bài hát ngẫu nhiên
-Làm sạch tất cả
+Xóa tất cả
 Hàng đợi trống
-Xếp hàng
-Xóa bỏ
+Hàng đợi
+Xóa
 Các bài hát có sẵn trong thư viện địa phương
 Đã thêm bài hát vào hàng đợi:
 Bài hát đã có trong hàng đợi:
 Tìm kiếm/Thêm mới
 Tìm kiếm
-Xếp hàng
+Hàng đợi
 Chỉ tìm trận đấu Karaoke
-Trình độ cao
+Nâng cao
 Nhập bài hát (tiêu đề/nghệ sĩ) để tìm kiếm các bài hát có sẵn và nhấp vào 'Hàng đợi' để thêm bài hát đó vào hàng đợi.
 Nếu bài hát không xuất hiện trong danh sách thả xuống "Bài hát có sẵn", hãy nhấp vào 'Tìm kiếm' để tìm bài hát đó trên Youtube.
 Tải xuống trực tiếp url YouTube:
@@ -126,15 +126,15 @@ Thêm vào hàng đợi sau khi tải xuống
 Bao gồm phụ đề
 Tải xuống
 Đang tìm kiếm trên YouTube
-tìm kiếm kết quả cho
+Kết quả tìm kiếm cho
 Nhấp vào thả xuống để hiển thị nhiều kết quả hơn
 Liên kết:
 Bài hát có sẵn
-Bạn có muốn thay đổi tên hiển thị của người sử dụng thiết bị này không? Điều này sẽ hiển thị bên cạnh các bài hát được xếp hàng đợi. Hiện hành:
+Bạn có muốn thay đổi tên hiển thị của người sử dụng thiết bị này không? Điều này sẽ hiển thị bên cạnh các bài hát được xếp hàng đợi. Hiện tại:
 Người dùng hiện tại
 Cài đặt
 KaraokeMởNhà
-Bạn có chắc bạn muốn thoát khỏi?
+Bạn có chắc chắn muốn bỏ cuộc không?
 Bạn có chắc chắn muốn tắt không?
 Bạn có chắc chắn muốn khởi động lại không?
 Bạn có chắc chắn muốn cập nhật Youtube-dl ngay bây giờ không? Tải xuống hiện tại và đang chờ xử lý có thể không thành công.
@@ -143,7 +143,7 @@ Thông tin
 Mã QR URL tiện dụng để chia sẻ với bạn bè:
 hệ điều hành
 Sử dụng đĩa
-Ký ức
+Bộ nhớ
 Chụp màn hình
 Bộ chia giọng hát
 Phiên bản Youtube-dl (yt-dlp)
@@ -167,10 +167,10 @@ Cập nhật
 Nếu quá trình tải xuống hoặc tìm kiếm ngừng hoạt động thì việc cập nhật youtube-dl có thể sẽ khắc phục được sự cố. Phiên bản cài đặt hiện tại là:
 Cập nhật youtube-dl
 Liên kết cập nhật ở trên có thể không thành công nếu bạn không có quyền truy cập tệp thích hợp. Kiểm tra nhật ký OpenHomeKaraoke để tìm lỗi.
-Tắt
+Tắt máy
 Đừng chỉ rút phích cắm! Luôn tắt máy chủ của bạn đúng cách để tránh hỏng dữ liệu.
 Thoát khỏi OpenHomeKaraoke
-Hệ thống khởi động lại
+Khởi động lại hệ thống
 Hệ thống tắt máy
 Khác
 Mở rộng hệ thống tập tin Raspberry Pi
@@ -201,7 +201,7 @@ Bạn có thể hát bài hát nhanh hơn hoặc chậm hơn bằng cách thay �
 Nhấp để đặt lại tốc độ phát lại thành 1x
 Nhấp để đặt tốc độ phát lại
 Nhấp để đặt lại phím/cao độ
-Thiết lập lại chìa khóa
+Đặt lại khóa
 Đặt lại tốc độ
 Chất lượng cao
 Thêm bài hát vào hàng đợi hát sau khi tải xong
@@ -214,7 +214,7 @@ Hãy nói tên bài hát và nhấn OK!
 Chỉ các trang web HTTPS mới có thể truy cập micrô, bạn có muốn chuyển hướng đến trang web HTTPS không?
 Vui lòng cấp quyền truy cập micrô!
 Chỉnh sửa tên bài hát:
-Cứu
+Lưu
 Xóa bài hát này
 Bạn có chắc chắn muốn xóa bài hát này khỏi thư viện không?
 Yêu cầu lỗi tham số!
@@ -222,10 +222,32 @@ Cắt bài hát:
 Điều chỉnh âm lượng bài hát:
 Thời gian bắt đầu:
 Thời gian kết thúc:
-Âm lượng gốc (dB):
+Âm lượng gốc (dBFS):
 Không thể tìm thấy bất kỳ bài hát nào phù hợp với "%s".
 Đã thêm "%s" vào hàng đợi.
 Vui lòng chọn (các) bài hát để thêm:
 HOÀN TÁC
 Đóng
-Thêm vào
+Thêm
+Thời lượng video:
+Tìm kiếm bài hát bằng cách nói tên bài hát
+Bạn đang sử dụng trình duyệt Chrome hỗ trợ cờ Treat-insecure-origin-as-secure, bạn có muốn thêm URL hiện tại vào đó không?
+Vui lòng sao chép 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' vào bảng nhớ tạm và dán vào tab mới.
+Bạn cần thay đổi cài đặt bảo mật trong trình duyệt Firefox để cho phép truy cập micrô trong trang web HTTP, bạn có muốn tiếp tục không?
+Vui lòng mở 'about:config' trong tab mới và đặt 'media.getusermedia.insecure.enabled' và 'media.devices.insecure.enabled'.
+Trình duyệt KTV
+AUTO sử dụng mpv khi được cài đặt (thay đổi độ cao/bản âm thanh mà không cần khởi động lại trình phát), nếu không thì VLC. WEB đóng trình phát GUI KTV và lưu trữ nó trên một trang web. Có hiệu lực từ bài hát tiếp theo.
+Âm thanh trình duyệt TV
+Chất lượng giải mã các bản nhạc trong trình duyệt TV và trộn các bản nhạc có giọng hát/không có giọng hát (cần nhiều bộ nhớ và CPU hơn). Ánh sáng phát từng bản nhạc một (đối với TV yếu). Có hiệu lực từ bài hát tiếp theo.
+Chuyển sang trình phát trình duyệt TV
+Mở địa chỉ này trong trình duyệt web của TV:
+Cũng khởi chạy nó trong trình duyệt trên máy karaoke bây giờ? (Cửa sổ trình phát cục bộ sẽ bị đóng theo cách nào đó.)
+Có
+Không
+Hủy bỏ
+Đặt lại về 0
+TỰ ĐỘNG
+WEB (trình duyệt TV)
+chất lượng
+Ánh sáng
+Hiển thị tất cả bài hát

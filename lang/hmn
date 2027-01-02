@@ -1,5 +1,5 @@
 Hmoob
-Admin password tsis raug!
+Tus password admin tsis raug!
 ID nkag mus ntawm admin hom!
 Ntxiv %s random lem
 Khiav tawm ntawm cov nkauj!
@@ -27,8 +27,8 @@ yuam kev: Tsis muaj cov ntaub ntawv npe tsis tau teev tseg!
 Tsis paub
 Khiav
 Nres
- (CPU nkaus xwb)
- (GPU enabled)
+(CPU nkaus xwb)
+(GPU enabled)
 Hloov kho youtube-dl! Yuav tsum siv ib feeb lossis ob...
 Koj tsis muaj kev tso cai los hloov youtube-dl
 Koj tsis muaj kev tso cai kaw
@@ -52,13 +52,13 @@ Nias F kom toggle puv npo
 Nias ESC tawm ntawm OpenHomeKaraoke
 RaspiWifiConfig teeb hom kuaj pom!
 Txuas lwm lub cuab yeej/smartphone rau Wifi AP: '%s'
-Tom qab ntawd taw tes nws qhov browser mus rau: '%s://%s%s' thiab ua raws li cov lus qhia.
+Tom qab ntawd taw tes nws qhov browser mus rau: '%s: // %s%s' thiab ua raws li cov lus qhia.
 Tom ntej no:
 Ntxiv los ntawm:
 Tam sim no ua si:
 Admin hom tso cai!
 Kev ncua lub suab yuav muab sij hawm ntxiv rau koj nyeem cov nkauj ua ntej hu nkauj rau kab lus tom ntej.
-Kev txo qis subtitle ncua yuav muab sijhawm rau koj los nyeem cov nkauj ua ntej hu nkauj rau kab lus tom ntej.
+Kev txo qis subtitle ncua yuav muab sijhawm rau koj nyeem cov nkauj ua ntej hu nkauj rau kab lus tom ntej.
 Lub semitone kuj tseem hu ua ib nrab kauj ruam. Nws yog qhov tsawg tshaj plaws siv nyob rau hauv classical Western suab paj nruag, sib npaug rau kaum ob ntawm ib octave los yog ib nrab ib lub suab.
 DNN-based suab splitter tau qhib. OpenHomeKaraoke siv PyTorch (los ntawm Facebook) los khiav qhov sib sib zog nqus neural network los faib cov suab paj nruag thiab suab hauv txhua txoj kev ua rau lub suab nrov.
 Player Control
@@ -88,7 +88,7 @@ Nce Subtitle ncua
 Txo suab qeeb
 Teem Suab ncua
 Ua kom lub suab qeeb
- semitones
+semitones
 Thov sau koj lub npe. Qhov no yuav tshwm sim ntawm ib sab ntawm cov nkauj uas koj tau teev los ntawm lub cuab yeej no.
 Nkauj ntxiv rau lub queue:
 Nkauj twb nyob rau hauv queue:
@@ -137,7 +137,7 @@ OpenHomeKaraoke
 Koj puas paub tseeb tias koj xav tawm?
 Koj puas paub tseeb tias koj xav kaw?
 Koj puas paub tseeb tias koj xav reboot?
-Koj puas paub tseeb tias koj xav hloov kho Youtube-dl tam sim no? Tam sim no thiab tseem tos downloads yuav ua tsis tau.
+Koj puas paub tseeb tias koj xav hloov Youtube-dl tam sim no? Tam sim no thiab tseem tos downloads yuav ua tsis tau.
 Koj puas paub tseeb tias koj xav nthuav cov filesystem? Qhov no yuav reboot koj raspberry pi.
 Cov ntaub ntawv
 Yooj yim URL QR code los qhia rau ib tug phooj ywg:
@@ -152,10 +152,10 @@ Advanced Control Options
 Vocal splitter hom:
 Siv L-R / L + R
 Siv DNN
-Standard MTV suab muaj ob lub tso suab raws (L thiab R) encoded nyob rau hauv xws li ib tug txoj kev uas: L-R yog lub ntsuas khiav, L + R yog lub suab khiav. Yog li, los ntawm kev rho tawm lossis ntxiv ob lub tso suab tso suab, peb tuaj yeem tau txais cov twj paj nruag thiab suab hauv lub suab mono. OpenHomeKaraoke's built-in DNN-raws li (sib sib zog nqus neural network) lub suab splitter siv AI algorithm los faib cov suab paj nruag thiab suab hauv txhua lub suab tso suab ntawm nws tus kheej ua rau cov suab paj nruag thiab suab paj nruag.
+Standard MTV suab muaj ob lub tso suab raws (L thiab R) encoded nyob rau hauv xws li ib tug txoj kev uas: L-R yog lub ntsuas khiav, L + R yog lub suab khiav. Yog li, los ntawm kev rho tawm lossis ntxiv ob lub tso suab tso suab, peb tuaj yeem tau txais cov twj paj nruag thiab suab hauv lub suab mono. OpenHomeKaraoke's built-in DNN-based (sib sib zog nqus neural network) suab splitter siv AI algorithm los faib cov suab paj nruag thiab suab hauv txhua lub suab tso suab ntawm nws tus kheej ua rau lub suab seev suab paj nruag thiab suab paj nruag.
 Nres Splitter
 Pib dua Splitter
-Lub suab splitter (uas txhawb nqa DNN-raws li thiab lub tso suab rho tawm) khiav raws li cov txheej txheem cais hauv keeb kwm yav dhau, tsim cov ntaub ntawv suab paj nruag / suab rau txhua zaj nkauj.
+Lub suab splitter (uas txhawb nqa DNN-raws li thiab lub tso suab rho tawm) khiav raws li cov txheej txheem sib cais hauv keeb kwm yav dhau, tsim cov ntaub ntawv suab paj nruag / suab rau txhua zaj nkauj.
 Re-synchronize suab thiab video:
 Nres Streamer
 Restart Streamer
@@ -192,7 +192,7 @@ Nkauj ntxiv rau cov kab!
 Ua tsis tau tejyam rau queue zaj nkauj!
 System Info & Chaw
 Volume Normalization
-Cov nkauj sib txawv feem ntau muaj qhov sib txawv. Enabling ntim normalization yuav xub khiav <i>ffmpeg</i> los xam lub ntiaj teb ntim ntawm ib zaj nkauj thiab yuav kho cov neeg uas ua ntawv ntim kom txhua zaj nkauj suab nrov sib npaug.
+Cov nkauj sib txawv feem ntau muaj qhov sib txawv. Enabling ntim normalization yuav xub khiav <i>ffmpeg</i> los xam lub ntiaj teb no ntim ntawm ib zaj nkauj thiab yuav kho cov neeg uas ua ntawv ntim kom txhua lub suab nrov sib npaug zos.
 Nkauj Library download path
 Tag nrho cov nkauj
 Qhia/Hide Subtitle
@@ -222,10 +222,32 @@ Trim zaj nkauj:
 Kho lub suab nkauj:
 Pib lub sijhawm:
 Lub sijhawm kawg:
-Original Volume (dB):
+Original Volume (dBFS):
 Nrhiav tsis tau ib zaj nkauj uas phim "%s".
 Ntxiv "%s" rau hauv kab.
 Thov xaiv zaj nkauj ntxiv:
 UNDO
 Kaw
 Ntxiv
+Video duration:
+Nrhiav ib zaj nkauj los ntawm kev hais nws lub npe
+Koj siv Chrome browser uas txhawb kev kho-tsis ruaj ntseg-keeb kwm-raws li kev ruaj ntseg chij, koj puas xav ntxiv qhov URL tam sim no rau hauv nws?
+Thov luam 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' rau hauv daim ntawv teev lus thiab muab tso rau hauv tab tshiab.
+Koj yuav tsum hloov qhov chaw ruaj ntseg hauv Firefox browser kom tso cai rau microphone nkag hauv HTTP lub vev xaib, koj puas xav mus ntxiv?
+Thov qhib 'about:config' nyob rau hauv lub tab tshiab thiab teeb 'media.getusermedia.insecure.enabled' thiab 'media.devices.insecure.enabled'.
+Browser KTV player
+AUTO siv mpv thaum ntsia (pitch-hloov / suab-khiav hloov pauv yam tsis tau pib dua tus neeg uas ua ntawv), txwv tsis pub VLC. WEB kaw GUI KTV player thiab tuav nws ntawm nplooj ntawv web. Yuav siv tau los ntawm zaj nkauj tom ntej.
+TV browser audio
+Zoo txiav txim siab cov lem hauv TV browser thiab sib xyaw cov suab / tsis suab (xav tau ntau lub cim xeeb thiab CPU). Lub teeb ua si ib qho ntawm ib lub sijhawm (rau TV tsis muaj zog). Yuav siv tau los ntawm zaj nkauj tom ntej.
+Hloov mus rau TV browser player
+Qhib qhov chaw nyob no hauv TV lub web browser:
+Tseem tso nws hauv browser ntawm lub tshuab karaoke tam sim no? (Lub qhov rais neeg uas ua ntawv hauv zos yuav raug kaw ob txoj kev.)
+Yog lawm
+Tsis muaj
+Tso tseg
+Rov qab mus rau 0
+AUTO
+WEB (TV browser)
+Zoo
+Teeb
+Qhia txhua zaj nkauj

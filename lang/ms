@@ -27,8 +27,8 @@ Ralat: Tiada parameter nama fail ditentukan!
 Tidak diketahui
 Berlari
 Berhenti
- (CPU sahaja)
- (GPU didayakan)
+(CPU sahaja)
+(GPU didayakan)
 Mengemas kini youtube-dl! Perlu mengambil satu atau dua minit...
 Anda tiada kebenaran untuk mengemas kini youtube-dl
 Anda tidak mempunyai kebenaran untuk menutup
@@ -55,7 +55,7 @@ Sambungkan peranti/telefon pintar lain ke AP Wifi: '%s'
 Kemudian halakan penyemak imbasnya ke: '%s://%s%s' dan ikut arahan.
 Seterusnya:
 Ditambah oleh:
-Bermain sekarang:
+Sekarang bermain:
 Mod pentadbir diberikan!
 Penambahan kelewatan audio akan memberi anda lebih banyak masa untuk membaca lirik sebelum menyanyikan ayat seterusnya.
 Mengurangkan kelewatan sari kata akan memberi anda lebih masa untuk membaca lirik sebelum menyanyikan ayat seterusnya.
@@ -71,7 +71,7 @@ Tiada lagu beratur.
 Lagu ini tidak ditambah oleh anda. Adakah anda pasti mahu memulakan semula lagu ini?
 Lagu ini tidak ditambah oleh anda. Adakah anda pasti mahu melangkau trek ini?
 Kawalan Pemain
-Bermain sekarang
+Kini Dimainkan
 Lagu Seterusnya
 Cari Untuk:
 Kelewatan Audio (saat)
@@ -79,7 +79,7 @@ Kelewatan Sarikata (saat)
 Mulakan semula Lagu
 Main/Jeda
 Langkau Lagu Semasa
-Perlahankan suara
+Kelantangan Kurang
 Tetapkan Kelantangan
 Kelantangan Naik
 Kurangkan Kelewatan Sarikata
@@ -88,7 +88,7 @@ Tingkatkan Kelewatan Sari Kata
 Kurangkan Kelewatan Audio
 Tetapkan Kelewatan Audio
 Tingkatkan Kelewatan Audio
- semitones
+semitones
 Sila masukkan nama anda. Ini akan dipaparkan di sebelah lagu yang anda baris gilir daripada peranti ini.
 Lagu ditambahkan pada baris gilir:
 Lagu sudah dalam baris gilir:
@@ -121,7 +121,7 @@ Cari padanan Karaoke sahaja
 Maju
 Taip lagu (tajuk/artis) untuk mencari lagu yang tersedia dan klik 'Barisan' untuk menambahkannya pada baris gilir.
 Jika lagu itu tidak muncul dalam lungsur turun "Lagu Tersedia", klik 'Cari' untuk mencarinya di Youtube.
-Muat turun terus URL YouTube:
+Muat turun terus url YouTube:
 Tambahkan pada baris gilir selepas muat turun
 Sertakan sari kata
 Muat turun
@@ -135,16 +135,16 @@ Pengguna semasa
 tetapan
 OpenHomeKaraoke
 Adakah anda pasti mahu berhenti?
-Adakah anda pasti mahu menutup?
+Adakah anda pasti mahu tutup?
 Adakah anda pasti mahu but semula?
 Adakah anda pasti mahu mengemas kini Youtube-dl sekarang? Muat turun semasa dan belum selesai mungkin gagal.
 Adakah anda pasti mahu mengembangkan sistem fail? Ini akan but semula raspberry pi anda.
 Maklumat
 Kod QR URL berguna untuk dikongsi dengan rakan:
 OS
-Penggunaan cakera
+Penggunaan Cakera
 Ingatan
-Tangkapan skrin
+Tangkapan Skrin
 Pemisah Vokal
 Versi Youtube-dl (yt-dlp).
 Versi OpenHomeKaraoke
@@ -167,7 +167,7 @@ Kemas kini
 Jika muat turun atau carian berhenti berfungsi, mengemas kini youtube-dl mungkin akan membetulkannya. Versi yang dipasang semasa ialah:
 Kemas kini youtube-dl
 Pautan kemas kini di atas mungkin gagal jika anda tidak mempunyai kebenaran fail yang betul. Semak log OpenHomeKaraoke untuk mencari ralat.
-Menutup
+Tutup
 Jangan hanya tarik palam! Sentiasa matikan pelayan anda dengan betul untuk mengelakkan rasuah data.
 Berhenti OpenHomeKaraoke
 Sistem But semula
@@ -181,7 +181,7 @@ log keluar
 log masuk
 Maklumat Sistem
 Rumah
-Tukar bahasa
+Tukar Bahasa
 Sila pilih bahasa
 Bahasa Sistem
 Bahasa sistem semasa:
@@ -203,7 +203,7 @@ Klik untuk menetapkan kelajuan main balik
 Klik untuk menetapkan semula kunci/padang
 Tetapkan Semula Kunci
 Tetapkan Semula Kelajuan
-Kualiti tinggi
+Kualiti Tinggi
 Tambahkan lagu pada baris gilir nyanyian selepas muat turun selesai
 Muat turun sari kata (hanya dibenamkan) dalam semua bahasa jika tersedia
 Memuat turun video berkualiti tinggi mungkin mengambil masa yang sangat lama
@@ -222,10 +222,32 @@ Potong lagu:
 Laraskan kelantangan lagu:
 Masa mula:
 Masa tamat:
-Kelantangan Asal (dB):
+Kelantangan Asal (dBFS):
 Tidak dapat mencari mana-mana lagu yang sepadan dengan "%s".
 Menambahkan "%s" ke dalam baris gilir.
 Sila pilih lagu untuk ditambahkan:
 BATALKAN
 tutup
 Tambah
+Tempoh video:
+Cari lagu dengan menyebut tajuknya
+Anda menggunakan penyemak imbas Chrome yang menyokong bendera treat-insecure-origin-as-secure, adakah anda mahu menambah URL semasa ke dalamnya?
+Sila salin 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' ke dalam papan keratan dan tampalkannya dalam tab baharu.
+Anda perlu menukar tetapan keselamatan dalam pelayar Firefox untuk membenarkan akses mikrofon dalam tapak web HTTP, adakah anda mahu meneruskan?
+Sila buka 'about:config' dalam tab baharu dan tetapkan 'media.getusermedia.insecure.enabled' dan 'media.devices.insecure.enabled'.
+Pemain KTV pelayar
+AUTO menggunakan mpv apabila dipasang (perubahan pitch-shift/audio-track tanpa memulakan semula pemain), jika tidak, VLC. WEB menutup pemain GUI KTV dan mengehoskannya di halaman web. Berkuatkuasa dari lagu seterusnya.
+Audio pelayar TV
+Kualiti menyahkod trek dalam pelayar TV dan menggabungkan trek vokal/bukan vokal (memerlukan lebih banyak memori dan CPU). Cahaya memainkan satu trek pada satu masa (untuk TV yang lemah). Berkuatkuasa dari lagu seterusnya.
+Tukar kepada pemain penyemak imbas TV
+Buka alamat ini dalam penyemak imbas web TV:
+Juga melancarkannya dalam pelayar pada mesin karaoke sekarang? (Tetingkap pemain tempatan akan ditutup sama ada.)
+ya
+Tidak
+Batal
+Tetapkan semula kepada 0
+AUTO
+WEB (pelayar TV)
+Kualiti
+Cahaya
+Tunjukkan semua lagu

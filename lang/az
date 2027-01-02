@@ -27,8 +27,8 @@ Xəta: Fayl adı parametrləri göstərilməyib!
 Naməlum
 Qaçış
 Dayandı
- (yalnız CPU)
- (GPU aktivdir)
+(yalnız CPU)
+(GPU aktivdir)
 youtube-dl yenilənir! Bir-iki dəqiqə çəkməlidir...
 Sizin youtube-dl-ni yeniləmək icazəniz yoxdur
 Bağlamaq üçün icazəniz yoxdur
@@ -53,14 +53,14 @@ OpenHomeKaraoke-dən çıxmaq üçün ESC düyməsini basın
 RaspiWifiConfig quraşdırma rejimi aşkar edildi!
 Başqa cihazı/smartfonu Wifi AP-yə qoşun: '%s'
 Sonra onun brauzerini göstərin: '%s://%s%s' və təlimatlara əməl edin.
-Növbəti:
+Sonrakı:
 Əlavə etdi:
 İndi oynayır:
 Admin rejimi verilir!
 Audio gecikmənin artırılması sizə növbəti cümləni oxumazdan əvvəl sözləri oxumaq üçün daha çox vaxt verəcək.
 Altyazı gecikməsini azaltmaq sizə növbəti cümləni oxumazdan əvvəl sözləri oxumaq üçün daha çox vaxt verəcək.
 Yarım ton yarım addım kimi də tanınır. Klassik Qərb musiqisində istifadə olunan ən kiçik intervaldır, oktavanın on ikidə biri və ya yarım tona bərabərdir.
-DNN əsaslı vokal ayırıcı aktivləşdirilib. OpenHomeKaraoke PyTorch-dan (Facebook tərəfindən) istifadə edərək, stereo səsə səbəb olan hər bir trekdə instrumental və vokal səsi ayırmaq üçün dərin neyron şəbəkəsini idarə edir.
+DNN əsaslı vokal ayırıcı aktivləşdirilib. OpenHomeKaraoke stereo səsə səbəb olan hər bir trekdə instrumental və vokal səsi ayırmaq üçün dərin neyron şəbəkəsini idarə etmək üçün PyTorch (Facebook tərəfindən) istifadə edir.
 Oyunçu Nəzarəti
 Musiqi
 Qarışıq
@@ -88,7 +88,7 @@ Altyazı gecikməsini artırın
 Audio gecikməni azaldın
 Audio gecikməni təyin edin
 Audio Gecikməni artırın
- yarımtonlar
+yarımtonlar
 Zəhmət olmasa adınızı daxil edin. Bu cihazdan növbəyə qoyduğunuz mahnıların yanında görünəcək.
 Növbəyə əlavə edilən mahnı:
 Mahnı artıq növbədədir:
@@ -107,7 +107,7 @@ Növbədə aşağı hərəkət edin
 Növbədən silmək istədiyinizə əminsiniz
 BÜTÜN növbəni silmək istədiyinizə əminsiniz?
 3 təsadüfi mahnı əlavə edin
-Hamısını sil, hamısını təmizlə
+Hamısını silin
 Növbə boşdur
 Növbə
 Sil
@@ -119,14 +119,14 @@ Axtar
 Növbə
 Yalnız Karaoke uyğunluqlarını axtarın
 Qabaqcıl
-Mövcud mahnıları axtarmaq üçün mahnı (ad/ifaçı) yazın və onu növbəyə əlavə etmək üçün "Növbəyə" klikləyin.
+Mövcud mahnıları axtarmaq üçün mahnını (ad/ifaçı) yazın və onu növbəyə əlavə etmək üçün "Növbəyə" klikləyin.
 Mahnı "Mövcud Mahnılar" açılan siyahısında görünmürsə, onu Youtube-da tapmaq üçün "Axtar" üzərinə klikləyin.
 YouTube url-ni birbaşa yükləyin:
 Yüklədikdən sonra növbəyə əlavə edin
 Subtitrləri daxil edin
 Yüklə
 YouTube üçün axtarış
-Axtarış nəticələri
+üçün axtarış nəticələri
 Daha çox nəticə göstərmək üçün açılan menyuya klikləyin
 Link:
 Mövcud Mahnılar
@@ -152,10 +152,10 @@ Qabaqcıl Nəzarət Seçimləri
 Vokal ayırıcı rejimi:
 L-R/L+R istifadə edin
 DNN istifadə edin
-Standart MTV səsi iki stereo kanala (Sol və Sağ) belə kodlaşdırılmış şəkildə malikdir: L-R alət trekidir, L+R vokal trekidir. Beləliklə, sadəcə olaraq iki stereo kanalı çıxmaqla və ya əlavə etməklə biz mono səsdə instrumental və vokal treki əldə edə bilərik. OpenHomeKaraoke-un daxili DNN əsaslı (dərin neyron şəbəkəsi) vokal splitteri süni intellekt alqoritmindən istifadə edərək hər bir stereo trekdə instrumental və vokal səsi müstəqil şəkildə ayırır, nəticədə stereo instrumental və vokal treklər yaranır.
+Standart MTV səsi iki stereo kanala (Sol və Sağ) belə kodlaşdırılmış şəkildə malikdir: L-R alət trekidir, L+R vokal trekidir. Beləliklə, sadəcə olaraq iki stereo kanalı çıxmaqla və ya əlavə etməklə biz mono səsdə instrumental və vokal treki əldə edə bilərik. OpenHomeKaraoke-un daxili DNN əsaslı (dərin neyron şəbəkəsi) vokal splitteri hər bir stereo trekdə instrumental və vokal səsi müstəqil şəkildə bölmək üçün süni intellekt alqoritmindən istifadə edir, nəticədə stereo instrumental və vokal treklər yaranır.
 Splitter dayandırın
 Splitter-i yenidən başladın
-Vokal ayırıcı (həm DNN əsaslı, həm də stereo çıxarmanı dəstəkləyir) hər mahnı üçün instrumental/vokal audio faylı yaradaraq, fonda ayrıca proses kimi işləyir.
+Vokal ayırıcı (həm DNN əsaslı, həm də stereo çıxma funksiyasını dəstəkləyir) hər bir mahnı üçün instrumental/vokal audio faylı yaradaraq, fonda ayrıca proses kimi işləyir.
 Audio və videonu yenidən sinxronizasiya edin:
 Streameri dayandırın
 Streamer-i yenidən başladın
@@ -167,7 +167,7 @@ Yeniləmələr
 Yükləmələr və ya axtarışlar işləməyibsə, youtube-dl-nin yenilənməsi yəqin ki, bunu düzəldəcək. Cari quraşdırılmış versiya:
 youtube-dl-i yeniləyin
 Əgər müvafiq fayl icazələriniz yoxdursa, yuxarıdakı bu yeniləmə linki uğursuz ola bilər. Səhvlər üçün OpenHomeKaraoke jurnalını yoxlayın.
-Söndür
+Söndürmə
 Sadəcə fişini çəkməyin! Məlumatların korlanmasının qarşısını almaq üçün həmişə serverinizi düzgün şəkildə bağlayın.
 OpenHomeKaraoke-dən çıxın
 Sistemi yenidən başladın
@@ -177,11 +177,11 @@ Raspberry Pi fayl sistemini genişləndirin
 Əgər siz indicə əvvəlcədən qurulmuş OpenHomeKaraoke pi şəklini quraşdırmısınızsa və SD kartınız 4GB-dan böyükdürsə, qalan yerdən istifadə etmək üçün fayl sistemini genişləndirmək istəyə bilərsiniz. Bunu yalnız bir dəfə etməlisiniz. Bu, sistemi yenidən işə salacaq.
 Admin rejimini söndürün
 Admin rejimini aktivləşdirin
-çıxış
-daxil ol
+çıxın
+daxil olun
 Sistem Məlumatı
 Ev
-Dili dəyişdirin
+Dili Dəyişdirin
 Zəhmət olmasa dil seçin
 Sistem dili
 Cari sistem dili:
@@ -208,13 +208,13 @@ Yükləmə tamamlandıqdan sonra mahnını oxuma növbəsinə əlavə edin
 Əgər varsa, bütün dillərdə subtitrləri endirin (yalnız daxil edilmiş).
 Yüksək keyfiyyətli videoların yüklənməsi çox uzun çəkə bilər
 Play Parametrlərini yadda saxlayın
-Hər mahnı üçün ifa parametrlərini yadda saxlayın, bura daxildir: audio gecikməsi, alt yazı gecikməsi və subtitrlərin göstərilib-göstərilməməsi.
+Hər mahnı üçün ifa parametrlərini yadda saxlayın, bura daxildir: audio gecikməsi, altyazı gecikməsi və subtitrlərin göstərilib-göstərilməməsi.
 Mahnının adını danışaraq mahnı əlavə edin
 Zəhmət olmasa mahnının adını söyləyin və OK düyməsini basın!
 Yalnız HTTPS veb-saytlarının mikrofona girişi ola bilər, HTTPS veb-saytına yönləndirmək istəyirsiniz?
 Mikrofona daxil olmaq üçün icazə verin!
 Mahnının adını redaktə edin:
-Yadda saxla
+Saxla
 Bu mahnını silin
 Bu mahnını kitabxanadan silmək istədiyinizə əminsiniz?
 Sorğu parametri xətası!
@@ -222,10 +222,32 @@ Mahnını kəsin:
 Mahnının səsini tənzimləyin:
 Başlama vaxtı:
 Bitmə vaxtı:
-Orijinal Həcmi (dB):
+Orijinal Həcmi (dBFS):
 "%s" ilə uyğun gələn mahnı tapılmadı.
 Növbəyə "%s" əlavə edildi.
 Əlavə etmək üçün mahnı(ları) seçin:
 GERİ ALIN
-Yaxın
+Bağlayın
 əlavə et
+Videonun müddəti:
+Mahnını onun adını söyləyərək axtarın
+Təhlükəsiz mənşəli olaraq təhlükəsiz bayrağı dəstəkləyən Chrome brauzerindən istifadə edirsiniz, ona cari URL əlavə etmək istəyirsiniz?
+Lütfən, 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' faylını mübadilə buferinə kopyalayın və yeni tabda yapışdırın.
+HTTP veb-saytında mikrofona girişə icazə vermək üçün Firefox brauzerində təhlükəsizlik parametrlərini dəyişdirməlisiniz, davam etmək istəyirsiniz?
+Lütfən, 'haqqında:config'i yeni tabda açın və 'media.getusermedia.insecure.enabled' və 'media.devices.insecure.enabled' seçin.
+Brauzer ktv pleyer
+AUTO quraşdırıldıqda mpv-dən istifadə edir (pleyeri yenidən başlatmadan səs-küyün dəyişdirilməsi/audio-track dəyişdirilməsi), əks halda VLC. WEB GUI KTV pleyerini bağlayır və onu internet səhifəsində yerləşdirir. Növbəti mahnıdan qüvvəyə minir.
+Televiziya brauzeri audio
+Keyfiyyət TV brauzerindəki trekləri deşifrə edir və vokal/vokal olmayan trekləri qarışdırır (daha çox yaddaş və CPU tələb olunur). İşıq bir anda bir trek oynayır (zəif televizorlar üçün). Növbəti mahnıdan qüvvəyə minir.
+TV brauzer pleyerinə keçin
+Bu ünvanı TV-nin veb brauzerində açın:
+Onu da indi karaoke maşınındakı brauzerdə işə salın? (Yerli oyunçu pəncərəsi hər iki şəkildə bağlanacaq.)
+Bəli
+yox
+Ləğv et
+0-a sıfırlayın
+AVTO
+WEB (TV brauzeri)
+Keyfiyyət
+İşıq
+Bütün mahnıları göstərin

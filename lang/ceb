@@ -27,8 +27,8 @@ Sayop: Wala'y gipiho nga mga parameter sa filename!
 Wala mailhi
 Nagdagan
 Mihunong
- (CPU lang)
- (GPU gipalihok)
+(CPU lang)
+(GPU gipalihok)
 Pag-update sa youtube-dl! Kinahanglan nga usa o duha ka minuto ...
 Wala kay permiso sa pag-update sa youtube-dl
 Wala kay permiso sa pagsira
@@ -57,9 +57,9 @@ Sunod:
 Gidugang ni:
 Karon nagdula:
 Admin mode gihatag!
-Ang pagdugang sa paglangan sa audio maghatag kanimo ug dugang nga oras sa pagbasa sa mga liriko sa dili pa kantahon ang sunod nga sentence.
+Ang pagdugang sa paglangan sa audio maghatag kanimo ug daghang oras sa pagbasa sa mga liriko sa dili pa kantahon ang sunod nga sentence.
 Ang pagkunhod sa paglangan sa subtitle maghatag kanimo ug daghang oras sa pagbasa sa mga liriko sa dili pa kantahon ang sunod nga sentence.
-Ang semitone nailhan usab nga tunga nga lakang. Kini ang pinakagamay nga agwat nga gigamit sa klasikal nga musika sa Kasadpan, katumbas sa ikanapulo ug duha sa usa ka oktaba o tunga sa tono.
+Ang semitone nailhan usab nga tunga nga lakang. Kini ang pinakagamay nga agwat nga gigamit sa klasikal nga musika sa Kasadpan, katumbas sa ikanapulo ug duha sa usa ka oktaba o tunga sa usa ka tono.
 Ang vocal splitter nga nakabase sa DNN gipalihok. Ang OpenHomeKaraoke naggamit sa PyTorch (sa Facebook) sa pagpadagan sa usa ka lawom nga neural network aron sa pagbahin sa instrumental ug vocal nga tingog sa matag track nga makahatag og stereo sound.
 Pagkontrol sa Manlalaro
 Musika
@@ -68,7 +68,7 @@ Tingog
 Usba ang Yawe
 Walay nagdula karon.
 Walay kanta nga gipila.
-Kini nga kanta wala nimo gidugang. Sigurado ka ba nga gusto nimong i-restart kini nga track?
+Kini nga kanta wala nimo gidugang. Sigurado ka ba nga gusto nimo i-restart kini nga track?
 Kini nga kanta wala nimo gidugang. Sigurado ka ba nga gusto nimong laktawan kini nga track?
 Pagkontrol sa Manlalaro
 Karon Nagdula
@@ -88,7 +88,7 @@ Dugangi ang Paglangan sa Subtitle
 Bawasan ang Paglangan sa Audio
 Itakda ang Paglangan sa Audio
 Dugangi ang Paglangan sa Audio
- semitones
+semitones
 Palihug isulod ang imong ngalan. Kini magpakita sunod sa mga kanta nga imong gipila gikan niini nga device.
 Kanta gidugang sa pila:
 Kanta na sa pila:
@@ -137,7 +137,7 @@ OpenHomeKaraoke
 Sigurado ka nga gusto ka moundang?
 Sigurado ka nga gusto nimong isira?
 Sigurado ka ba nga gusto nimo i-reboot?
-Sigurado ka ba nga gusto nimo i-update ang Youtube-dl karon? Ang kasamtangan ug naghulat nga mga pag-download mahimong mapakyas.
+Sigurado ka ba nga gusto nimong i-update ang Youtube-dl karon? Ang kasamtangan ug naghulat nga mga pag-download mahimong mapakyas.
 Sigurado ka ba nga gusto nimong palapdan ang filesystem? Kini mag-reboot sa imong raspberry pi.
 Impormasyon
 Magamit nga URL QR code aron ipaambit sa usa ka higala:
@@ -152,7 +152,7 @@ Advanced nga Control Options
 Vocal splitter mode:
 Gamita ang L-R/L+R
 Gamit ug DNN
-Ang standard nga MTV audio adunay duha ka stereo channel (L ug R) nga gi-encode sa paagi nga: L-R ang instrument track, L+R ang vocal track. Busa, pinaagi lamang sa pagkubkob o pagdugang sa duha ka stereo channel, makuha nato ang instrumental ug vocal track sa mono sound. Ang OpenHomeKaraoke's built-in DNN-based (deep neural network) vocal splitter naggamit sa AI algorithm sa pagbahin sa instrumental ug vocal sound sa matag stereo track nga independente nga moresulta sa stereo instrumental ug vocal tracks.
+Ang standard nga MTV audio adunay duha ka stereo channel (L ug R) nga gi-encode sa paagi nga: L-R ang instrument track, L+R ang vocal track. Busa, pinaagi lamang sa pagkubkob o pagdugang sa duha ka stereo channel, makuha nato ang instrumental ug vocal track sa mono sound. Ang OpenHomeKaraoke's built-in nga DNN-based (deep neural network) vocal splitter naggamit sa AI algorithm sa pagbahin sa instrumental ug vocal sound sa matag stereo track nga independente nga moresulta sa stereo instrumental ug vocal tracks.
 Hunong ang Splitter
 I-restart ang Splitter
 Ang vocal splitter (nga nagsuporta sa DNN-based ug stereo subtraction) nagdagan isip usa ka separado nga proseso sa background, nga nagpatunghag instrumental/vocal audio file alang sa matag kanta.
@@ -178,7 +178,7 @@ Kung imong gi-install ang pre-built nga OpenHomeKaraoke pi nga imahe ug ang imon
 I-disable ang admin mode
 I-enable ang admin mode
 log out
-sulod
+log in
 Impormasyon sa Sistema
 Balay
 Usba ang Pinulongan
@@ -192,7 +192,7 @@ Kanta gidugang sa pila!
 Napakyas sa pagpila sa kanta!
 Impormasyon sa Sistema ug Mga Setting
 Pag-normalize sa Volume
-Ang lainlaing mga kanta kanunay adunay lainlaing volume. Ang pagpagana sa pag-normalize sa volume modagan una og <i>ffmpeg</i> aron makwenta ang global volume sa usa ka kanta ug awtomatik nga i-adjust ang volume sa player aron ang matag kanta parehas og kusog.
+Ang lainlaing mga kanta kanunay adunay lainlaing volume. Ang pagpagana sa pag-normalize sa volume modagan una og <i>ffmpeg</i> para makwenta ang tibuok kalibutan nga volume sa usa ka kanta ug awtomatik nga i-adjust ang volume sa player aron ang matag kanta parehas og kusog.
 Paagi sa pag-download sa librarya sa kanta
 Total nga gidaghanon sa mga kanta
 Ipakita/Itago ang Subtitle
@@ -217,15 +217,37 @@ I-edit ang Ngalan sa Kanta:
 Tipigi
 I-delete kini nga kanta
 Sigurado ka ba nga gusto nimong papason kini nga kanta gikan sa librarya?
-Pangayo ug parameter error!
+Paghangyo sa sayup nga parameter!
 Guntinga ang kanta:
 I-adjust ang gidaghanon sa kanta:
 Panahon sa pagsugod:
 Panahon sa pagtapos:
-Orihinal nga Tomo (dB):
+Orihinal nga Tomo (dBFS):
 Dili makit-an ang bisan unsang kanta nga katumbas sa "%s".
 Gidugang ang "%s" sa pila.
 Palihug pilia ang (mga) kanta nga idugang:
 UNDO
-Suod nga
+Duol
 Idugang
+Gidugayon sa video:
+Pangita og kanta pinaagi sa pagsulti sa ulohan niini
+Gigamit nimo ang Chrome browser nga nagsuporta sa treat-insecure-origin-as-secure nga bandila, gusto ba nimong idugang ang kasamtangan nga URL niini?
+Palihug kopyaha ang 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' sa clipboard ug idikit kini sa bag-ong tab.
+Kinahanglan nimong usbon ang setting sa seguridad sa browser sa Firefox aron tugutan ang pag-access sa mikropono sa website sa HTTP, gusto ba nimo ipadayon?
+Palihug ablihi ang 'about:config' sa bag-ong tab ug itakda ang 'media.getusermedia.insecure.enabled' ug 'media.devices.insecure.enabled'.
+Browser KTV player
+Gigamit sa AUTO ang mpv kung gi-install (pagbag-o sa pitch-shift / audio-track nga wala i-restart ang player), kung dili ang VLC. Ang WEB nagsira sa GUI KTV player ug nag-host niini sa usa ka webpage. Moepekto gikan sa sunod nga kanta.
+Audio sa browser sa TV
+Ang kalidad nag-decode sa mga track sa TV browser ug nagsagol sa vocal/non-vocal tracks (nagkinahanglan ug dugang memory ug CPU). Ang kahayag nagdula sa usa ka track matag higayon (alang sa huyang nga mga TV). Moepekto gikan sa sunod nga kanta.
+Pagbalhin sa TV browser player
+Ablihi kini nga adres sa web browser sa TV:
+Ilunsad usab kini sa usa ka browser sa karaoke machine karon? (Ang bintana sa lokal nga magdudula sirado sa bisan unsang paagi.)
+Oo
+Dili
+Pagkanselar
+I-reset sa 0
+AUTO
+WEB (TV browser)
+Kalidad
+Kahayag
+Ipakita ang tanang kanta

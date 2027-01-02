@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-import argparse, time, random
+import argparse, time, random, asyncio, inspect
 import os, sys, gzip
 from tqdm import tqdm
 from googletrans import Translator
@@ -14,13 +14,25 @@ def Open(fn, mode='r', **kwargs):
 	return gzip.open(fn, mode, **kwargs) if fn.lower().endswith('.gz') else open(fn, mode, **kwargs)
 
 
+def call(x):
+	# googletrans >= 4 (and 3.4) is async, older versions are sync
+	# one persistent loop: the client of the Translator is bound to the loop it was first used in
+	if not inspect.isawaitable(x):
+		return x
+	if getattr(os, 'loop', None) is None:
+		os.loop = asyncio.new_event_loop()
+	return os.loop.run_until_complete(x)
+
+
 def translate(txt, src, dst):
-	while True:
+	for _ in range(20):
 		try:
-			return os.translator.translate(txt, dest = dst, src = src).text
-		except:
+			return call(os.translator.translate(txt, dest = dst, src = src)).text
+		except Exception as e:
+			print('retry:', repr(e), file=sys.stderr)
 			os.translator = Translator()
 			time.sleep(random.randint(1,5))
+	sys.exit('translation failed: ' + dst)
 
 def main():
 	parser = argparse.ArgumentParser(
@@ -38,7 +50,7 @@ def main():
 	fp_out = Open(args.output, 'w')
 
 	if args.detect:
-		result = os.translator.detect(args.text)
+		result = call(os.translator.detect(args.text))
 		print(result.lang, result.confidence, file=fp_out)
 		return
 
@@ -60,15 +72,13 @@ def main():
 			print(flush=True, file=fp_out)
 		elif len(cur_chunk)+1+len(L) > args.split_threshold:
 			if cur_chunk:
-				result = translate(cur_chunk, args.src, args.dest)
-				print(text, flush=True, file=fp_out)
+				print(translate(cur_chunk, args.src, args.dest), flush=True, file=fp_out)
 			cur_chunk = L
 		else:
 			cur_chunk += ('\n' if cur_chunk else '')+L
 	
 	if cur_chunk:
-		result = translate(cur_chunk, args.src, args.dest)
-		print(text, flush=True, file=fp_out)
+		print(translate(cur_chunk, args.src, args.dest), flush=True, file=fp_out)
 
 
 if __name__ == '__main__':

@@ -27,8 +27,8 @@ Errorea: ez da fitxategi-izen parametrorik zehaztu!
 Ezezaguna
 Korrika
 Gelditu
- (CPU bakarrik)
- (GPU gaituta)
+(CPU bakarrik)
+(GPU gaituta)
 YouTube-dl eguneratzen! Minutu bat edo bi beharko lituzke...
 Ez duzu youtube-dl eguneratzeko baimenik
 Ez duzu ixteko baimenik
@@ -88,7 +88,7 @@ Handitu Azpitituluen Atzerapena
 Murriztu audio-atzerapena
 Ezarri Audio Atzerapena
 Handitu Audio Atzerapena
- tonu erdiak
+tonu erdiak
 Mesedez, idatzi zure izena. Gailu honetatik ilaran jartzen dituzun abestien ondoan agertuko da.
 Abestia ilaran gehitu da:
 Abestia dagoeneko ilaran dago:
@@ -119,8 +119,8 @@ Bilatu
 Ilara
 Bilatu Karaoke-partidak soilik
 Aurreratua
-Idatzi abesti bat (titulua/artista) erabilgarri dauden abestiak bilatzeko eta sakatu 'Ilara' ilaran gehitzeko.
-Abestia "Eskuragarri dauden abestiak" goitibeherako atalean agertzen ez bada, sakatu "Bilatu" Youtuben aurkitzeko.
+Idatzi abesti bat (izenburua/artista) erabilgarri dauden abestiak bilatzeko eta sakatu 'Ilara' ilaran gehitzeko.
+Abestia "Eskuragarri dauden abestiak" goitibeherako atalean agertzen ez bada, egin klik "Bilatu" aukeran Youtuben aurkitzeko.
 Deskarga zuzena YouTube url:
 Gehitu ilaran deskargatu ondoren
 Sartu azpitituluak
@@ -152,10 +152,10 @@ Kontrol-aukera aurreratuak
 Ahots banatzaile modua:
 Erabili L-R/L+R
 Erabili DNN
-MTV audio estandarrak bi kanal estereo (L eta R) ditu honela kodetuta: L-R instrumentuaren pista da, L+R ahotsaren pista da. Horrela, bi kanal estereo kenduz edo gehituz, pista instrumentala eta ahotsa mono soinuan lor ditzakegu. OpenHomeKaraoke-ren DNNn oinarritutako (sare neuronal sakona) ahots-banatzaileak AI algoritmoa erabiltzen du soinu instrumentala eta ahotsa pista estereo bakoitzean modu independentean banatzeko, instrumental eta ahots-pista estereoen ondorioz.
+MTV audio estandarrak bi kanal estereo (L eta R) ditu honela kodetuta: L-R instrumentuaren pista da, L+R ahotsaren pista da. Horrela, bi kanal estereo kenduz edo gehituz, pista instrumentala eta ahotsa mono soinuan lor ditzakegu. OpenHomeKaraoke-ren DNNn oinarritutako (sare neuronal sakona) ahots-zatitzaileak AI algoritmoa erabiltzen du soinu instrumentala eta ahotsa pista estereo bakoitzean modu independentean banatzeko, instrumental eta ahots-pista estereoen ondorioz.
 Gelditu Splitter
 Berrabiarazi Splitter
-Ahots zatitzailea (DNNn oinarritutako kenketa estereoa onartzen duena) prozesu bereizi gisa exekutatzen da atzeko planoan, abesti bakoitzaren audio instrumental/ahots fitxategia sortuz.
+Ahots zatitzailea (DNNn oinarritutako kenketa estereoa eta kenketa onartzen duena) prozesu bereizi gisa exekutatzen da atzeko planoan, abesti bakoitzeko audio-fitxategi instrumental/ahotsa sortuz.
 Berriro sinkronizatu audioa eta bideoa:
 Gelditu Streamer
 Berrabiarazi Streamer
@@ -177,7 +177,7 @@ Zabaldu Raspberry Pi fitxategi-sistema
 Aurrez eraikitako OpenHomeKaraoke pi irudia instalatu berri baduzu eta zure SD txartela 4GB baino handiagoa bada, baliteke fitxategi-sistema zabaldu nahi izatea geratzen den espazioa erabiltzeko. Hau behin bakarrik egin behar duzu. Honek sistema berrabiaraziko du.
 Desgaitu administratzaile modua
 Gaitu administratzaile modua
-Saioa amaitu
+saioa amaitu
 saioa hasi
 Sistemaren informazioa
 Hasiera
@@ -192,7 +192,7 @@ Abestia ilaran gehitu da!
 Ezin izan da abestia ilaran jarri!
 Sistemaren informazioa eta ezarpenak
 Bolumen Normalizazioa
-Abesti ezberdinek bolumen ezberdina izaten dute. Bolumenaren normalizazioa gaitzen baduzu, lehenik <i>ffmpeg</i> exekutatuko da abesti baten bolumen globala kalkulatzeko eta erreproduzitzailearen bolumena automatikoki doituko da, abesti guztiak berdin ozen izan daitezen.
+Abesti ezberdinek bolumen ezberdina izaten dute. Bolumenaren normalizazioa gaituz gero, lehenik <i>ffmpeg</i> exekutatuko da abesti baten bolumen orokorra kalkulatzeko eta erreproduzitzailearen bolumena automatikoki doituko da, abesti guztiak berdin ozen izan daitezen.
 Abestien liburutegia deskargatzeko bidea
 Abesti kopurua guztira
 Erakutsi/Ezkutatu Azpitituluak
@@ -203,7 +203,7 @@ Egin klik erreprodukzio-abiadura ezartzeko
 Egin klik tekla/tonua berrezartzeko
 Berrezarri tekla
 Berrezarri Abiadura
-Goi mailako
+Kalitate handikoa
 Gehitu abestia kantu-ilarara deskarga amaitu ondoren
 Deskargatu azpitituluak (kapsulatutako soilik) hizkuntza guztietan eskuragarri egonez gero
 Baliteke kalitate handiko bideoak deskargatzeak denbora asko behar izatea
@@ -222,10 +222,32 @@ Moztu abestia:
 Doitu abestiaren bolumena:
 Hasiera ordua:
 Amaiera ordua:
-Jatorrizko bolumena (dB):
-Ezin da "%s" bat datorren abestirik aurkitu.
+Jatorrizko bolumena (dBFS):
+Ezin da aurkitu "%s" bat datorren abestirik.
 "%s" gehitu da ilaran.
 Mesedez, aukeratu gehitu nahi dituzun abestiak:
 DESegin
 Itxi
 Gehitu
+Bideoaren iraupena:
+Bilatu abesti bat izenburua esanda
+Treat-insecure-origin-as-secure bandera onartzen duen Chrome arakatzailea erabiltzen ari zara, uneko URLa gehitu nahi al duzu?
+Kopiatu 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' arbelean eta itsatsi fitxa berri batean.
+Firefox arakatzailean segurtasun ezarpena aldatu behar duzu HTTP webgunean mikrofonorako sarbidea baimentzeko, jarraitu nahi duzu?
+Mesedez, ireki 'about:config' fitxa berri batean eta ezarri 'media.getusermedia.insecure.enabled' eta 'media.devices.insecure.enabled'.
+Arakatzailea KTV erreproduzitzailea
+AUTO-k mpv erabiltzen du instalatuta dagoenean (pitch-shift/audio-pista aldaketa erreproduzitzailea berrabiarazi gabe), bestela VLC. WEB-ek GUI KTV erreproduzitzailea ixten du eta webgune batean ostatatzen du. Hurrengo abestitik hartzen du eragina.
+Telebistako arakatzailearen audioa
+Quality-ek pistak deskodetzen ditu telebista-arakatzailean eta ahotsak eta ez-ahotsak nahasten ditu (memoria eta CPU gehiago behar ditu). Argiak pista bat erreproduzitzen du aldi berean (telebista ahulentzat). Hurrengo abestitik hartzen du eragina.
+Aldatu telebista arakatzailearen erreproduzitzailera
+Ireki helbide hau telebistako web arakatzailean:
+Karaoke makinako arakatzaile batean ere abiarazi? (Lekuko erreproduzitzailearen leihoa itxi egingo da edozein modutan.)
+Bai
+Ez
+Utzi
+Berrezarri 0ra
+AUTO
+WEB (telebista arakatzailea)
+Kalitatea
+Argia
+Erakutsi abesti guztiak

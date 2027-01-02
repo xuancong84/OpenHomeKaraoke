@@ -27,8 +27,8 @@ Erro: Non se especificou ningún parámetro de nome de ficheiro.
 Descoñecido
 Correndo
 Detido
- (só CPU)
- (GPU activada)
+(só CPU)
+(GPU activada)
 Actualizando youtube-dl! Debería levar un ou dous minutos...
 Non tes permiso para actualizar youtube-dl
 Non tes permiso para apagar
@@ -50,7 +50,7 @@ Para seleccionar cancións, escanea QR ou conéctate a
 Para a pantalla de TV, conéctese a
 Preme F para cambiar a pantalla completa
 Preme ESC para saír de OpenHomeKaraoke
-Modo de configuración RaspiWifiConfig detectado!
+Modo de configuración de RaspiWifiConfig detectado!
 Conecta outro dispositivo/teléfono intelixente ao AP Wifi: '%s'
 A continuación, apunte o seu navegador a: '%s://%s%s' e siga as instrucións.
 A continuación:
@@ -68,8 +68,8 @@ Voz
 Cambiar clave
 Non se xoga nada neste momento.
 Non hai ningunha canción en cola.
-Non engadiches esta canción. Estás seguro de que queres reiniciar esta pista?
-Non engadiches esta canción. Estás seguro de que queres omitir esta pista?
+Esta canción non a engadiches ti. Estás seguro de que queres reiniciar esta pista?
+Esta canción non a engadiches ti. Estás seguro de que queres omitir esta pista?
 Control do xogador
 Agora xogando
 Próxima canción
@@ -88,7 +88,7 @@ Aumenta o atraso dos subtítulos
 Diminuír o retardo de audio
 Establecer o retardo de audio
 Aumenta o retardo de audio
- semitonos
+semitonos
 Introduce o teu nome. Isto aparecerá xunto ás cancións que poñas na cola deste dispositivo.
 Canción engadida á cola:
 A canción xa está na cola:
@@ -152,7 +152,7 @@ Opcións de control avanzadas
 Modo divisor vocal:
 Use L-R/L+R
 Use DNN
-O audio estándar de MTV ten as dúas canles estéreo (L e R) codificadas de tal xeito que: L-R é a pista do instrumento, L+R é a pista vocal. Así, simplemente restando ou sumando as dúas canles estéreo, podemos obter a pista instrumental e vocal en son mono. O divisor vocal integrado de OpenHomeKaraoke baseado en DNN (rede neuronal profunda) usa o algoritmo de intelixencia artificial para dividir o son instrumental e vocal en cada pista estéreo de forma independente, o que resulta en pistas instrumentais e vocais estéreo.
+O audio estándar de MTV ten os dous canles estéreo (L e R) codificados de tal xeito que: L-R é a pista do instrumento, L+R é a pista vocal. Así, simplemente restando ou sumando as dúas canles estéreo, podemos obter a pista instrumental e vocal en son mono. O divisor vocal integrado de OpenHomeKaraoke baseado en DNN (rede neuronal profunda) usa o algoritmo de intelixencia artificial para dividir o son instrumental e vocal en cada pista estéreo de forma independente, dando como resultado pistas instrumentais e vocais estéreo.
 Detén Splitter
 Reinicie Splitter
 O divisor vocal (que admite a subtracción baseada en DNN e estéreo) execútase como un proceso separado en segundo plano, xerando ficheiros de audio instrumental/vocal para cada canción.
@@ -172,20 +172,20 @@ Non só tire do enchufe! Apague sempre o servidor correctamente para evitar a co
 Saír de OpenHomeKaraoke
 Reinicie o sistema
 Sistema de apagado
-Outra
+Outros
 Expanda o sistema de ficheiros Raspberry Pi
 Se acabas de instalar a imaxe OpenHomeKaraoke pi preconstruída e a túa tarxeta SD ten máis de 4 GB, quizais queiras expandir o sistema de ficheiros para utilizar o espazo restante. Só tes que facelo unha vez. Isto reiniciará o sistema.
-Desactiva o modo administrador
+Desactivar o modo administrador
 Activa o modo administrador
 pechar sesión
-Iniciar sesión
+iniciar sesión
 Información do sistema
 Casa
 Cambiar Idioma
 Escolla o idioma
 Linguaxe do sistema
 Idioma do sistema actual:
-Isto cambia o idioma do sistema de backend OpenHomeKaraoke que se mostra na pantalla do televisor; ademais, cada usuario que se conecta tamén pode cambiar o seu idioma da IU web no botón globo terráqueo do menú superior dereito.
+Isto cambia o idioma do sistema de backend OpenHomeKaraoke que se mostra na pantalla do televisor; ademais, cada usuario que se conecte tamén pode cambiar o seu respectivo idioma da IU web no botón globo terráqueo do menú superior dereito.
 Descarga completada con éxito!
 Fallou a descarga!
 Canción engadida á cola!
@@ -222,10 +222,32 @@ Recorta a canción:
 Axustar o volume da canción:
 Hora de inicio:
 Hora de finalización:
-Volume orixinal (dB):
+Volume orixinal (dBFS):
 Non se pode atopar ningunha canción que coincida con "%s".
 Engadiuse "%s" á cola.
 Escolle a(s) canción(s) para engadir:
 DESFACER
 Pechar
 Engadir
+Duración do vídeo:
+Busca unha canción dicindo o seu título
+Estás a usar o navegador Chrome que admite a marca treat-insecure-origin-as-secure, queres engadirlle o URL actual?
+Copia "chrome://flags/#unsafely-treat-insecure-origin-as-secure" no portapapeis e pégao nunha nova pestana.
+Debes cambiar a configuración de seguranza no navegador Firefox para permitir o acceso ao micrófono no sitio web HTTP, queres continuar?
+Abre "about:config" nunha nova pestana e establece "media.getusermedia.insecure.enabled" e "media.devices.insecure.enabled".
+Navegador reprodutor KTV
+AUTO usa mpv cando está instalado (cambio de ton/cambio de pista de audio sen reiniciar o reprodutor), se non, VLC. WEB pecha o reprodutor GUI KTV e alóxao nunha páxina web. Fai efecto a partir da seguinte canción.
+Audio do navegador de TV
+A calidade descodifica as pistas no navegador da televisión e mestura pistas vocais e non vocales (necesita máis memoria e CPU). Light reproduce unha pista á vez (para televisores débiles). Fai efecto a partir da seguinte canción.
+Cambia ao reprodutor do navegador de TV
+Abre este enderezo no navegador web do televisor:
+Tamén o lanza nun navegador na máquina de karaoke agora? (A ventá do reprodutor local pecharase de calquera xeito).
+Si
+Non
+Cancelar
+Restablecer a 0
+AUTO
+WEB (navegador de TV)
+Calidade
+Luz
+Mostrar todas as cancións

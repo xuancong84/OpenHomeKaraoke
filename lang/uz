@@ -27,8 +27,8 @@ Xato: fayl nomi parametrlari belgilanmagan!
 Noma'lum
 Yugurish
 To'xtatildi
- (faqat CPU)
- (GPU yoqilgan)
+(faqat CPU)
+(GPU yoqilgan)
 youtube-dl yangilanmoqda! Bir-ikki daqiqa kerak ...
 Sizda youtube-dl-ni yangilash uchun ruxsat yo'q
 Oʻchirishga ruxsatingiz yoʻq
@@ -63,7 +63,7 @@ Yarim ohang yarim qadam sifatida ham tanilgan. Bu klassik Gʻarb musiqasida qoʻ
 DNN-ga asoslangan vokal splitter yoqilgan. OpenHomeKaraoke PyTorch-dan (Facebook tomonidan) chuqur neyron tarmoqni ishga tushirish uchun har bir trekda instrumental va vokal tovushlarni ajratib, stereo tovushni keltirib chiqaradi.
 O'yinchi nazorati
 Musiqa
-Aralashgan
+Aralash
 Ovoz
 Kalitni o'zgartirish
 Hozir hech narsa oʻynamayapti.
@@ -88,7 +88,7 @@ Subtitr kechikishini oshiring
 Ovoz kechikishini kamaytiring
 Ovozni kechiktirishni o'rnating
 Ovoz kechikishini oshiring
- yarim ohanglar
+yarim ohanglar
 Iltimos, ismingizni kiriting. Bu qurilmadan navbatga qoʻygan qoʻshiqlaringiz yonida koʻrsatiladi.
 Navbatga qo'shilgan qo'shiq:
 Qo'shiq allaqachon navbatda:
@@ -100,14 +100,14 @@ Ko‘rib chiqish
 “Alifbo tartibida” saralangan
 qo'shiqlar
 ko'rsatilmoqda <b>{start} - {end}</b> {record_name}, jami <b>{total}</b> {record_name}
-topildi <b>{topildi}</b> {record_name}, koʻrsatilmoqda <b>{start} - {end}</b> {record_name}
+topildi <b>{topildi}</b> {record_name}, koʻrsatilayotgan <b>{start} - {end}</b> {record_name}
 Qo'shiqni tahrirlash
 Navbatda yuqoriga o'ting
 Navbatda pastga tushing
 Haqiqatan ham navbatdan oʻchirib tashlamoqchimisiz
 Toʻliq navbatni tozalamoqchimisiz?
 3 ta tasodifiy qo'shiq qo'shing
-Hammasini tozalamoq
+Hammasini tozalang
 Navbat boʻsh
 Navbat
 Oʻchirish
@@ -115,11 +115,11 @@ Mahalliy kutubxonada mavjud qo'shiqlar
 Navbatga qo'shilgan qo'shiq:
 Qo'shiq allaqachon navbatda:
 Qidirish / Yangisini qo'shish
-Qidirmoq
+Qidiruv
 Navbat
 Faqat karaoke moslamalarini qidiring
 Murakkab
-Mavjud qo'shiqlarni qidirish uchun qo'shiqni (nom/ijodkor) kiriting va uni navbatga qo'shish uchun "Navbat" tugmasini bosing.
+Mavjud qoʻshiqlarni qidirish uchun qoʻshiqni (nom/ijodkor) kiriting va uni navbatga qoʻshish uchun “Navbat” tugmasini bosing.
 Agar qo'shiq "Mavjud qo'shiqlar" ochiladigan ro'yxatida ko'rinmasa, uni Youtube-da topish uchun "Qidirish" tugmasini bosing.
 YouTube url-ni to'g'ridan-to'g'ri yuklab olish:
 Yuklab olingandan keyin navbatga qo'shing
@@ -139,7 +139,7 @@ Haqiqatan ham oʻchirib qoʻymoqchimisiz?
 Haqiqatan ham qayta ishga tushirishni xohlaysizmi?
 Haqiqatan ham Youtube-dl-ni hozir yangilamoqchimisiz? Joriy va kutilayotgan yuklab olishlar muvaffaqiyatsiz bo'lishi mumkin.
 Haqiqatan ham fayl tizimini kengaytirmoqchimisiz? Bu malina pi-ni qayta ishga tushiradi.
-Ma `lumot
+Ma'lumot
 Do'stingiz bilan baham ko'rish uchun qulay URL QR kodi:
 OS
 Diskdan foydalanish
@@ -152,7 +152,7 @@ Kengaytirilgan boshqaruv parametrlari
 Vokal splitter rejimi:
 L-R/L+R dan foydalaning
 DNN dan foydalaning
-Standart MTV audiosi ikkita stereo kanalga ega (L va R) shunday kodlangan: L-R - asbob treki, L+R - vokal trek. Shunday qilib, ikkita stereo kanalni oddiygina ayirish yoki qo'shish orqali biz mono tovushda instrumental va vokal trekni olishimiz mumkin. OpenHomeKaraoke-ning o'rnatilgan DNN-ga asoslangan (chuqur neyron tarmog'i) vokal splitteri AI algoritmidan foydalanib, har bir stereo trekda instrumental va vokal tovushlarni mustaqil ravishda ajratib turadi, natijada stereo instrumental va vokal treklar paydo bo'ladi.
+Standart MTV audiosi ikkita stereo kanalga ega (L va R) shunday kodlangan: L-R - asbob treki, L+R - vokal trek. Shunday qilib, ikkita stereo kanalni oddiygina ayirish yoki qo'shish orqali biz mono tovushda instrumental va vokal trekni olishimiz mumkin. OpenHomeKaraoke-ning o'rnatilgan DNN-ga asoslangan (chuqur neyron tarmog'i) vokal splitteri AI algoritmidan foydalanib, har bir stereo trekda instrumental va vokal tovushni mustaqil ravishda ajratib turadi, natijada stereo instrumental va vokal treklarni yaratadi.
 Splitterni to'xtating
 Splitterni qayta ishga tushiring
 Vokal splitter (ham DNN-ga asoslangan, ham stereo chiqarishni qo'llab-quvvatlaydi) fonda alohida jarayon sifatida ishlaydi va har bir qo'shiq uchun instrumental/vokal audio faylini yaratadi.
@@ -167,25 +167,25 @@ Yangilanishlar
 Agar yuklab olishlar yoki qidiruvlar ishlamay qolsa, youtube-dl-ni yangilash muammoni hal qilishi mumkin. Joriy o'rnatilgan versiya:
 youtube-dl-ni yangilang
 Tegishli fayl ruxsatnomalariga ega boʻlmasangiz, yuqoridagi yangilanish havolasi ishlamay qolishi mumkin. Xatolar uchun OpenHomeKaraoke jurnalini tekshiring.
-O'chirish; yopish
+Oʻchirish
 Shunchaki vilkadan tortmang! Ma'lumotlarning buzilishini oldini olish uchun har doim serveringizni to'g'ri o'chirib qo'ying.
 OpenHomeKaraoke-dan chiqing
 Tizimni qayta ishga tushirish
 O'chirish tizimi
 Boshqa
 Raspberry Pi fayl tizimini kengaytiring
-Agar siz hozirgina oldindan o'rnatilgan OpenHomeKaraoke pi tasvirini o'rnatgan bo'lsangiz va SD-kartangiz 4 Gb dan katta bo'lsa, qolgan joydan foydalanish uchun fayl tizimini kengaytirishni xohlashingiz mumkin. Buni faqat bir marta qilishingiz kerak. Bu tizimni qayta ishga tushiradi.
+Agar siz oldindan o'rnatilgan OpenHomeKaraoke pi tasvirini o'rnatgan bo'lsangiz va SD-kartangiz 4 Gb dan katta bo'lsa, qolgan joydan foydalanish uchun fayl tizimini kengaytirishni xohlashingiz mumkin. Buni faqat bir marta qilishingiz kerak. Bu tizimni qayta ishga tushiradi.
 Administrator rejimini o'chiring
 Administrator rejimini yoqing
-chiqish
-tizimga kirish
+tizimdan chiqish
+tizimga kiring
 Tizim ma'lumotlari
 Uy
 Tilni o'zgartirish
 Iltimos, tilni tanlang
 Tizim tili
 Joriy tizim tili:
-Bu televizor ekranida ko'rsatiladigan OpenHomeKaraoke backend tizimining tilini o'zgartiradi; bundan tashqari, har bir ulanish foydalanuvchisi o'zining yuqori o'ng menyusidagi globe tugmasidagi tegishli Web UI tilini ham o'zgartirishi mumkin.
+Bu televizor ekranida ko'rsatiladigan OpenHomeKaraoke backend tizimining tilini o'zgartiradi; bundan tashqari, har bir ulanish foydalanuvchisi o'zining yuqori o'ng menyusidagi globe tugmasidagi tegishli Web UI tilini o'zgartirishi mumkin.
 Yuklab olish muvaffaqiyatli yakunlandi!
 Yuklab olinmadi!
 Qo'shiq navbatga qo'shildi!
@@ -203,12 +203,12 @@ Ijro tezligini o'rnatish uchun bosing
 Tugmani/pitchni tiklash uchun bosing
 Qayta tiklash kaliti
 Tezlikni tiklash
-Yuqori sifatli
+Yuqori sifat
 Yuklab olish tugagandan so'ng qo'shiqni kuylash navbatiga qo'shing
 Agar mavjud bo'lsa, barcha tillarda subtitrlarni yuklab oling (faqat o'rnatilgan).
 Yuqori sifatli videolarni yuklab olish juda uzoq vaqt talab qilishi mumkin
 Play sozlamalarini saqlang
-Har bir qo'shiq uchun ijro sozlamalarini saqlang, bunga quyidagilar kiradi: audio kechikish, subtitrni kechiktirish va subtitrlarni ko'rsatish.
+Har bir qoʻshiq uchun ijro sozlamalarini saqlang, bunga quyidagilar kiradi: audio kechikish, subtitrni kechiktirish va subtitrlarni koʻrsatish.
 Qo'shiq nomini aytib qo'shiq qo'shing
 Iltimos, qo'shiq nomini ayting va OK tugmasini bosing!
 Faqat HTTPS veb-saytlari mikrofondan foydalanishi mumkin, HTTPS veb-saytiga yo'naltirishni xohlaysizmi?
@@ -222,10 +222,32 @@ Qo'shiqni qisqartiring:
 Qo'shiq tovushini sozlash:
 Boshlanish vaqti:
 Tugash vaqti:
-Asl hajmi (dB):
+Asl ovoz balandligi (dBFS):
 “%s”ga mos keladigan qo‘shiq topilmadi.
 Navbatga “%s” qo‘shildi.
 Iltimos, qo'shiladigan qo'shiq(lar)ni tanlang:
 BERISH
 Yopish
 Qo'shish
+Video davomiyligi:
+Qo'shiqni nomini aytib qidiring
+Siz xavfsiz manba sifatida himoyalangan bayroqni qo'llab-quvvatlaydigan Chrome brauzeridan foydalanyapsiz, unga joriy URL manzilini qo'shmoqchimisiz?
+Iltimos, "chrome://flags/#unsafely-treat-insecure-origin-as-secure" faylini vaqtinchalik xotiraga nusxalab, yangi varaqga joylashtiring.
+HTTP veb-saytida mikrofondan foydalanishga ruxsat berish uchun Firefox brauzerida xavfsizlik sozlamalarini o'zgartirishingiz kerak. Davom etishni xohlaysizmi?
+Iltimos, yangi varaqda “about:config”ni oching va “media.getusermedia.insecure.enabled” va “media.devices.insecure.enabled” ni o‘rnating.
+Brauzer KTV pleer
+AUTO o'rnatilganda mpv dan foydalanadi (pleyerni qayta ishga tushirmasdan pitch-shift/audio-trekni o'zgartirish), aks holda VLC. WEB GUI KTV pleerini yopadi va uni veb-sahifada joylashtiradi. Keyingi qo'shiqdan kuchga kiradi.
+TV brauzer audio
+Sifat televizor brauzeridagi treklarni dekodlaydi va vokal/vokal bo'lmagan treklarni birlashtiradi (ko'proq xotira va protsessor kerak). Nur bir vaqtning o'zida bitta trekni o'ynaydi (zaif televizorlar uchun). Keyingi qo'shiqdan kuchga kiradi.
+Televizor brauzeri pleeriga o'ting
+Televizorning veb-brauzerida ushbu manzilni oching:
+Endi uni karaoke mashinasida brauzerda ishga tushirasizmi? (Mahalliy o'yinchi oynasi har qanday holatda ham yopiladi.)
+Ha
+Yo'q
+Bekor qilish
+0 ga qaytaring
+AVTO
+WEB (TV brauzeri)
+Sifat
+Nur
+Barcha qo'shiqlarni ko'rsatish

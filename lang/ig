@@ -15,7 +15,7 @@ E kpochapụrụ n'ahịrị:
 Njehie ihichapụ na kwụ n'ahịrị:
 Nbudata malitere:
 Mgbe emechara, a ga-agbakwunye ya na kwụ n'ahịrị.
-Mgbe emechara, ọ ga-apụta na listi "egwu dị".
+Mgbe emechara, ọ ga-apụta na listi "abụ dịnụ".
 Njehie: Enweghị ike ihichapụ egwu a n'ihi na ọ nọ n'ahịrị ugbu a:
 Ehichapụ egwu:
 Njehie: Enweghị oke egwu akọwapụtara!
@@ -27,8 +27,8 @@ Njehie: Ọ nweghị paramita aha faịlụ akọwapụtara!
 Amaghi ama
 Na-agba ọsọ
 Akwụsịla
- (CPU naanị)
- (GPU agbanyere)
+(CPU naanị)
+(GPU agbanyere)
 Na-emelite youtube-dl! Kwesịrị iwere otu nkeji ma ọ bụ abụọ ...
 Ịnweghị ikike imelite youtube-dl
 Ịnweghị ikike imechi
@@ -50,7 +50,7 @@ Maka ịhọrọ egwu, nyochaa QR ma ọ bụ jikọọ na
 Maka ngosi TV, jikọọ na
 Pịa F ka ịgbanwee ihuenyo zuru oke
 Pịa ESC ka ị kwụsị OpenHomeKaraoke
-Achọpụtara ọnọdụ ntọlite ​​RaspiWifiConfig!
+Achọpụtara ọnọdụ ntọlite RaspiWifiConfig!
 Jikọọ ngwaọrụ/smartphone ọzọ na Wifi AP: '%s'
 Mgbe ahụ tụọ ihe nchọgharị ya na: '%s://%s%s' wee soro ntuziaka a.
 Na-esote:
@@ -60,7 +60,7 @@ Enyere ọnọdụ nchịkwa!
 Ịbawanye igbu oge nke ọdịyo ga-enyekwu gị oge ịgụ egwu tupu ịdepụta ahịrịokwu na-esote.
 Mbelata obere oge igbu oge ga-enyekwu gị oge ịgụ egwu tupu ịdepụta ahịrịokwu na-esote.
 A na-akpọkwa semitone dị ka ọkara nzọụkwụ. Ọ bụ nkeji kacha nta eji na egwu Western oge gboo, hà nhata nke iri na abụọ nke octave ma ọ bụ ọkara ụda.
-Agbanyere nkewa ụda olu dabere na DNN. OpenHomeKaraoke na-eji PyTorch (nke Facebook) na-agba ọsọ netwọk akwara dị omimi iji kewaa ngwa ngwa na ụda olu na egwu ọ bụla na-eme ka ụda stereo pụta.
+Agbanyere nkewa ụda olu dabere na DNN. OpenHomeKaraoke na-eji PyTorch (nke Facebook) na-agba ọsọ netwọk akwara dị omimi iji kewaa ngwa ngwa na ụda olu na egwu ọ bụla na-enye ụda stereo.
 Njikwa ọkpụkpọ
 Egwu
 Ngwakọta
@@ -88,7 +88,7 @@ Mụbaa igbu oge ndepụta okwu
 Welata oge igbu oge
 Tọọ igbu oge ọdịyo
 Mụbaa igbu oge ọdịyo
- semitones
+semitones
 Biko tinye aha gị. Nke a ga-egosi n'akụkụ egwu ndị ị kwụ n'ahịrị na ngwaọrụ a.
 Abụ agbakwunyere n'ahịrị:
 Abụ abanyelarị n'ahịrị:
@@ -152,23 +152,23 @@ Nhọrọ njikwa dị elu
 Ụdị nkewa olu:
 Jiri L-R/L+R
 Jiri DNS
-Ọdịda MTV ọkọlọtọ nwere ọwa stereo abụọ (L na R) etinyere ya n'ụzọ na: L-R bụ egwu akụrụngwa, L + R bụ egwu olu. Ya mere, site na iwepụ ma ọ bụ ịgbakwunye ọwa abụọ stereo, anyị nwere ike nweta egwu egwu na ụda olu na ụda mono. OpenHomeKaraoke arụnyere n'ime DNN dabere (netwọk akwara miri emi) ụda olu nkewa na-eji AI algọridim kewaa ngwa ngwa na ụda olu na egwu stereo ọ bụla n'onwe ya na-ebute ngwa ngwa stereo na egwu olu.
+Ọdịda MTV ọkọlọtọ nwere ọwa stereo abụọ (L na R) etinyere ya n'ụzọ nke na: L-R bụ egwu akụrụngwa, L + R bụ egwu olu. Ya mere, site na iwepụ ma ọ bụ ịgbakwunye ọwa abụọ stereo, anyị nwere ike nweta egwu egwu na ụda olu na ụda mono. OpenHomeKaraoke arụnyere n'ime DNN dabere (netwọk akwara miri emi) ụda olu nkewa na-eji AI algọridim kewaa ngwa ngwa na ụda olu na egwu stereo ọ bụla n'onwe ya na-ebute ngwa ngwa stereo na egwu olu.
 Kwụsị Splitter
 Malitegharịa Splitter
-Nkewa olu (nke na-akwado ma DNN dabere na mwepu stereo) na-agba ọsọ dị ka usoro dị iche na ndabere, na-ewepụta faịlụ ọdịyo / ụda maka egwu ọ bụla.
+Nkewa olu (nke na-akwado ma DNN dabere na mwepu stereo) na-agba ọsọ dị ka usoro dị iche na ndabere, na-ewepụta faịlụ ọdịyo / ụda olu maka egwu ọ bụla.
 Mekọrịtagharịa ọdịyo na vidiyo:
 Kwụsị Streamer
 Malitegharịa ekwentị Streamer
-Nke a na-emetụta naanị ịkpọ KTV site na ihe nchọgharị weebụ. Ịmalitegharịa ihuenyo-na-na-enuba na-emekọrịta mmekọrịta ọdịyo/video, ọ na-ebelata nkwụsị n'etiti ihe nkesa na ihe nchọgharị.
+Nke a na-emetụta naanị ịkpọ KTV site na ihe nchọgharị weebụ. Ịmalitegharịa ihuenyo-na-enuba na-emekọrịta mmekọrịta ọdịyo/video, ọ na-ebelata nkwụsị n'etiti ihe nkesa na ihe nchọgharị.
 Megharịa ndepụta egwu:
 Nyochaa ndekọ ndekọ egwu
 Naanị ị ga-eme nke a ma ọ bụrụ na iji aka depụta faịlụ na ndekọ nbudata mgbe OpenHomeKaraoke na-agba ọsọ.
 Mmelite
 Ọ bụrụ na nbudata ma ọ bụ ọchụchọ kwụsịrị ịrụ ọrụ, imelite youtube-dl ga-edozi ya. Ụdị arụnyere ugbu a bụ:
 Melite youtube-dl
-Njikọ mmelite a dị n'elu nwere ike daa ma ọ bụrụ na ịnweghị ikikere faịlụ kwesịrị ekwesị. Lelee ndekọ OpenHomeKaraoke maka mperi.
+Njikọ mmelite a dị n'elu nwere ike ịda ma ọ bụrụ na ịnweghị ikikere faịlụ kwesịrị ekwesị. Lelee ndekọ OpenHomeKaraoke maka mperi.
 Mechie
-Akwụsịla plọg naanị! Mechie ihe nkesa gị mgbe niile ka ịzenarị nrụrụ data.
+Akwụsịla plọg naanị! Mechie ihe nkesa gị nke ọma mgbe niile ka ịzenarị nrụrụ data.
 Kwụsị OpenHomeKaraoke
 Malitegharịa ekwentị Sistemu
 Sistemụ nkwụsị
@@ -203,7 +203,7 @@ Pịa ka ịtọọ ọsọ ọkpụkpọ
 Pịa ka ịtọgharịa igodo/pitch
 Tọgharia igodo
 Tọgharịa ọsọ
-Ịdị mma Dị elu
+Ogo dị elu
 Tinye egwu na kwụ n'ahịrị abụ mgbe nbudata agwụchara
 Budata ndepụta okwu (naanị agbakwunyere) n'asụsụ niile ma ọ dị
 Nbudata vidiyo dị elu nwere ike were ogologo oge
@@ -218,14 +218,36 @@ Chekwa
 Hichapụ egwu a
 Ị ji n'aka na ịchọrọ ihichapụ egwu a n'ọba akwụkwọ?
 Rịọ njehie oke!
-Kpebie egwu ahụ:
+Kpachapụta egwu ahụ:
 Hazie olu egwu:
 Oge mmalite:
 Oge ngwụcha:
-Olu izizi (dB):
+Olu izizi (dBFS):
 Enweghị ike ịhụ egwu ọ bụla dabara na "%s".
 Etinyere "%s" n'ahịrị.
 Biko họrọ egwu ịtinye:
 Kwụpụ
 Mechie
 Tinye
+Ogologo oge vidiyo:
+Chọọ egwu site n'ikwu aha ya
+Ị na-eji ihe nchọgharị chrome nke na-akwado ọkọlọtọ ọgwụgwọ-enweghị nchebe-mmalite-dị ka-echekwabara, ị chọrọ itinye URL dị ugbu a n'ime ya?
+Biko detuo 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' n'ime klipbọọdụ wee mado ya na taabụ ọhụrụ.
+Ịkwesịrị ịgbanwe ntọala nchekwa na ihe nchọgharị Firefox iji nye ohere ịnweta igwe okwu na webụsaịtị HTTP, ị chọrọ ịga n'ihu?
+Biko mepee 'about:config' na taabụ ọhụrụ wee tọọ 'media.getusermedia.insecure.enabled' na 'media.devices.insecure.enabled'.
+Ihe ọkpụkpọ KTV ihe nchọgharị
+AUTO na-eji mpv mgbe etinyere ya (mgbanwe ụda-shift / audio-track na-enweghị ịmalitegharị ọkpụkpọ), ma ọ bụghị VLC. WEB na-emechi ihe ọkpụkpọ GUI KTV wee kwado ya na ibe weebụ. Na-arụ ọrụ site na egwu na-esote.
+Ihe nchọgharị ihe onyonyo onyonyo
+Ọdịmma na-ekpebi egwu ndị dị na ihe nchọgharị TV wee gwakọta egwu olu/abụghị ụda (chọrọ ebe nchekwa karịa yana CPU). Ìhè na-akpọ otu egwu n'otu oge (maka TV adịghị ike). Na-arụ ọrụ site na egwu na-esote.
+Banye na ihe ọkpụkpọ ihe nchọgharị TV
+Mepee adreesị a na ihe nchọgharị weebụ nke TV:
+Ma malite ya na ihe nchọgharị na igwe karaoke ugbu a? (A ga-emechi windo ọkpụkpọ mpaghara n'ụzọ ọ bụla.)
+Ee
+Mba
+Kagbuo
+Tọgharịa na 0
+AUTO
+WEB (ihe nchọgharị TV)
+Ogo
+Ìhè
+Gosi egwu niile

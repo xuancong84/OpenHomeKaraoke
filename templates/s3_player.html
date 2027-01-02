@@ -1,0 +1,38 @@
+<div id="web-modal" class="modal">
+  <div class="modal-background"></div>
+  <div class="modal-card">
+    <header class="modal-card-head"><p class="modal-card-title">{{getString1(242)}}</p></header>
+    <section class="modal-card-body">
+      <p>{{getString1(243)}}</p>
+      <p style="margin:10px 0"><a id="web-modal-url" href="{{tv_url}}" target="_blank" style="font-weight:bold; font-size:120%; word-break:break-all">{{tv_url}}</a></p>
+      <p>{{getString1(244)}}</p>
+    </section>
+    <footer class="modal-card-foot">
+      <button class="button is-success" data-web="1">{{getString1(245)}}</button>
+      <button class="button is-info" data-web="0">{{getString1(246)}}</button>
+      <button class="button" data-web="cancel">{{getString1(247)}}</button>
+    </footer>
+  </div>
+</div>
+<script>
+// Video player select: switching to WEB asks whether to also open the TV page in a browser on the karaoke machine.
+(function(){
+  var prev = {{player_pref|tojson}};
+  function apply(mode, launch){
+    $.get("/set_player/" + mode + (launch === undefined ? "" : "?launch=" + launch), function(data){
+      if(data) alert(data);
+      location.reload(true);
+    });
+  }
+  $("#player-pref").off("change.pp").on("change.pp", function(){
+    if(this.value != "web") return apply(this.value);
+    $("#web-modal").addClass("is-active");
+  });
+  $("#web-modal button").off("click.pp").on("click.pp", function(){
+    var a = $(this).data("web");
+    $("#web-modal").removeClass("is-active");
+    if(a == "cancel") $("#player-pref").val(prev);
+    else apply("web", a);
+  });
+})();
+</script>

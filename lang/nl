@@ -27,8 +27,8 @@ Fout: Er zijn geen bestandsnaamparameters opgegeven!
 Onbekend
 Rennen
 Gestopt
- (alleen CPU)
- (GPU ingeschakeld)
+(alleen CPU)
+(GPU ingeschakeld)
 YouTube-dl bijwerken! Het zou een minuut of twee moeten duren...
 Je hebt geen toestemming om youtube-dl te updaten
 U heeft geen toestemming om af te sluiten
@@ -72,14 +72,14 @@ Dit nummer is niet door jou toegevoegd. Weet je zeker dat je dit nummer opnieuw 
 Dit nummer is niet door jou toegevoegd. Weet je zeker dat je dit nummer wilt overslaan?
 Spelercontrole
 Nu aan het spelen
-Volgende liedje
-Zoeken naar:
+Volgend nummer
+Zoek naar:
 Audiovertraging (sec)
 Ondertitelvertraging (sec)
 Start het nummer opnieuw
-Speel pauze
-Huidig ​​nummer overslaan
-Volume verminderen
+Afspelen/pauzeren
+Huidig nummer overslaan
+Volume omlaag
 Volume instellen
 Volume omhoog
 Verlaag ondertitelvertraging
@@ -88,18 +88,18 @@ Verhoog de ondertitelvertraging
 Verlaag de audiovertraging
 Audiovertraging instellen
 Verhoog de audiovertraging
- halve tonen
+halve tonen
 Voer uw naam in. Dit wordt weergegeven naast de nummers die je vanaf dit apparaat in de wachtrij hebt geplaatst.
 Nummer toegevoegd aan de wachtrij:
 Nummer staat al in de wachtrij:
-Sorteren op datum
+Sorteer op datum
 Sorteer op alfabetisch
 Voeg '%s' toe aan de wachtrij
 Blader
 Gesorteerd op 'Datum'
 Gesorteerd op 'Alfabetisch'
 liedjes
-toont <b>{start} - {end}</b> {record_name}, in totaal <b>{total}</b> {record_name}
+weergave van <b>{start} - {end}</b> {record_name}, in totaal <b>{total}</b> {record_name}
 <b>{gevonden}</b> {record_name} gevonden, met <b>{start} - {end}</b> {record_name}
 Nummer bewerken
 Ga omhoog in de wachtrij
@@ -107,7 +107,7 @@ Ga naar beneden in de wachtrij
 Weet u zeker dat u de wachtrij wilt verwijderen?
 Weet u zeker dat u de HELE wachtrij wilt wissen?
 Voeg 3 willekeurige nummers toe
-Wis alles
+Alles wissen
 De wachtrij is leeg
 Wachtrij
 Verwijderen
@@ -115,7 +115,7 @@ Beschikbare nummers in de plaatselijke bibliotheek
 Nummer aan wachtrij toegevoegd:
 Nummer staat al in de wachtrij:
 Zoeken / Nieuw toevoegen
-Zoekopdracht
+Zoeken
 Wachtrij
 Zoek alleen karaoke-wedstrijden
 Geavanceerd
@@ -126,9 +126,9 @@ Na het downloaden aan de wachtrij toevoegen
 Inclusief ondertitels
 Downloaden
 YouTube zoekt
-zoekresultaten voor
+Zoekresultaten voor
 Klik op de vervolgkeuzelijst om meer resultaten weer te geven
-Koppeling:
+Link:
 Beschikbare nummers
 Wilt u de weergavenaam wijzigen van de persoon die dit apparaat gebruikt? Dit verschijnt naast de nummers in de wachtrij. Huidig:
 Huidige gebruiker
@@ -152,7 +152,7 @@ Geavanceerde besturingsopties
 Vocale splittermodus:
 Gebruik L-R/L+R
 Gebruik DNN
-Bij standaard MTV-audio zijn de twee stereokanalen (L en R) zo gecodeerd dat: L-R het instrumentspoor is, L+R het zangspoor is. Door simpelweg de twee stereokanalen af ​​te trekken of toe te voegen, kunnen we het instrumentale en vocale nummer dus in monogeluid krijgen. De ingebouwde, op DNN gebaseerde (diepe neurale netwerk) vocale splitter van OpenHomeKaraoke maakt gebruik van een AI-algoritme om instrumentaal en vocaal geluid in elke stereotrack onafhankelijk te splitsen, wat resulteert in stereo instrumentale en vocale tracks.
+Bij standaard MTV-audio zijn de twee stereokanalen (L en R) zo gecodeerd dat: L-R het instrumentspoor is, L+R het zangspoor is. Door simpelweg de twee stereokanalen af ​​te trekken of toe te voegen, kunnen we het instrumentale en vocale nummer dus in monogeluid krijgen. De ingebouwde, op DNN gebaseerde (diepe neurale netwerk) vocale splitter van OpenHomeKaraoke maakt gebruik van een AI-algoritme om instrumentaal en vocaal geluid in elk stereospoor onafhankelijk te splitsen, wat resulteert in stereo instrumentale en vocale tracks.
 Stop Splitser
 Start Splitter opnieuw
 De vocale splitter (die zowel op DNN gebaseerde als stereo-aftrekking ondersteunt) draait als een afzonderlijk proces op de achtergrond en genereert voor elk nummer een instrumentaal/vocaal audiobestand.
@@ -170,16 +170,16 @@ Deze updatelink hierboven mislukt mogelijk als u niet over de juiste bestandsrec
 Afsluiten
 Trek niet zomaar de stekker uit het stopcontact! Sluit uw server altijd op de juiste manier af om gegevenscorruptie te voorkomen.
 Sluit OpenHomeKaraoke af
-Herstart systeem
+Start het systeem opnieuw op
 Systeem afsluiten
-Ander
+Anders
 Vouw het Raspberry Pi-bestandssysteem uit
 Als u zojuist de vooraf gebouwde OpenHomeKaraoke pi-image hebt geïnstalleerd en uw SD-kaart groter is dan 4 GB, wilt u wellicht het bestandssysteem uitbreiden om de resterende ruimte te benutten. U hoeft dit slechts één keer te doen. Hierdoor wordt het systeem opnieuw opgestart.
 Schakel de beheerdersmodus uit
 Schakel de beheerdersmodus in
 uitloggen
-Log in
-Systeeminformatie
+inloggen
+Systeeminfo
 Thuis
 Taal wijzigen
 Kies een taal
@@ -187,7 +187,7 @@ Systeemtaal
 Huidige systeemtaal:
 Dit verandert de taal van het OpenHomeKaraoke-backend-systeem dat op het tv-scherm wordt weergegeven; bovendien kan elke verbindende gebruiker ook zijn respectievelijke Web UI-taal wijzigen via de wereldbolknop in het menu rechtsboven.
 Downloaden is succesvol voltooid!
-Download mislukt!
+Downloaden mislukt!
 Nummer toegevoegd aan de wachtrij!
 Kan het nummer niet in de wachtrij plaatsen!
 Systeeminfo en instellingen
@@ -201,7 +201,7 @@ Je kunt het nummer sneller of langzamer zingen door de afspeelsnelheid te wijzig
 Klik om de afspeelsnelheid terug te zetten naar 1x
 Klik om de afspeelsnelheid in te stellen
 Klik om de toonsoort/toonhoogte te resetten
-Reset-toets
+Sleutel opnieuw instellen
 Snelheid opnieuw instellen
 Hoge kwaliteit
 Voeg het nummer toe aan de zangwachtrij nadat het downloaden is voltooid
@@ -214,7 +214,7 @@ Spreek de titel van het nummer uit en klik op OK!
 Alleen HTTPS-websites hebben toegang tot de microfoon. Wil je doorverwijzen naar de HTTPS-website?
 Geef toestemming voor toegang tot de microfoon!
 Nummernaam bewerken:
-Redden
+Opslaan
 Verwijder dit nummer
 Weet je zeker dat je dit nummer uit de bibliotheek wilt verwijderen?
 Vraag parameterfout aan!
@@ -222,10 +222,32 @@ Knip het liedje uit:
 Pas het nummervolume aan:
 Begintijd:
 Eindtijd:
-Origineel volume (dB):
+Origineel volume (dBFS):
 Kan geen nummer vinden dat overeenkomt met "%s".
 "%s" toegevoegd aan de wachtrij.
 Kies de nummers die u wilt toevoegen:
 ONGEDAAN
-Dichtbij
+Sluiten
 Toevoegen
+Videoduur:
+Zoek naar een nummer door de titel uit te spreken
+U gebruikt de Chrome-browser die de vlag 'treat-insecure-origin-as-secure' ondersteunt. Wilt u de huidige URL eraan toevoegen?
+Kopieer 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' naar het klembord en plak het in een nieuw tabblad.
+U moet de beveiligingsinstelling in de Firefox-browser wijzigen om microfoontoegang op de HTTP-website toe te staan. Wilt u doorgaan?
+Open 'about:config' in een nieuw tabblad en stel 'media.getusermedia.insecure.enabled' en 'media.devices.insecure.enabled' in.
+Browser KTV-speler
+AUTO gebruikt mpv indien geïnstalleerd (pitch-shift/audio-track verandering zonder de speler opnieuw op te starten), anders VLC. WEB sluit de GUI KTV-speler en host deze op een webpagina. Wordt van kracht vanaf het volgende nummer.
+Audio van tv-browser
+Kwaliteit decodeert de nummers in de tv-browser en combineert vocale/niet-vocale nummers (vereist meer geheugen en CPU). Light speelt één nummer tegelijk af (voor zwakke tv's). Wordt van kracht vanaf het volgende nummer.
+Schakel over naar de tv-browserspeler
+Open dit adres in de webbrowser van de tv:
+Start het nu ook in een browser op de karaoke-machine? (Het lokale spelervenster wordt hoe dan ook gesloten.)
+Ja
+Nee
+Annuleer
+Terugzetten naar 0
+AUTOMATISCH
+WEB (tv-browser)
+Kwaliteit
+Licht
+Toon alle nummers

@@ -19,7 +19,7 @@ Marka la dhammeeyo, waxay ka soo muuqan doontaa liiska "heesaha la heli karo".
 Khalad: Lama tirtiri karo heestan sababtoo ah waxay ku jirtaa safka hadda:
 Heesta waa la tirtiray:
 Khalad: Halbeeg-beegtida heesta lama cayimin!
-Khalad: Ma tafatiri karo heestan sababtoo ah hadda waa la tumay:
+Khalad: Ma tafatirin karo heestan sababtoo ah hadda waa la tumay:
 Tafatirka faylka heesta
 Cilad dib u magacaabista faylka: '%s' ilaa '%s' Magaca faylka ayaa hore u jiray
 Faylka la beddelay: '%s' ilaa '%s'
@@ -27,8 +27,8 @@ Khalad: Ma jiro xuduud magac-fayle oo la cayimay!
 Lama garanayo
 ordaya
 Joogsaday
- (CPU kaliya)
- (GPU waa la furay)
+(CPU kaliya)
+(GPU waa la furay)
 Cusbooneysiinta youtube-dl! Waa inay qaadataa hal ama laba daqiiqo...
 Ma haysatid fasax aad ku cusbooneysiiso youtube-dl
 Ma haysatid fasax aad ku xidhid
@@ -59,8 +59,8 @@ Hadda ciyaaraya:
 Habka maamulka waa la siiyay!
 Kordhinta daahitaanka maqalku waxay ku siin doontaa wakhti dheeraad ah oo aad ku akhrido erayada ka hor intaadan heesin jumlada xigta.
 Hoos u dhigista daahitaanka qoraal-hoosaadku waxay ku siin doontaa wakhti dheeraad ah oo aad ku akhrido erayada ka hor intaadan heesin jumlada xigta.
-Semitone sidoo kale waxaa loo yaqaannaa tallaabo nus ah. Waa inta u dhexaysa ugu yar ee loo isticmaalo muusiga reer galbeedka ee qadiimiga ah, oo la mid ah laba iyo tobnaad ee octave ama codka badhkii.
-Qaybiyaha codka ku salaysan ee DNS waa la dajiyay OpenHomeKaraoke waxay isticmaashaa PyTorch (ee Facebook) si ay u socodsiiso shabakad neerfaha qoto dheer si ay u kala qaybiso dhawaaqa qalabka iyo codka ee waddo kasta oo kor u qaada codka stereo.
+Semitone sidoo kale waxaa loo yaqaannaa tallaabo nus ah. Waa inta ugu yar ee loo isticmaalo muusiga reer galbeedka ee qadiimiga ah, oo la mid ah laba iyo tobnaad ee octave ama codka badhkii.
+Qaybiyaha codka ku salaysan ee DNS waa la dajiyay OpenHomeKaraoke waxay isticmaashaa PyTorch (ee Facebook) si ay u socodsiiso shabakad neerfaha qoto dheer si ay u kala qaybiso codka qalabka iyo codka raad kasta oo kor u qaada codka stereo.
 Xakamaynta Ciyaartoyga
 Muusiga
 Isku dhafan
@@ -88,7 +88,7 @@ Kordhi daahitaanka qoraal-hoosaadka
 Yaree dib u dhigista maqalka
 Deji dib u dhigista maqalka
 Kordhi daahitaanka maqalka
- semitones
+semitones
 Fadlan gali magacaga Tani waxay ka muuqan doontaa agteeda heesaha aad safka uga gashay qalabkan.
 Hees ayaa lagu daray safka:
 Heesta safka hore ugu jirtay:
@@ -119,8 +119,8 @@ Raadi
 Safka
 Raadi Karaoke waa u dhigma kaliya
 Sareeye
-Ku qor hees (ciwaan/fannaan) si aad u baadho heesaha diyaarsan oo guji 'Queue' si aad ugu darto safka.
-Haddii aysan heestu ka soo bixin meesha "Heesaha La heli karo", dhagsii 'Search' si aad uga hesho Youtube-ka.
+Ku qor hees (ciwaanka/fanaanka) si aad u baadho heesaha jira oo guji 'Queue' si aad ugu darto safka
+Haddii aysan heestu ka soo bixin "heesaha la heli karo", dhagsii 'Search' si aad uga hesho Youtube-ka.
 Soo deji toos ah url YouTube:
 Ku darso soo dejinta kadib
 Ku dar qoraal-hoosaadyo
@@ -152,29 +152,29 @@ Doorashooyinka Sare ee Xakamaynta
 Habka qaybiyaha codka:
 Isticmaal L-R/L+R
 Isticmaal DNS
-Maqalka caadiga ah ee MTV waxa uu leeyahay labada kanaal ee isteeriyo (L iyo R) oo loo habeeyey si ay: L-R waa track-ga qalabka, L+R waa raad-raaca codka. Haddaba, innaga oo si fudud u kala jaraya ama ku daraya labada kanaal ee isteeriyo, waxa aynu ku heli karnaa qalab-qalabka iyo codka dhawaaqa mono. OpenHomeKaraoke ee ku dhisan DNN-ku-saleysan (shabakadda neerfaha qoto dheer) qaybiyaha codka wuxuu adeegsadaa AI algorithm si uu u kala qaybiyo dhawaaqa qalabka iyo codka ee raadad kasta oo stereo ah si madax-bannaan taasoo keentay qalab stereo ah iyo raad-raac dhawaaqeed.
+Maqalka caadiga ah ee MTV waxa uu leeyahay labada kanaal ee isteeriyo (L iyo R) oo loo habeeyey si ay: L-R waa track-ga qalabka, L+R waa raad-raaca codka. Haddaba, innaga oo si fudud u kala jaraya ama ku daraya labada kanaal ee isteeriyo, waxa aynu ku heli karnaa qalab-qalabka iyo codka dhawaaqa mono. OpenHomeKaraoke ee ku dhisan DNN-ku salaysan (shabakadda neerfaha qoto dheer) qaybiyaha codka ayaa adeegsada AI algorithm si ay u kala qaybiso dhawaaqa qalabka iyo codka ee raadad kasta oo stereo ah si madax-banaan taasoo keentay qalab stereo ah iyo heeso cod ah.
 Jooji Kala-bax
 Dib u bilow Splitter
-Kala qaybisa codka (ta taageerta labada ku salaysan DNN iyo kala goynta stereo) waxay u shaqeysaa sidii hab gooni ah oo gadaal ka jira, isaga oo soo saaraya galka maqalka qalabka/codka ee hees kasta.
+Kala qaybisa codka (ta taageerta labada ku salaysan DNN iyo kala goynta stereo) waxay u socotaa hab gooni ah oo gadaal ka jira, isaga oo soo saaraya faylalka maqalka qalabka/codka ee hees kasta.
 Dib u habeyn maqal iyo muuqaal:
 Jooji Streamer
 Dib u bilow Streamer
 Tani waxay kaliya saamaynaysaa ku ciyaarista KTV iyada oo loo marayo browserka webka. Dib u bilaabida shaashada-qabsashada-iyo-qulqulka waxay wanaajisaa wada shaqaynta maqalka/muuqaalka, waxay sidoo kale hoos u dhigtaa daahitaanka u dhexeeya server-ka iyo browserka.
 Dib u cusboonaysii liiska heesta:
 Dib u baadh hagaha heesaha
-Waa inaad tan samaysaa oo keliya haddii aad gacanta ku koobisay faylasha hagaha soo dejinta iyadoo OpenHomeKaraoke uu soconayo.
+Waa inaad tan samaysaa oo keliya haddii aad gacanta ku koobiyaysay faylalka hagaha soo dejinta iyadoo OpenHomeKaraoke uu soconayo.
 Cusbooneysii
 Haddii soo dejinta ama raadinta ay joojiyaan shaqada, cusboonaysiinta youtube-dl waxay u badan tahay inay hagaajin doonto. Nooca hadda la rakibay waa:
 Cusbooneysii youtube-dl
 Xidhiidhkan cusboonaysiinta ee sare waxa laga yaabaa inuu guul-darraysto haddii aanad haysan oggolaansho fayl habboon. Ka hubi diiwaanka OpenHomeKaraoke khaladaadka.
-Bakhtii
+Xiritaanka
 Kaliya ha jiidin balka! Had iyo jeer xidh server-kaaga si sax ah si aad uga fogaato musuqmaasuqa xogta.
 Jooji OpenHomeKaraoke
 Nidaamka dib u soo kabashada
 Nidaamka Xiritaanka
 Mid kale
 Kordhi nidaamka faylka Raspberry Pi
-Haddii aad hadda rakibtay sawirka OpenHomeKaraoke pi ee horay loo dhisay kaarka SD-gaaguna uu ka weyn yahay 4GB, waxaa laga yaabaa inaad rabto inaad balaadhiso nidaamka faylka si aad uga faa'iidaysato meesha hadhay. Waxa aad u baahan tahay inaad tan samayso hal mar. Tani waxay dib u bilaabi doontaa nidaamka.
+Haddii aad hadda rakibtay sawirka OpenHomeKaraoke pi ee horay loo dhisay kaarkaaga SD uu ka weyn yahay 4GB, waxaa laga yaabaa inaad rabto inaad balaadhiso nidaamka faylka si aad uga faa'iidaysato booska hadhay. Waxa aad u baahan tahay inaad tan samayso hal mar. Tani waxay dib u bilaabi doontaa nidaamka.
 Dami qaabka maamulka
 Daar habka maamulka
 ka bax
@@ -222,10 +222,32 @@ Ka jar heesta:
 Hagaajin mugga heesta:
 Waqtiga bilowga:
 Waqtiga dhamaadka:
-Mugga asalka ah (dB):
+Mugga asalka ah (dBFS):
 Lama heli karo hees ku habboon "%s".
 Lagu daray "%s" safka
 Fadlan door heesta (yada) aad ku darto:
 UNDO
 Xir
 Ku dar
+Mudada fiidyaha:
+Raadi hees adigoo ku hadlaya cinwaankeeda
+Waxaad isticmaaleysaa biraawsarkaaga Chrome-ka kaas oo taageera dawaynta-aan-ammaan-asalka-asalka-calanka-sugan, ma waxaad rabtaa inaad ku darto URL-ka hadda jira?
+Fadlan koobbi 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' galka kilibka oo ku dheji tab cusub.
+Waxaad u baahan tahay inaad beddesho goobta amniga ee biraawsarkaaga Firefox si aad u oggolaato gelitaanka makarafoonka ee mareegaha HTTP, ma rabtaa inaad sii waddo?
+Fadlan ku fur 'about:config' tab cusub oo deji 'media.getusermedia.insecure.enabled' iyo 'media.devices.insecure.enabled'.
+Ciyaartoyga KTV browser
+AUTO waxay isticmaashaa mpv marka la rakibo (bedelka pitch-shift/ audio-track iyada oo aan dib loo bilaabin ciyaartoyga), haddii kale VLC. WEB waxay xidhaysaa GUI KTV ciyaartoyga waxayna ku marti gelisaa bogga mareegaha. Waxay ka dhaqan galaysaa heesta xigta
+Codka browserka TV
+Tayadu waxay go'aamisaa raadadka biraawsarka TV-ga waxayna isku daraysaa codadka iyo kuwa aan codka ahayn (waxay u baahan tahay xasuus badan iyo CPU). Iftiinku wuxuu ciyaaraa hal waddo markiiba (TV-yada daciifka ah). Waxay ka dhaqan galaysaa heesta xigta
+U beddelo daaweeyaha TV-ga
+Ka fur ciwaankan shabakada internetka ee TV-ga:
+Sido kale ku bilow browserka mashiinka karaoke hadda? (Daaqadda cayaartoyga maxalliga ah si walba waa loo xiri doonaa.)
+Haa
+Maya
+Jooji
+Ku celi 0
+AUTO
+WEB (daaweeyaha TV-ga)
+Tayada
+Iftiin
+Muuji dhammaan heesaha

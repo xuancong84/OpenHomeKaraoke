@@ -27,8 +27,8 @@ Erè: Pa gen paramèt non fichye yo te espesifye!
 Enkoni
 Kouri
 Sispann
- (CPU sèlman)
- (GPU pèmèt)
+(CPU sèlman)
+(GPU pèmèt)
 Mete ajou youtube-dl! Ta dwe pran yon minit oswa de...
 Ou pa gen pèmisyon pou mete ajou youtube-dl
 Ou pa gen pèmisyon pou fèmen
@@ -52,7 +52,7 @@ Peze F pou chanje ekran plen
 Peze ESC pou kite OpenHomeKaraoke
 Mòd konfigirasyon RaspiWifiConfig detekte!
 Konekte yon lòt aparèy/smartphone ak Wifi AP: '%s'
-Lè sa a, montre navigatè li a sou: '%s://%s%s' epi swiv enstriksyon yo.
+Lè sa a, montre navigatè li a: '%s://%s%s' epi swiv enstriksyon yo.
 Pi devan:
 Te ajoute pa:
 Kounye a ap jwe:
@@ -88,7 +88,7 @@ Ogmante Reta Soutit
 Diminye Reta Audio
 Mete Reta Audio
 Ogmante Reta Audio
- semiton
+semiton
 Tanpri antre non w. Sa a pral parèt akote chante ou file nan aparèy sa a.
 Chante te ajoute nan keu la:
 Chante deja nan keu a:
@@ -155,7 +155,7 @@ Sèvi ak DNN
 Odyo MTV estanda gen de chanèl stereo yo (L ak R) kode nan yon fason ke: L-R se tras la enstriman, L + R se tras la vokal. Kidonk, tou senpleman soustraksyon oswa ajoute de chanèl stereo yo, nou ka jwenn tras enstrimantal ak vokal nan son mono. Splitter vokal OpenHomeKaraoke ki baze sou DNN (rezo neral gwo twou san fon) sèvi ak algorithm AI pou divize son enstrimantal ak vokal nan chak track stereo poukont sa ki lakòz track instrumental ak vokal stereo.
 One Stop Splitter
 Rekòmanse Splitter
-Splitter vokal la (ki sipòte tou de DNN ki baze sou ak soustraksyon stereo) kouri kòm yon pwosesis separe nan background nan, jenere dosye enstrimantal / vwa odyo pou chak chante.
+Splitter vokal la (ki sipòte tou de DNN ki baze sou ak stereo soustraksyon) kouri kòm yon pwosesis separe nan background nan, jenere dosye enstrimantal / vwa odyo pou chak chante.
 Re-senkronize odyo ak videyo:
 One Stop Streamer
 Rekòmanse Streamer
@@ -177,8 +177,8 @@ Elaji sistèm fichye Franbwaz Pi
 Si ou jis enstale imaj OpenHomeKaraoke pi pre-bati a epi kat SD ou a pi gwo pase 4GB, ou ka vle elaji sistèm fichye a pou itilize espas ki rete a. Ou sèlman bezwen fè sa yon fwa. Sa a pral rdemare sistèm lan.
 Enfim mòd admin
 Pèmèt mòd admin
-Dekonekte
-ouvri sesyon an
+dekonekte
+konekte
 Enfòmasyon sou sistèm
 Lakay
 Chanje Lang
@@ -192,7 +192,7 @@ Chante te ajoute nan keu la!
 Echwe pou keu chante a!
 Enfòmasyon ak Anviwònman Sistèm
 Nòmalizasyon Volim
-Chante diferan souvan gen volim diferan. Pèmèt nòmalizasyon volim pral premye kouri <i>ffmpeg</i> pou kalkile volim global yon chante epi otomatikman ajiste volim jwè pou chak chante son egalman fò.
+Chante diferan souvan gen volim diferan. Pèmèt nòmalizasyon volim pral premye kouri <i>ffmpeg</i> pou kalkile volim mondyal yon chante epi otomatikman ajiste volim jwè pou chak chante son egalman fò.
 Chemen download bibliyotèk chante
 Kantite total chante
 Montre/Kache Soutit
@@ -203,7 +203,7 @@ Klike sou yo mete vitès lèktur
 Klike pou reset kle/ton
 Reyajiste kle
 Reyajiste vitès
-Bon kalite
+Segondè Kalite
 Ajoute chante a nan keu chante apre telechajman fini
 Telechaje sous-titres (sèlman entegre) nan tout lang si disponib
 Telechaje bon jan kalite videyo ka pran anpil tan
@@ -222,10 +222,32 @@ Koupe chante a:
 Ajiste volim chante:
 Lè kòmanse:
 Lè fen:
-Volim orijinal (dB):
+Volim orijinal (dBFS):
 Pa ka jwenn okenn chante ki matche "%s".
 Te ajoute "%s" nan keu.
 Tanpri chwazi chante pou ajoute:
 DEFAZE
 Fèmen
 Ajoute
+Dire videyo:
+Chèche yon chante lè w pale tit li
+W ap itilize navigatè Chrome ki sipòte drapo trete-ensekirite-orijin-tankou-sekirite, èske ou vle ajoute URL aktyèl la ladan l?
+Tanpri kopye 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' nan clipboard epi kole li nan nouvo onglet.
+Ou bezwen chanje paramèt sekirite a nan navigatè Firefox pou pèmèt aksè mikwofòn sou sit entènèt HTTP, èske ou vle kontinye?
+Tanpri louvri 'about:config' nan yon nouvo tab epi mete 'media.getusermedia.insecure.enabled' ak 'media.devices.insecure.enabled'.
+Navigatè KTV jwè
+OTO itilize mpv lè enstale (chanjman anplasman / odyo-tras san rekòmanse jwè), otreman VLC. WEB fèmen jwè GUI KTV epi òganize li sou yon paj wèb. Pran efè apati chante kap vini an.
+Odyo navigatè televizyon
+Kalite dekode tras yo nan navigatè televizyon an ak melanje tracks vokal / ki pa vokal (bezwen plis memwa ak CPU). Limyè jwe yon sèl tras nan yon moman (pou fèb televizyon). Pran efè apati chante kap vini an.
+Chanje nan jwè navigatè televizyon an
+Louvri adrès sa a nan navigatè entènèt televizyon an:
+Epitou lanse li nan yon navigatè sou machin nan karaoke kounye a? (Fenèt jwè lokal la ap fèmen nenpòt fason.)
+Wi
+Non
+Anile
+Reyajiste a 0
+OTO
+WEB (navigatè televizyon)
+Kalite
+Limyè
+Montre tout chante

@@ -25,6 +25,7 @@ flask==2.3.1
 numpy==1.26.4
 torch>=1.5.1
 tqdm>=4.30
+googletrans
 librosa==0.10.0
 pip
 soundfile

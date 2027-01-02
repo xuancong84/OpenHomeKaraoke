@@ -25,10 +25,10 @@ Feil ved å endre navn på fil: '%s' til '%s'. Filnavnet finnes allerede.
 Omdøpt fil: '%s' til '%s'
 Feil: Ingen filnavnparametere ble spesifisert!
 Ukjent
-Løping
+Løper
 Stoppet
- (kun CPU)
- (GPU aktivert)
+(kun CPU)
+(GPU aktivert)
 Oppdaterer youtube-dl! Burde ta et minutt eller to...
 Du har ikke tillatelse til å oppdatere youtube-dl
 Du har ikke tillatelse til å stenge
@@ -73,7 +73,7 @@ Denne sangen er ikke lagt til av deg. Er du sikker på at du vil hoppe over dett
 Spillerkontroll
 Spiller nå
 Neste sang
-Søker etter:
+Søk til:
 Lydforsinkelse (sek.)
 Undertekstforsinkelse (sek.)
 Start sangen på nytt
@@ -88,7 +88,7 @@ Still inn undertekstforsinkelse
 Reduser lydforsinkelse
 Still inn lydforsinkelse
 Øk lydforsinkelse
- halvtoner
+halvtoner
 Vennligst skriv inn navnet ditt. Dette vil vises ved siden av sangene du setter i kø fra denne enheten.
 Sang lagt til i køen:
 Sangen allerede i køen:
@@ -107,7 +107,7 @@ Flytt ned i køen
 Er du sikker på at du vil slette fra køen
 Er du sikker på at du vil tømme HELE køen?
 Legg til 3 tilfeldige sanger
-Rydd alt
+Fjern alle
 Køen er tom
 Kø
 Slett
@@ -121,16 +121,16 @@ Søk kun Karaoke-treff
 Avansert
 Skriv inn en sang (tittel/artist) for å søke etter de tilgjengelige sangene og klikk "Kø" for å legge den til i køen.
 Hvis sangen ikke vises i rullegardinmenyen "Tilgjengelige sanger", klikker du på "Søk" for å finne den på Youtube.
-YouTube-nettadresse for direkte nedlasting:
+Direkte nedlasting YouTube url:
 Legg til i køen etter nedlasting
 Inkluder undertekster
-nedlasting
+Last ned
 Søker på YouTube etter
 Søkeresultater for
 Klikk på rullegardinmenyen for å vise flere resultater
 Link:
 Tilgjengelige sanger
-Vil du endre visningsnavnet til personen som bruker denne enheten? Dette vil vises ved siden av sangene i køen. Nåværende:
+Vil du endre visningsnavnet til personen som bruker denne enheten? Dette vil vises ved siden av sangene i køen. Gjeldende:
 Nåværende bruker
 Innstillinger
 OpenHomeKaraoke
@@ -143,7 +143,7 @@ Informasjon
 Praktisk URL QR-kode for å dele med en venn:
 OS
 Diskbruk
-Hukommelse
+Minne
 Skjermfangst
 Vokal Splitter
 Youtube-dl (yt-dlp) versjon
@@ -152,7 +152,7 @@ Avanserte kontrollalternativer
 Vocal splitter-modus:
 Bruk L-R/L+R
 Bruk DNN
-Standard MTV-lyd har de to stereokanalene (L og R) kodet på en slik måte at: L-R er instrumentsporet, L+R er vokalsporet. Ved ganske enkelt å trekke fra eller legge til de to stereokanalene, kan vi altså få instrumental- og vokalsporet i monolyd. OpenHomeKaraokes innebygde DNN-baserte (dyp nevrale nettverk) vokalsplitter bruker AI-algoritme til å dele instrumental- og vokallyd i hvert stereospor uavhengig, noe som resulterer i stereoinstrumental- og vokalspor.
+Standard MTV-lyd har de to stereokanalene (L og R) kodet på en slik måte at: L-R er instrumentsporet, L+R er vokalsporet. Ved ganske enkelt å trekke fra eller legge til de to stereokanalene, kan vi altså få instrumental- og vokalsporet i monolyd. OpenHomeKaraokes innebygde DNN-baserte (dyp nevrale nettverk) vokalsplitter bruker AI-algoritme for å dele instrumental- og vokallyd i hvert stereospor uavhengig, noe som resulterer i stereoinstrumental- og vokalspor.
 Stopp splitter
 Start Splitter på nytt
 Vokalsplitteren (som støtter både DNN-basert og stereosubtraksjon) kjører som en separat prosess i bakgrunnen, og genererer instrumental/vokal lydfil for hver sang.
@@ -167,21 +167,21 @@ Oppdateringer
 Hvis nedlastinger eller søk sluttet å virke, vil oppdatering av youtube-dl sannsynligvis fikse det. Den nåværende installerte versjonen er:
 Oppdater youtube-dl
 Denne oppdateringslenken ovenfor kan mislykkes hvis du ikke har riktige filtillatelser. Sjekk OpenHomeKaraoke-loggen for feil.
-Skru av
+Avslutning
 Ikke bare trekk ut støpselet! Slå alltid av serveren på riktig måte for å unngå datakorrupsjon.
 Avslutt OpenHomeKaraoke
-Restart systemet
+Start systemet på nytt
 Slå av systemet
-Annen
+Annet
 Utvid Raspberry Pi-filsystemet
 Hvis du nettopp installerte det forhåndsbygde OpenHomeKaraoke pi-bildet og SD-kortet ditt er større enn 4 GB, kan det være lurt å utvide filsystemet for å utnytte den gjenværende plassen. Du trenger bare å gjøre dette én gang. Dette vil starte systemet på nytt.
 Deaktiver admin-modus
 Aktiver admin-modus
-Logg ut
-Logg Inn
-Systeminformasjon
+logge ut
+logge inn
+Systeminfo
 Hjem
-Skifte språk
+Endre språk
 Vennligst velg språk
 Systemspråk
 Gjeldende systemspråk:
@@ -222,10 +222,32 @@ Trim sangen:
 Juster sangvolumet:
 Starttid:
 Sluttid:
-Originalvolum (dB):
-Kan ikke finne noen sang som samsvarer med "%s".
+Originalvolum (dBFS):
+Finner ingen sang som samsvarer med "%s".
 Lagt til "%s" i køen.
-Velg sangen(e) du vil legge til:
+Vennligst velg sangen(e) du vil legge til:
 ANGRE
 Lukk
 Legg til
+Videovarighet:
+Søk etter en sang ved å si tittelen
+Du bruker Chrome-nettleseren som støtter treat-insecure-origin-as-secure-flagg, vil du legge til gjeldende URL i den?
+Vennligst kopier 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' til utklippstavlen og lim den inn i ny fane.
+Du må endre sikkerhetsinnstillingen i Firefox-nettleseren for å tillate mikrofontilgang på HTTP-nettstedet, vil du fortsette?
+Vennligst åpne 'about:config' i en ny fane og sett 'media.getusermedia.insecure.enabled' og 'media.devices.insecure.enabled'.
+Nettleser KTV-spiller
+AUTO bruker mpv når den er installert (pitch-shift/lydsporendring uten å starte spilleren på nytt), ellers VLC. WEB lukker GUI KTV-spiller og vert den på en nettside. Trer i kraft fra neste sang.
+TV-nettleserlyd
+Kvalitet dekoder sporene i TV-nettleseren og blander vokale/ikke-vokale spor (trenger mer minne og CPU). Light spiller ett spor om gangen (for svake TV-er). Trer i kraft fra neste sang.
+Bytt til TV-nettleserspilleren
+Åpne denne adressen i TV-ens nettleser:
+Vil du også starte den i en nettleser på karaokemaskinen nå? (Det lokale spillervinduet vil være lukket uansett.)
+Ja
+Nei
+Avbryt
+Tilbakestill til 0
+AUTO
+WEB (TV-nettleser)
+Kvalitet
+Lys
+Vis alle sangene

@@ -27,8 +27,8 @@ Error: Ora ana parameter jeneng berkas sing ditemtokake!
 Ora dingerteni
 mlaku
 mandheg
- (CPU mung)
- (GPU diaktifake)
+(CPU mung)
+(GPU diaktifake)
 Nganyari youtube-dl! Sampeyan kudu njupuk siji utawa rong menit ...
 Sampeyan ora duwe ijin kanggo nganyari youtube-dl
 Sampeyan ora duwe ijin kanggo mateni
@@ -55,12 +55,12 @@ Sambungake piranti/smartphone liya menyang AP Wifi: '%s'
 Banjur arahake browser menyang: '%s://%s%s' lan tindakake pandhuane.
 Sabanjure:
 Ditambahake dening:
-Saiki diputer:
+Saiki muter:
 Mode admin diwenehake!
 Nambah wektu tundha audio bakal menehi wektu luwih akeh kanggo maca lirik sadurunge nembangake ukara sabanjure.
 Ngurangi wektu tundha subtitle bakal menehi wektu luwih akeh kanggo maca lirik sadurunge nembangake ukara sabanjure.
 Semitone uga dikenal minangka setengah langkah. Iki minangka interval paling cilik sing digunakake ing musik Barat klasik, padha karo sepersepuluh saka oktaf utawa setengah nada.
-Pemisah vokal basis DNN diaktifake. OpenHomeKaraoke nggunakake PyTorch (dening Facebook) kanggo mbukak jaringan saraf sing jero kanggo pamisah swara instrumental lan vokal ing saben trek sing nyebabake swara stereo.
+Pemisah vokal basis DNN diaktifake. OpenHomeKaraoke nggunakake PyTorch (dening Facebook) kanggo mbukak jaringan syaraf jero kanggo pamisah swara instrumental lan vokal ing saben trek menehi munggah kanggo swara stereo.
 Kontrol pamuter
 Musik
 Campuran
@@ -88,7 +88,7 @@ Tambah Tundha Subtitle
 Ngurangi wektu tundha Audio
 Setel Tundha Audio
 Tambah wektu tundha Audio
- semitone
+semitone
 Mangga ketik jeneng sampeyan. Iki bakal ditampilake ing jejere lagu sing sampeyan antri saka piranti iki.
 Lagu ditambahake ing antrian:
 Lagu wis ana ing antrian:
@@ -104,10 +104,10 @@ ketemu <b>{ketemu}</b> {record_name}, nampilake <b>{start} - {end}</b> {record_n
 Ngedit lagu
 Pindhah munggah ing antrian
 Pindhah mudhun ing antrian
-Apa sampeyan yakin pengin mbusak saka antrian
+Apa sampeyan yakin arep mbusak saka antrian
 Apa sampeyan yakin pengin mbusak ENTIRE antrian?
 Tambah 3 lagu acak
-Busek kabeh
+Mbusak kabeh
 Antrian kosong
 antri
 Mbusak
@@ -121,7 +121,7 @@ Telusuri Karaoke mung cocog
 Majeng
 Ketik lagu (judhul/artis) kanggo nelusuri lagu sing kasedhiya lan klik 'Antrian' kanggo ditambahake menyang antrian.
 Yen lagu ora katon ing gulung mudhun "Lagu Kasedhiya", klik 'Telusuri' kanggo nemokake ing Youtube.
-Ngundhuh langsung URL YouTube:
+Langsung download url YouTube:
 Tambah menyang antrian sawise download
 Kalebu subtitle
 Ngundhuh
@@ -130,7 +130,7 @@ asil panelusuran kanggo
 Klik gulung mudhun kanggo nuduhake asil liyane
 Link:
 Lagu kasedhiya
-Apa sampeyan pengin ngganti jeneng tampilan wong sing nggunakake piranti iki? Iki bakal ditampilake ing jejere lagu sing wis antri. saiki:
+Apa sampeyan pengin ngganti jeneng tampilan wong sing nggunakake piranti iki? Iki bakal katon ing jejere lagu sing wis antri. saiki:
 pangguna saiki
 Setelan
 OpenHomeKaraoke
@@ -174,7 +174,7 @@ Sistem urip maneh
 Sistem shutdown
 Liyane
 Expand sistem file Raspberry Pi
-Yen sampeyan mung nginstal gambar OpenHomeKaraoke pi sing wis dibangun lan kertu SD sampeyan luwih gedhe tinimbang 4GB, sampeyan bisa uga pengin nggedhekake sistem file kanggo nggunakake ruang sing isih ana. Sampeyan mung kudu nindakake iki sapisan. Iki bakal urip maneh sistem.
+Yen sampeyan mung nginstal gambar OpenHomeKaraoke pi sing wis dibangun lan kertu SD luwih gedhe tinimbang 4GB, sampeyan bisa uga pengin nggedhekake sistem file kanggo nggunakake ruang sing isih ana. Sampeyan mung kudu nindakake iki sapisan. Iki bakal urip maneh sistem.
 Pateni mode admin
 Aktifake mode admin
 metu
@@ -222,10 +222,32 @@ Trim lagu:
 Nyetel volume lagu:
 Wektu miwiti:
 Wektu pungkasan:
-Volume Asli (dB):
+Volume Asli (dBFS):
 Ora bisa nemokake lagu sing cocog karo "%s".
 Ditambahake "%s" ing antrian.
 Pilih lagu sing arep ditambahake:
 UNDO
 Nutup
 Tambah
+Durasi video:
+Telusuri lagu kanthi nyebutake judhule
+Sampeyan nggunakake browser Chrome sing ndhukung flag treat-insecure-origin-as-secure, apa sampeyan pengin nambah URL saiki?
+Mangga nyalin 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' menyang clipboard lan tempel ing tab anyar.
+Sampeyan kudu ngganti setelan keamanan ing browser Firefox kanggo ngidini akses mikropon ing situs web HTTP, apa sampeyan pengin nerusake?
+Bukak 'about:config' ing tab anyar banjur setel 'media.getusermedia.insecure.enabled' lan 'media.devices.insecure.enabled'.
+Pamuter KTV browser
+AUTO nggunakake mpv nalika diinstal (pangowahan pitch-shift / audio-track tanpa miwiti maneh pamuter), yen ora VLC. WEB nutup pamuter GUI KTV lan dadi tuan rumah ing kaca web. Efek saka lagu sabanjure.
+Audio browser TV
+Quality decodes trek ing browser TV lan campuran vokal / trek non-vokal (mbutuhake luwih akeh memori lan CPU). Cahya muter siji trek sekaligus (kanggo TV sing ringkih). Efek saka lagu sabanjure.
+Ngalih menyang pamuter browser TV
+Bukak alamat iki ing browser web TV:
+Uga miwiti ing browser ing mesin karaoke saiki? (Jendhela pamuter lokal bakal ditutup kanthi cara apa wae.)
+ya wis
+Ora
+Batal
+Reset menyang 0
+OTOMATIS
+WEB (TV browser)
+Kualitas
+cahya
+Tampilake kabeh lagu

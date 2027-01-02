@@ -27,8 +27,8 @@ Vuto: Palibe magawo a dzina lafayilo omwe adanenedwa!
 Zosadziwika
 Kuthamanga
 Ayima
- (CPU yokha)
- (GPU yothandizidwa)
+(CPU yokha)
+(GPU yothandizidwa)
 Kusintha youtube-dl! Zingatenge miniti imodzi kapena ziwiri...
 Mulibe chilolezo chosinthira youtube-dl
 Mulibe chilolezo chotseka
@@ -88,7 +88,7 @@ Wonjezerani Subtitle Kuchedwa
 Chepetsani Kuchedwa Kwamawu
 Khazikitsani Kuchedwa Kwamawu
 Onjezani Kuchedwa Kwamawu
- semitones
+semitones
 Chonde lowetsani dzina lanu. Izi ziwoneka pafupi ndi nyimbo zomwe mumayimilira pachidachi.
 Nyimbo idawonjezedwa pamzere:
 Nyimbo ili kale pamzere:
@@ -119,7 +119,7 @@ Sakani
 Mzere
 Sakani machesi a Karaoke okha
 Zapamwamba
-Lembani nyimbo (mutu/wojambula) kufufuza nyimbo zomwe zilipo ndikudina 'Mzere' kuti muwonjezere pamzere.
+Lembani nyimbo (mutu / wojambula) kufufuza nyimbo zomwe zilipo ndikudina 'Mzere' kuti muwonjezere pamzere.
 Ngati nyimboyo sikuwoneka mu "Nyimbo Zomwe Zilipo", dinani 'Sakani' kuti mupeze pa Youtube.
 Tsitsani mwachindunji ulalo wa YouTube:
 Onjezani pamzere mukatsitsa
@@ -152,14 +152,14 @@ MwaukadauloZida Control Mungasankhe
 Vocal splitter mode:
 Gwiritsani ntchito L-R/L+R
 Gwiritsani ntchito DNN
-Nyimbo zomveka za MTV zili ndi ma stereo awiri (L ndi R) osungidwa m'njira yakuti: L-R ndi nyimbo ya chida, L+R ndi nyimbo. Chifukwa chake, pongochotsa kapena kuwonjezera njira ziwiri za stereo, titha kupeza nyimbo yoyimba ndi mawu mu mawu a mono. OpenHomeKaraoke's yomangidwa mu DNN-based (deep neural network) vocal splitter imagwiritsa ntchito AI algorithm kugawaniza zida ndi mawu mu stereo iliyonse mosadalira zomwe zimapangitsa kuti nyimbo za stereo zikhale zoyimba komanso zamawu.
+Ma audio a MTV okhazikika ali ndi ma stereo awiri (L ndi R) osungidwa m'njira yakuti: L-R ndi nyimbo ya chida, L+R ndi mawu. Chifukwa chake, pongochotsa kapena kuwonjezera njira ziwiri za stereo, titha kupeza nyimbo yoyimba ndi mawu mu mawu a mono. OpenHomeKaraoke's yomangidwa mu DNN-based (deep neural network) vocal splitter imagwiritsa ntchito AI algorithm kugawanitsa zida ndi mawu mu stereo iliyonse mosadalira zomwe zimapangitsa kuti nyimbo za stereo zikhale zoyimba komanso zamawu.
 Imitsani Splitter
 Yambitsaninso Splitter
-Chogawa mawu (chomwe chimathandizira kuchotsera kwa DNN ndi stereo) chimayenda ngati njira yosiyana kumbuyo, ndikupanga fayilo yoyimba / mawu panyimbo iliyonse.
+Chogawa mawu (chomwe chimathandizira kutsitsa kwa DNN-based komanso stereo) chimayendera ngati njira yosiyana kumbuyo, ndikupanga fayilo yoyimba / mawu panyimbo iliyonse.
 Lumikizaninso mawu ndi makanema:
 Imani Streamer
 Yambitsaninso Streamer
-Izi zimangokhudza kusewera KTV kudzera pa msakatuli. Kuyambitsanso kujambula-kujambula-ndi-kutsitsa kumapangitsa kuti ma audio/kanema azilumikizana, kumachepetsanso kuchedwa pakati pa seva ndi msakatuli.
+Izi zimangokhudza kusewera KTV kudzera pa msakatuli. Kuyambitsanso kujambula-kujambula-ndi-kusuntha kumapangitsa kuti ma audio/kanema azilumikizana, kumachepetsanso kuchedwa pakati pa seva ndi msakatuli.
 Tsitsaninso mndandanda wanyimbo:
 Yambitsaninso chikwatu cha nyimbo
 Muyenera kungochita izi ngati mutakopera pamanja mafayilo kumalo otsitsa pomwe OpenHomeKaraoke ikugwira ntchito.
@@ -174,11 +174,11 @@ Yambitsaninso System
 Shutdown System
 Zina
 Wonjezerani mafayilo a Raspberry Pi
-Ngati mwangoyikapo chithunzi cha OpenHomeKaraoke pi ndipo khadi yanu ya SD ndi yokulirapo kuposa 4GB, mungafune kukulitsa fayilo kuti mugwiritse ntchito malo otsalawo. Muyenera kuchita izi kamodzi kokha. Izi zidzayambitsanso dongosolo.
+Ngati mwangoyikapo chithunzi cha OpenHomeKaraoke pi ndipo khadi yanu ya SD ndi yayikulu kuposa 4GB, mungafune kukulitsa fayilo kuti mugwiritse ntchito malo otsalawo. Muyenera kuchita izi kamodzi kokha. Izi zidzayambitsanso dongosolo.
 Letsani mawonekedwe a admin
 Yambitsani mtundu wa admin
 tuluka
-Lowani muakaunti
+lowani
 Zambiri Zadongosolo
 Kunyumba
 Sinthani Chinenero
@@ -197,13 +197,13 @@ Njira yotsitsa laibulale yanyimbo
 Chiwerengero cha nyimbo
 Onetsani/Bisani Subtitle
 Sinthani Liwiro
-Mutha kuyimba nyimboyi mwachangu kapena pang'onopang'ono posintha liwiro losewera kukhala mkati mwa 0.8x mpaka 1.2x pogwiritsa ntchito trackbar yothamanga; pa liwiro lina kusewera, dinani pa liwiro mtengo kusintha.
+Mutha kuyimba nyimboyo mwachangu kapena pang'onopang'ono posintha liwiro losewera kukhala mkati mwa 0.8x mpaka 1.2x pogwiritsa ntchito trackbar yothamanga; pa liwiro lina kusewera, dinani pa liwiro mtengo kusintha.
 Dinani kuti mukhazikitsenso liwiro losewera kuti likhale 1x
 Dinani kuti muyike liwiro losewera
 Dinani kuti mukhazikitsenso kiyi / mawu
-Bwezerani Bwino
+Bwezerani Kiyi
 Bwezerani Kuthamanga
-Mapangidwe apamwamba
+Ubwino Wapamwamba
 Onjezani nyimboyo pamzere woyimba mukamaliza kutsitsa
 Tsitsani mawu ang'onoang'ono (ophatikizidwa okha) m'zilankhulo zonse ngati alipo
 Kutsitsa makanema apamwamba kungatenge nthawi yayitali kwambiri
@@ -222,10 +222,32 @@ Chepetsani nyimbo:
 Sinthani kuchuluka kwa nyimbo:
 Nthawi yoyambira:
 Nthawi yomaliza:
-Voliyumu Yoyambirira (dB):
+Voliyumu Yoyambirira (dBFS):
 Sindikupeza nyimbo yofanana ndi "%s".
 Adawonjezedwa "%s" pamzere.
 Chonde sankhani nyimbo zomwe mungawonjezere:
 ZONSE
 Tsekani
 Onjezani
+Kanema wanthawi:
+Sakani nyimbo polankhula mutu wake
+Mukugwiritsa ntchito msakatuli wa Chrome yemwe amathandizira mbendera-yopanda chitetezo-yomwe ili-yotetezedwa, kodi mukufuna kuwonjezera ulalo wamakono mmenemo?
+Chonde lembani 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' mu bolodi lojambula ndikumata pa tabu yatsopano.
+Muyenera kusintha makonda achitetezo mu msakatuli wa Firefox kuti mulole maikolofoni kulowa patsamba la HTTP, kodi mukufuna kupitiriza?
+Chonde tsegulani 'about:config' mu tabu yatsopano ndikukhazikitsa 'media.getusermedia.insecure.enabled' ndi 'media.devices.insecure.enabled'.
+Msakatuli wa KTV player
+AUTO imagwiritsa ntchito mpv ikayikidwa (kusintha kwa audio-track / audio-track popanda kuyambitsanso player), mwinamwake VLC. WEB imatseka GUI KTV wosewera mpira ndikuyilandira patsamba. Zimayambanso kuchokera munyimbo yotsatira.
+TV msakatuli audio
+Ubwino umasankha nyimbo zomwe zili mumsakatuli wa TV ndikuphatikiza nyimbo zomveka / zosamveka (zimafunika kukumbukira zambiri ndi CPU). Kuwala kumasewera nyimbo imodzi panthawi (pama TV ofooka). Zimayambanso kuchokera munyimbo yotsatira.
+Kusintha kwa TV osatsegula player
+Tsegulani adilesi iyi mu msakatuli wapa TV:
+Komanso yambitsani mu msakatuli pa makina a karaoke tsopano? (Zenera la osewera wamba lidzatsekedwa mwanjira iliyonse.)
+Inde
+Ayi
+Letsani
+Bwezerani ku 0
+AUTO
+WEB (TV msakatuli)
+Ubwino
+Kuwala
+Onetsani nyimbo zonse

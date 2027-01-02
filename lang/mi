@@ -22,22 +22,22 @@ Hapa: Karekau he tawhā waiata i tohua!
 Hapa: Kaore e taea te whakatika i tenei waiata na te mea kei te whakatangihia inaianei:
 Whakatika Kōnae Waiata
 Hapa Whakaingoa ano te konae: '%s' ki '%s'. Kei te tīariari kē te ingoa kōnae.
-I whakaingoa anōtia te kōnae: '%s' ki '%s'
+I whakaingoatia ano te konae: '%s' ki '%s'
 Hapa: Karekau he tawhā ingoa kōnae i tohua!
 Kaore i te mohiotia
 Rere ana
 Ka mutu
- (PTM anake)
- (GPU kua whakahohea)
+(PTM anake)
+(GPU kua whakahohea)
 Kei te whakahōu youtube-dl! Kia kotahi, e rua ranei meneti...
 Kaore koe e whai mana ki te whakahou i te youtube-dl
-Kaore koe e whai mana ki te kati
+Karekau he whakaaetanga ki te kati
 Ka mutu te OpenHomeKaraoke inaianei!
 Kaore koe e whai mana ki te whakamutu
-Whakawetohia te punaha inaianei!
-Kaore koe e whai mana ki te kati
+Ka kati te punaha inaianei!
+Karekau he whakaaetanga ki te kati
 Te whakaara ano i te punaha inaianei!
-Karekau he whakaaetanga ki te whakaara ano
+Kaore koe e whai mana ki te whakaara ano
 Te whakawhānui i te punaha konae me te whakaara ano i te punaha inaianei!
 Kaore e taea te whakawhanui fs i runga i nga taputapu pi kore-rōpere!
 Kaore koe e whai mana ki te whakarereke i te rahi o te punaha konae
@@ -49,17 +49,17 @@ Wifi/Whatunga kore hono. Ka kati i roto i te 10s...
 Mo te whiriwhiri waiata, matawai QR, hono atu ranei ki
 Mo te whakaaturanga pouaka whakaata, hono atu ki
 Pēhia te F hei takahuri mata-katoa
-Patohia te ESC kia mutu te OpenHomeKaraoke
+Pēhia te ESC kia mutu te OpenHomeKaraoke
 I kitea te aratau tatūnga RaspiWifiConfig!
 Tūhonohia tētahi atu pūrere/pūkoro atamai ki te Wifi AP: '%s'
-Katahi ka tohuhia tana kaitirotiro ki: '%s://%s%s' ka whai i nga tohutohu.
+Na ka tohuhia tana kaitirotiro ki: '%s://%s%s' ka whai i nga tohutohu.
 Ake ake:
 Kua taapirihia e:
 Kei te purei inaianei:
 Kua whakaaetia te aratau kaiwhakahaere!
-Ka nui ake te roa o te ororongo ka nui ake te wa ki te panui i nga kupu i mua i te waiata i te rerenga korero e whai ake nei.
+Ka nui ake te roa o te ororongo ka nui ake te wa ki te panui kupu i mua i te waiata i te rerenga korero e whai ake nei.
 Ko te whakaheke i te whakaroa taitararoto ka nui ake te wa ki te panui kupu i mua i te waiata i te rerenga korero e whai ake nei.
-Ko te semitone e mohiotia ana ko te hawhe-taahiraa. Koinei te waahi iti rawa e whakamahia ana i roto i nga puoro puoro o te Tai Hauauru, e rite ana ki te tekau ma rua o te octave, te haurua ranei o te oro.
+Ko te semitone e mohiotia ana ko te hawhe-taahiraa. Koinei te waahi iti rawa e whakamahia ana i roto i nga puoro o te Tai Hauauru, e rite ana ki te tekau ma rua o te octave, te haurua ranei o te oro.
 Kei te whakahohea te wehenga reo-a-DNN. Ka whakamahi a OpenHomeKaraoke i a PyTorch (na Facebook) ki te whakahaere i tetahi whatunga neural hohonu ki te wehe i nga oro whakatangitangi me nga oro oro i ia riipene ka puta te tangi tiwharewha.
 Mana Player
 Waiata
@@ -69,7 +69,7 @@ Huri Kī
 Kaore he mea e takaro ana inaianei.
 Karekau he waiata e rarangi.
 Karekau tenei waiata i apitihia e koe. Me timata ano tenei riu?
-Karekau tenei waiata i apitihia e koe. Me peke koe i tenei riu?
+Ko tenei waiata kaore i apitihia e koe. Me peke koe i tenei riu?
 Mana Player
 Kei te takaro inaianei
 Waiata Panuku
@@ -88,7 +88,7 @@ Whakanuia te Taitararoto Rore
 Whakaitihia te Roro ororongo
 Tautuhia te Rooro Ororongo
 Whakanuia te Rooro Ororongo
- semitones
+semitones
 Whakauruhia to ingoa. Ka puta tenei ki te taha o nga waiata e tutira ana koe mai i tenei taputapu.
 Waiata i tapirihia ki te rarangi:
 Waiata kei roto i te rarangi:
@@ -119,8 +119,8 @@ Rapu
 Tūtira
 Rapua nga whakataetae Karaoke anake
 Arā atu
-Patohia he waiata (taitara/toi) hei rapu i nga waiata e waatea ana ka paato i te 'Tira' hei taapiri atu ki te rarangi.
-Ki te kore te waiata e puta ki te takaiho "Waiata E waatea ana", pawhiria te 'Rapu' kia kitea i runga Youtube.
+Patohia he waiata (taitara/toi) ki te rapu i nga waiata e waatea ana ka paato i te 'Tira' hei taapiri atu ki te rarangi.
+Ki te kore te waiata e puta ki te takaiho "Waiata e waatea ana", pawhiria te 'Rapu' kia kitea i runga Youtube.
 Tikina tika url YouTube:
 Tāpirihia ki te tūtira i muri i te tikiake
 Whakauruhia nga kupu hauraro
@@ -152,10 +152,10 @@ Kōwhiringa Mana Arā Atu Anō
 Aratau Wehenga Wao:
 Whakamahia te L-R/L+R
 Whakamahia te DNN
-Ko te oro MTV paerewa e rua nga hongere tiwharewha (L me R) kua whakawaeheretia kia penei ai: Ko L-R te riu taputapu, ko L+R te riu reo. No reira, ma te tango noa, ma te taapiri ranei i nga hongere tiwharewha e rua, ka taea te tiki i te riu puoro me te riu reo i roto i te oro kotahi. Ka whakamahia e te OpenHomeKaraoke te DNN-a-roto (whatunga neural hohonu) te whakawehe oro puoro AI algorithm ki te wehe i nga oro whakatangitangi me te oro oro i roto i ia riipene hiko motuhake ka puta mai he riipene whakatangitangi me te tangi oro.
+Ko te oro MTV paerewa e rua nga hongere tiwharewha (L me R) kua whakawaeheretia kia penei ai: Ko L-R te riu taputapu, ko L+R te riu reo. No reira, ma te tango noa, ma te taapiri ranei i nga hongere tiwharewha e rua, ka taea te tiki i te riu puoro me te riu reo i roto i te oro kotahi. Ka whakamahia e te OpenHomeKaraoke te whakawehe reo-a-DNN (whatunga neural hohonu) i roto i te riipene AI algorithm ki te wehe i nga oro whakatangitangi me te oro oro i ia riipene hiko motuhake ka puta mai he riipene whakatangitangi me te tangi oro.
 Kati te Splitter
 Tīmata anō te Splitter
-Ko te wehenga oro (e tautoko ana i te tangohanga DNN me te tiwharewha) he mahi motuhake ki te papamuri, ka whakaputa i te konae puoro puoro/orooro mo ia waiata.
+Ko te wehenga oro (e tautoko ana i te tangohanga DNN me te tiwharewharewha) he mahi motuhake i te papamuri, e whakaputa ana i nga konae puoro puoro/orooro mo ia waiata.
 Tukutahi ano te ororongo me te ataata:
 Kati Streamer
 Tīmata anō i te Streamer
@@ -192,7 +192,7 @@ Waiata kua tapirihia ki te rarangi!
 I rahua te tūtira i te waiata!
 Mōhiohio Pūnaha & Tautuhinga
 Whakaritea Rōrahi
-He rereke te reo o nga waiata rereke. Ko te whakaahei i te whakaorite oro ka rere tuatahi <i>ffmpeg</i> ki te tatau i te rōrahi o te ao o te waiata me te whakatika aunoa i te rōrahi kaitākaro kia rite te tangi o ia waiata.
+He rereke te reo o nga waiata rereke. Ko te whakaahei i te whakaorite oro ka rere tuatahi <i>ffmpeg</i> ki te tatau i te rōrahi o te ao o tētahi waiata me te whakatika aunoa i te rōrahi kaitākaro kia rite te tangi o ia waiata.
 Te ara tiki pukapuka waiata
 Te maha o nga waiata
 Whakaatu/Huna Taitararoto
@@ -222,10 +222,32 @@ Kuti te waiata:
 Whakaritea te rōrahi waiata:
 Te wa timata:
 Wā Mutunga:
-Rōrahi Taketake (dB):
+Rōrahi Taketake (dBFS):
 Kaore e kitea he waiata e rite ana ki te "%s".
 Kua tāpirihia "%s" ki te tūtira.
 Whiriwhiria koa nga waiata hei taapiri:
 TANGATA
 Katia
 Tāpiri
+Te roanga o te ataata:
+Rapua he waiata ma te korero i tona taitara
+Kei te whakamahi koe i te kaitirotiro Chrome e tautoko ana i te haki-kore-take-take-a-haumaru, kei te pirangi koe ki te taapiri i te URL o naianei ki roto?
+Tena koa kape 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' ki te papatopenga ka whakapiri ki te ripa hou.
+Me huri koe i te tautuhinga haumarutanga i roto i te pūtirotiro Firefox kia taea ai te uru hopuoro ki te paetukutuku HTTP, me haere tonu koe?
+Tuwhera koa 'mo:config' ki te ripa hou ka tautuhi 'media.getusermedia.insecure.enabled' me 'media.devices.insecure.enabled'.
+Pūtirotiro KTV kaitākaro
+Ka whakamahi a AUTO i te mpv ina whakauruhia (te huringa pitch-shift/auro-track me te kore e whakaara ano i te kaitakaro), mena ko VLC. Ka kati a WEB i te kaitakaro GUI KTV me te manaaki i runga i te wharangi paetukutuku. Ka whai mana mai i te waiata e whai ake nei.
+Ororongo tirotiro pouaka whakaata
+Ko te kounga ka wetewete i nga riipene i roto i te tirotiro pouaka whakaata me te whakakotahi i nga riu oro/kore-reo (me nui ake te mahara me te PTM). Ka purei a Light i tetahi ara i ia wa (mo nga pouaka whakaata ngoikore). Ka whai mana mai i te waiata e whai ake nei.
+Hurihia ki te kaitirotiro pouaka whakaata
+Whakatūwherahia tēnei wāhitau i te pūtirotiro tukutuku o te TV:
+Whakarewa ano i roto i te kaitirotiro i runga i te miihini karaoke inaianei? (Ka katia te matapihi kaitākaro o te rohe.)
+Ae
+Kao
+Whakakore
+Tautuhi ano ki te 0
+AUTO
+WEB (kaitirotiro pouaka whakaata)
+Kounga
+Maama
+Whakaatuhia nga waiata katoa

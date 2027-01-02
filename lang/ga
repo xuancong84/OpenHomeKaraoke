@@ -27,14 +27,14 @@ Earráid: Níor sonraíodh aon pharaiméadair ainm comhaid!
 Anaithnid
 Rith
 Stopadh
- (LAP amháin)
- (GPU cumasaithe)
+(LAP amháin)
+(GPU cumasaithe)
 Youtube-dl á nuashonrú! Ba cheart go dtógfadh sé nóiméad nó dhó...
 Níl cead agat youtube-dl a nuashonrú
 Níl cead agat dúnadh
 Ag éirí as OpenHomeKaraoke anois!
 Níl cead agat éirí as
-Córas múchadh anois!
+Córas múchta anois!
 Níl cead agat dúnadh
 Córas atosaithe anois!
 Níl cead agat Atosaigh
@@ -50,17 +50,17 @@ Chun amhráin a roghnú, scanadh QR nó ceangail leis
 Le haghaidh taispeáint teilifíse, ceangail le
 Brúigh F chun lánscáileán a scoránú
 Brúigh ESC chun OpenHomeKaraoke a scor
-Braitheadh ​​mód socraithe RaspiWifiConfig!
+Braitheadh mód socraithe RaspiWifiConfig!
 Ceangail gléas/fón cliste eile leis an AP Wifi: '%s'
 Ansin pointeáil a bhrabhsálaí chuig: '%s://%s%s' agus lean na treoracha.
 Suas seo chugainn:
 Arna chur leis ag:
-Anois ag imirt:
+Ag imirt anois:
 Mód riaracháin ceadaithe!
-Má mhéadaítear moille fuaime, tabharfar níos mó ama duit chun liricí a léamh sula gcanann tú an chéad abairt eile.
+Má mhéadaítear moille fuaime, cuirfear níos mó ama ar fáil duit le liricí a léamh roimh an gcéad abairt eile a chanadh.
 Má laghdaítear an mhoill ar fhotheideal beidh níos mó ama agat chun liricí a léamh sula gcanfaidh tú an chéad abairt eile.
-Tugtar leathchéim ar leath-thón freisin. Is é an t-eatramh is lú a úsáidtear i gceol clasaiceach an Iarthair é, arb ionann é agus an dóú cuid déag d’ochtábh nó leath ton.
-Tá scoilteoir gutha bunaithe ar DNN cumasaithe. Úsáideann OpenHomeKaraoke PyTorch (le Facebook) chun líonra néarach domhain a reáchtáil chun fuaim uirlise agus gutha a roinnt i ngach rian as a dtagann fuaim steirió.
+Tugtar leathchéim ar leath-thón freisin. Is é an t-eatramh is lú a úsáidtear i gceol clasaiceach an Iarthair é, arb ionann é agus an dóú cuid déag d'ochtábh nó leath ton.
+Tá scoilteoir gutha bunaithe ar DNN cumasaithe. Úsáideann OpenHomeKaraoke PyTorch (le Facebook) chun líonra néarach domhain a rith chun fuaim uirlise agus gutha a roinnt i ngach rian as a dtagann fuaim steirió.
 Rialú Imreoir
 Ceol
 Measctha
@@ -71,7 +71,7 @@ Níl aon amhrán i scuaine.
 Ní chuireann tú an t-amhrán seo leis. An bhfuil tú cinnte gur mhaith leat an t-amhrán seo a atosú?
 Ní chuireann tú an t-amhrán seo leis. An bhfuil tú cinnte gur mhaith leat an traic seo a scipeáil?
 Rialú Imreoir
-Anois ag imirt
+Anois Ag imirt
 Amhrán Eile
 Iarracht a dhéanamh:
 Moill Fuaime (soic)
@@ -88,7 +88,7 @@ Moill Fotheideal a Mhéadú
 Moill Fuaime a Laghdú
 Socraigh Moill Fuaime
 Moill Fuaime a Mhéadú
- leathtóin
+leathtóin
 Cuir isteach d'ainm le do thoil. Taispeánfar é seo in aice leis na hamhráin a bheidh tú ag scuaine ón ngléas seo.
 Amhrán curtha leis an scuaine:
 Amhrán sa scuaine cheana féin:
@@ -107,7 +107,7 @@ Bog síos sa scuaine
 An bhfuil tú cinnte gur mhaith leat a scriosadh as an scuaine
 An bhfuil tú cinnte gur mian leat an scuaine UILE a ghlanadh?
 Cuir 3 amhrán randamacha leis
-Soiléir ar fad
+Glan go léir
 Tá an scuaine folamh
 scuaine
 Scrios
@@ -119,7 +119,7 @@ Cuardach
 scuaine
 Cuardaigh cluichí karaoke amháin
 Casta
-Clóscríobh amhrán (teideal/ealaíontóir) chun na hamhráin atá ar fáil a chuardach agus cliceáil ar ‘Queue’ chun é a chur leis an scuaine.
+Clóscríobh amhrán (teideal/ealaíontóir) chun na hamhráin atá ar fáil a chuardach agus cliceáil ‘Queue’ chun é a chur leis an scuaine.
 Mura bhfuil an t-amhrán le feiceáil sa roghchlár anuas "Amhráin ar Fáil", cliceáil ar 'Search' chun é a fháil ar Youtube.
 Íoslódáil YouTube go díreach. .
 Cuir leis an scuaine tar éis íoslódáil
@@ -152,33 +152,33 @@ Ardroghanna Rialaithe
 Mód scoilteoir gutha:
 Úsáid L-R/L+R
 Úsáid DNN
-Tá an dá chainéal steirió (L agus R) ionchódaithe i bhfuaim chaighdeánach MTV sa chaoi seo a leanas: Is é L-R an rian uirlise, is é L+R an rian gutha. Mar sin, tríd an dá bhealach steirió a dhealú nó a chur leis, is féidir linn an rian uirlise agus gutha a fháil i bhfuaim mona. Úsáideann scoilteoir gutha ionsuite DNN (líonra domhain néarúil) OpenHomeKaraoke algartam AI chun fuaim uirlise agus gutha a roinnt i ngach rian steirió go neamhspleách agus mar thoradh ar rianta steirió uirlise agus gutha.
+Tá an dá chainéal steirió (L agus R) ionchódaithe i bhfuaim chaighdeánach MTV sa chaoi is gur: L-R an rian uirlise, is é L+R an rian gutha. Mar sin, tríd an dá chainéal steirió a dhealú nó a chur leis, is féidir linn an rian uirlise agus gutha a fháil i bhfuaim mona. Úsáideann scoilteoir gutha ionsuite OpenHomeKaraoke atá bunaithe ar DNN (líonra domhain neural) algartam AI chun fuaim uirlise agus gutha a roinnt i ngach rian steirió go neamhspleách agus mar thoradh ar rianta steirió uirlise agus gutha.
 Stop Scoilteoir
 Atosaigh Scoilteoir
-Ritheann an scoilteoir gutha (a thacaíonn le dealú DNN-bhunaithe agus steirió araon) mar phróiseas ar leith sa chúlra, ag giniúint comhad fuaime uirlise / gutha do gach amhrán.
+Ritheann an scoilteoir gutha (a thacaíonn le dealú bunaithe ar DNN agus steirió araon) mar phróiseas ar leith sa chúlra, ag giniúint comhad fuaime uirlise/gutha do gach amhrán.
 Athshioncronú fuaime agus físe:
 Stop Streamer
 Atosaigh Streamer
-Ní dhéanann sé seo ach difear do imirt KTV trí bhrabhsálaí gréasáin. Feabhsaítear an sioncronú fuaime/físeán má atosaítear an scáileán-gabháil-agus-sruthú, laghdaítear an foighne idir an freastalaí agus an brabhsálaí freisin.
+Ní dhéanann sé seo ach difear do imirt KTV trí bhrabhsálaí gréasáin. Feabhsaítear an sioncrónú fuaime/físeán má atosaítear an scáileán-gabháil-agus-sruthú, laghdaítear an foighne idir an freastalaí agus an brabhsálaí freisin.
 Athnuaigh an liosta amhrán:
 Athscan eolaire amhrán
 Níor cheart go mbeadh ort é seo a dhéanamh ach amháin má chóipeáil tú comhaid de láimh chuig an eolaire íoslódála agus OpenHomeKaraoke ar siúl.
 Nuashonruithe
 Mura n-oibríonn íoslódálacha nó cuardaigh ag obair, is dócha go socróidh nuashonrú youtube-dl é. Is é an leagan suiteáilte reatha ná:
 Nuashonraigh youtube-dl
-Seans go dteipfidh ar an nasc nuashonraithe seo thuas mura bhfuil cead comhaid chuí agat. Seiceáil logáil OpenHomeKaraoke le haghaidh earráidí.
+Seans go dteipfidh ar an nasc nuashonraithe seo thuas mura bhfuil na ceadanna cuí comhaid agat. Seiceáil logáil OpenHomeKaraoke le haghaidh earráidí.
 Múchadh
 Ná tarraing an breiseán díreach! Dún do fhreastalaí síos i gceart i gcónaí chun éilliú sonraí a sheachaint.
 Scoir OpenHomeKaraoke
 Córas Atosaigh
-Córas múchta
+Córas Múchadh
 Eile
 Leathnaigh córas comhaid Raspberry Pi
 Má tá tú díreach tar éis an íomhá pi OpenHomeKaraoke réamhthógtha a shuiteáil agus go bhfuil do chárta SD níos mó ná 4GB, b'fhéidir gur mhaith leat an córas comhaid a leathnú chun an spás atá fágtha a úsáid. Ní mór duit é seo a dhéanamh ach uair amháin. Atosóidh sé seo an córas.
 Díchumasaigh mód riaracháin
 Cumasaigh mód riaracháin
-Logáil Amach
-Logáil isteach
+logáil amach
+logáil isteach
 Eolas faoin gCóras
 Baile
 Athrú Teanga
@@ -192,7 +192,7 @@ Amhrán curtha leis an scuaine!
 Theip ar scuaine an amhráin!
 Eolas & Socruithe Córais
 Normalú Toirt
-Is minic a bhíonn toirt éagsúil ag amhráin éagsúla. Má táthar chun normalú toirte a chumasú, déanfar <i>ffmpeg</i> ar dtús chun toirt dhomhanda amhráin a ríomh agus chun toirt an imreora a choigeartú go huathoibríoch ionas go gcloisfidh gach amhrán chomh hard céanna.
+Is minic a bhíonn toirt éagsúil ag amhráin éagsúla. Má dhéantar normalú toirte a chumasú, déanfar <i>ffmpeg</i> ar dtús chun toirt dhomhanda amhráin a ríomh agus chun toirt an imreora a choigeartú go huathoibríoch ionas go gcloisfidh gach amhrán chomh hard céanna.
 Leabharlann amhráin a íoslódáil
 Líon iomlán na n-amhrán
 Taispeáin/Folaigh Fotheideal
@@ -222,10 +222,32 @@ Trim an t-amhrán:
 Coigeartaigh toirt an amhráin:
 Am tosaithe:
 Am críochnaithe:
-Bunleabhar (dB):
+Bunleabhar (dBFS):
 Ní féidir amhrán ar bith a mheaitseálann "%s" a aimsiú.
 Cuireadh "%s" sa scuaine.
 Roghnaigh na hamhráin le cur leis:
 UNDO
 Dún
 Cuir
+Fad an fhíseáin:
+Cuardaigh amhrán trína theideal a labhairt
+Tá tú ag baint úsáide as brabhsálaí Chrome a thacaíonn le bratach treat-insecure-origin-as-secure, ar mhaith leat an URL reatha a chur isteach ann?
+Cóipeáil 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' isteach sa ghearrthaisce le do thoil agus greamaigh i gcluaisín nua é.
+Ní mór duit an socrú slándála a athrú i mbrabhsálaí Firefox chun rochtain micreafón a cheadú ar shuíomh Gréasáin HTTP, ar mhaith leat dul ar aghaidh?
+Oscail 'about:config' i gcluaisín nua le do thoil agus socraigh 'media.getusermedia.insecure.enabled' agus 'media.devices.insecure.enabled'.
+Brabhsálaí imreoir KTV
+Úsáideann AUTO mpv nuair atá sé suiteáilte (athrú pitch-shift/fuaime-rian gan an t-imreoir a atosú), nó VLC. Dúnann WEB imreoir GUI KTV agus é a óstáil ar leathanach gréasáin. Tagann éifeacht ón gcéad amhrán eile.
+Fuaime brabhsálaithe teilifíse
+Díchódaíonn Cáilíocht na rianta sa bhrabhsálaí teilifíse agus meascann sé rianta gutha/neamhghutha (gá le níos mó cuimhne agus LAP). Imríonn Solas rian amháin ag an am (do teilifíseáin lag). Tagann éifeacht ón gcéad amhrán eile.
+Téigh go dtí an seinnteoir brabhsálaí teilifíse
+Oscail an seoladh seo i mbrabhsálaí gréasáin na teilifíse:
+Chomh maith leis sin a sheoladh i mbrabhsálaí ar an meaisín karaoke anois? (Dúnfar an fhuinneog imreoir áitiúil ar an dá bhealach.)
+Tá
+Níl
+Cealaigh
+Athshocraigh go 0
+UATH
+WEB (brabhsálaí teilifíse)
+Cáilíocht
+Solas
+Taispeáin gach amhráin a saor in aisce

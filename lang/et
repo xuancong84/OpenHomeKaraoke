@@ -1,39 +1,39 @@
 eesti keel
-Vale administraatori parool!
-Administraatorirežiimist välja logitud!
+Incorrect admin password!
+Logged out of admin mode!
 Lisatud %s juhuslikku rada
 Laulud said otsa!
 Tühjendasin järjekorra!
-Viga üksuse teisaldamisel järjekorda: kehtetu argument
-Üksus on edukalt teisaldatud järjekorda:
-Viga üksuse teisaldamisel järjekorda:
+Error moving item inside queue: invalid-argument
+Successfully moved item inside queue:
+Error moving item inside queue:
 Järjekorras allapoole teisaldatud:
-Viga järjekorras allapoole liikumisel:
+Error moving down in queue:
 Järjekorras üles tõstetud:
 Viga järjekorras ülespoole liikumisel:
 Järjekorrast kustutatud:
-Viga järjekorrast kustutamisel:
+Error deleting from queue:
 Allalaadimine algas:
-Lõpetamisel lisatakse see järjekorda.
+Upon completion, it will be added to queue.
 Lõpetamisel kuvatakse see "saadaolevate laulude" loendis.
 Viga: seda laulu ei saa kustutada, kuna see on praeguses järjekorras:
 Lugu kustutatud:
-Viga: laulu parameetrit pole määratud!
+Error: No song parameter specified!
 Viga: seda laulu ei saa redigeerida, kuna seda praegu esitatakse:
 Laulu faili redigeerimine
-Viga faili ümbernimetamisel: '%s' nimeks '%s'. Failinimi on juba olemas.
-Nimetatud fail: "%s" ümber "%s"
-Viga: failinime parameetreid pole määratud!
+Error Renaming file: '%s' to '%s'. Failinimi on juba olemas.
+Renamed file: '%s' to '%s'
+Error: No filename parameters were specified!
 Tundmatu
 Jooksmine
 Peatatud
- (ainult CPU)
- (GPU lubatud)
+(ainult CPU)
+(GPU lubatud)
 youtube-dl värskendamine! See peaks võtma minuti või kaks...
 Teil pole luba youtube-dl värskendamiseks
-Sul pole luba sulgeda
-Lõpetan OpenHomeKaraoke kohe!
-Sul pole luba loobuda
+You don't have permission to shut down
+Quitting OpenHomeKaraoke now!
+You don't have permission to quit
 Süsteemi väljalülitamine kohe!
 Sul pole luba sulgeda
 Süsteemi taaskäivitamine kohe!
@@ -46,12 +46,12 @@ VLC teed ei leitud!
 omxplayeri teed ei leitud!
 Allalaadimistee loomine:
 WiFi/võrk pole ühendatud. Suletakse 10 sekundi pärast...
-Lugude valimiseks skannige QR-koodi või looge ühendus
-Teleri kuvamiseks looge ühendus
+For selecting songs, scan QR or connect to
+Teleri kuvamiseks ühendage
 Täisekraani sisselülitamiseks vajutage F
 OpenHomeKaraoke'ist väljumiseks vajutage ESC
 Tuvastati RaspiWifiConfigi seadistusrežiim!
-Ühendage Wifi AP-ga teine ​​seade/nutitelefon: '%s'
+Ühendage Wifi AP-ga teine seade/nutitelefon: '%s'
 Seejärel suunake brauser aadressile: '%s://%s%s' ja järgige juhiseid.
 Järgmisena:
 Lisas:
@@ -59,7 +59,7 @@ Nüüd mängib:
 Administraatorirežiim lubatud!
 Suurenev heliviivitus annab teile rohkem aega laulusõnade lugemiseks enne järgmise lause väljalaulmist.
 Subtiitrite viivituse vähendamine annab teile rohkem aega laulusõnade lugemiseks enne järgmise lause väljalaulmist.
-Pooltooni tuntakse ka kui poolsammu. See on väikseim klassikalises lääne muusikas kasutatav intervall, mis on võrdne kaheteistkümnendikuga oktaavist või pooltoonist.
+Pooltooni tuntakse ka kui poolsammu. See on väikseim klassikalises lääne muusikas kasutatav intervall, mis on võrdne kaheteistkümnendikuga oktavist või pooltoonist.
 DNN-põhine häälejaotur on lubatud. OpenHomeKaraoke kasutab PyTorchi (Facebook), et käitada sügavat närvivõrku, et jagada instrumentaal- ja vokaaliheli igal rajal, tekitades stereoheli.
 Mängija juhtimine
 Muusika
@@ -73,13 +73,13 @@ Seda laulu pole teie lisanud. Kas olete kindel, et soovite selle raja vahele jä
 Mängija juhtimine
 Mängib
 Järgmine laul
-Otsima:
+Otsige:
 Heli viivitus (s)
 Subtiitrite viivitus (s)
 Taaskäivitage lugu
 Esita/Paus
 Jäta praegune laul vahele
-Hääl maha
+Helitugevuse vähendamine
 Helitugevuse määramine
 Helitugevuse suurendamine
 Subtiitrite viivituse vähendamine
@@ -88,8 +88,8 @@ Suurendage subtiitrite viivitust
 Vähendage heli viivitust
 Heli viivituse määramine
 Suurendage heli viivitust
- pooltoonid
-Palun sisestage oma nimi. See kuvatakse selles seadmes järjekorda pandud lugude kõrval.
+pooltoonid
+Palun sisesta oma nimi. See kuvatakse selles seadmes järjekorda pandud lugude kõrval.
 Järjekorda lisatud laul:
 Laul juba järjekorras:
 Sorteeri kuupäeva järgi
@@ -99,7 +99,7 @@ Sirvige
 Sorteeritud kuupäeva järgi
 Sorteeritud tähestiku järgi
 laulud
-kuvatakse <b>{start} - {end}</b> {record_name}, kokku <b>{total}</b> {record_name}
+kuvatakse <b>{start} – {end}</b> {record_name}, kokku <b>{total}</b> {record_name}
 leitud <b>{leitud}</b> {rekordi_nimi}, kuvatakse <b>{start}–{end}</b> {record_name}
 Redigeeri laulu
 Liigu järjekorras üles
@@ -107,7 +107,7 @@ Liigu järjekorras alla
 Kas olete kindel, et soovite järjekorrast kustutada?
 Kas soovite kindlasti TERVE järjekorra tühjendada?
 Lisage 3 juhuslikku laulu
-Kustuta kõik
+Tühjenda kõik
 Järjekord on tühi
 Järjekord
 Kustuta
@@ -115,7 +115,7 @@ Saadaval laulud kohalikus raamatukogus
 Järjekorda lisatud laul:
 Laul on juba järjekorras:
 Otsi / Lisa uus
-Otsing
+Otsi
 Järjekord
 Otsige ainult karaoke vasteid
 Täpsemalt
@@ -124,29 +124,29 @@ Kui lugu ei kuvata rippmenüüs "Saadaolevad laulud", klõpsake selle leidmiseks
 Otse allalaadimise YouTube'i URL:
 Pärast allalaadimist lisage järjekorda
 Kaasake subtiitrid
-Lae alla
+Laadi alla
 Otsin YouTube'ist
-Otsi tulemusi
+Otsingutulemused päringule
 Rohkemate tulemuste kuvamiseks klõpsake rippmenüül
 Link:
 Saadaolevad laulud
-Kas soovite muuta seda seadet kasutava inimese kuvatavat nime? See kuvatakse järjekorras olevate lugude kõrval. Praegune:
+Kas soovite muuta seda seadet kasutava inimese kuvatavat nime? This will show up next to the queued songs. Praegune:
 Praegune kasutaja
 Seaded
 OpenHomeKaraoke
 Kas olete kindel, et soovite lõpetada?
-Kas soovite kindlasti sulgeda?
+Are you sure you want to shut down?
 Kas olete kindel, et soovite taaskäivitada?
-Kas olete kindel, et soovite kohe Youtube-dl-i värskendada? Praegused ja ootel allalaadimised võivad ebaõnnestuda.
-Kas olete kindel, et soovite failisüsteemi laiendada? See taaskäivitab teie raspberry pi.
+Kas olete kindel, et soovite kohe Youtube-dl-i värskendada? Current and pending downloads may fail.
+Are you sure you want to expand the filesystem? This will reboot your raspberry pi.
 Teave
-Mugav URL-i QR-kood sõbraga jagamiseks:
+Handy URL QR code to share with a pal:
 OS
 Ketta kasutamine
 Mälu
-Ekraanitõmmis
+Ekraani jäädvustamine
 Vokaal Splitter
-Youtube-dl (yt-dlp) versioon
+Youtube-dl (yt-dlp) version
 OpenHomeKaraoke versioon
 Täpsemad juhtimisvalikud
 Vokaaljaoturi režiim:
@@ -167,7 +167,7 @@ Värskendused
 Kui allalaadimised või otsingud lakkasid töötamast, parandab selle tõenäoliselt youtube-dl värskendamine. Praegune installitud versioon on:
 Värskendage youtube-dl
 See ülaltoodud värskenduslink võib ebaõnnestuda, kui teil pole õigeid failiõigusi. Kontrollige OpenHomeKaraoke logist vigu.
-Lülita välja
+Väljalülitamine
 Ärge tõmmake lihtsalt pistikust! Andmete kahjustamise vältimiseks lülitage server alati korralikult välja.
 Lõpetage OpenHomeKaraoke
 Taaskäivitage süsteem
@@ -177,8 +177,8 @@ Laiendage Raspberry Pi failisüsteemi
 Kui installisite just eelehitatud OpenHomeKaraoke pi pildi ja teie SD-kaart on suurem kui 4 GB, võiksite järelejäänud ruumi ärakasutamiseks failisüsteemi laiendada. Peate seda tegema ainult üks kord. See taaskäivitab süsteemi.
 Keela administraatori režiim
 Luba administraatorirežiim
-Logi välja
-Logi sisse
+logi välja
+logi sisse
 Süsteemi teave
 Kodu
 Muuda keelt
@@ -197,7 +197,7 @@ Laulukogu allalaadimise tee
 Laulude koguarv
 Kuva/peida subtiitrid
 Muuda kiirust
-Saate laulda laulu kiiremini või aeglasemalt, muutes kiiruse juhtriba abil taasesituse kiirust 0,8–1,2 korda; muu taasesituskiiruse jaoks klõpsake muutmiseks kiiruse väärtust.
+Saate laulda laulu kiiremini või aeglasemalt, muutes kiiruse juhtriba abil taasesituse kiirust 0,8–1,2 korda; muu esituskiiruse jaoks klõpsake muutmiseks kiiruse väärtust.
 Klõpsake taasesituse kiiruse 1x lähtestamiseks
 Klõpsake taasesituse kiiruse määramiseks
 Klahvi/heli lähtestamiseks klõpsake
@@ -210,9 +210,9 @@ Kvaliteetsete videote allalaadimine võib võtta väga kaua aega
 Salvestage Play seaded
 Salvestage iga loo esitusseaded, sealhulgas: heli viivitus, subtiitrite viivitus ja subtiitrite kuvamine.
 Lisage laul, öelge laulu pealkiri
-Palun öelge laulu pealkiri ja klõpsake nuppu OK!
+Öelge laulu pealkiri ja klõpsake nuppu OK!
 Ainult HTTPS-i veebisaitidel on juurdepääs mikrofonile. Kas soovite suunata ümber HTTPS-i veebisaidile?
-Palun andke mikrofonile juurdepääsu luba!
+Andke mikrofonile juurdepääsu luba!
 Redigeeri laulu nime:
 Salvesta
 Kustuta see laul
@@ -222,10 +222,32 @@ Kärbi lugu:
 Reguleerige laulu helitugevust:
 Algusaeg:
 Lõpuaeg:
-Algne helitugevus (dB):
+Algne helitugevus (dBFS):
 Ei leitud ühtegi laulu, mis vastaks "%s".
 "%s" lisati järjekorda.
 Valige laul(ud), mida lisada:
 TAGASI
-Sulge
-Lisama
+Sule
+Lisa
+Video kestus:
+Otsige laulu, öeldes selle pealkirja
+Kasutate Chrome'i brauserit, mis toetab märki "ebaturvaline päritolu" kui turvaline. Kas soovite sellesse lisada praeguse URL-i?
+Kopeerige „chrome://flags/#unsafely-treat-insecure-origin-as-secure” lõikelauale ja kleepige see uuele vahelehele.
+Peate muutma Firefoxi brauseri turvaseadet, et lubada HTTP-veebisaidil mikrofonile juurdepääs. Kas soovite jätkata?
+Avage "about:config" uuel vahelehel ja määrake "media.getusermedia.insecure.enabled" ja "media.devices.insecure.enabled".
+Brauser KTV mängija
+AUTO kasutab installimisel mpv-d (kõrguse nihutamine/heliraja muutmine ilma pleieri taaskäivitamiseta), muul juhul VLC-d. WEB sulgeb GUI KTV pleieri ja hosti seda veebilehel. Jõuab järgmisest laulust.
+Teleri brauseri heli
+Kvaliteet dekodeerib rajad teleri brauseris ja segab vokaalseid/mittevokaalseid lugusid (vajab rohkem mälu ja protsessorit). Light mängib ühte lugu korraga (nõrkade telerite puhul). Jõuab järgmisest laulust.
+Lülituge teleri brauseri mängijale
+Avage see aadress teleri veebibrauseris:
+Kas käivitada see nüüd ka karaokemasina brauseris? (Kohalik mängija aken suletakse mõlemal juhul.)
+Jah
+Ei
+Tühista
+Lähtesta 0-le
+AUTO
+VEEB (teleri brauser)
+Kvaliteet
+Valgus
+Näita kõiki laule

@@ -1,7 +1,34 @@
 <script>
-var transpose_seeking = false;
-var seektrack_seeking = false;
-var playspeed_seeking = false;
+
+
+
+// Ticks from the server must not overwrite a control the user is operating or has just
+// operated (the server needs a moment to apply it). Touch may end with touchcancel, and
+// the tick can arrive before the change is applied, so hold off for a while after release.
+var hold_until = {};
+var last_update = null;
+function hold(n, ms){
+	hold_until[n] = Date.now() + ms;
+	// Server pushes full state only when it changes: replay the last one once the hold ends,
+	// otherwise a change that arrived during the hold would never be shown.
+	if(n != "seektrack") setTimeout(() => {if(!held(n) && last_update) update(last_update);}, ms + 50);
+}
+// Seek slider: while the finger is down it belongs to the user. After a seek the server keeps
+// reporting the OLD position for a moment (reports in flight, the player still seeking), so
+// reports far from the requested target are ignored until one agrees or 4 s have passed.
+var seek_target = null, seek_at = 0;
+function seekShow(tm){
+	if(held('seektrack')) return false;
+	if(seek_target !== null){
+		if(Math.abs(tm - seek_target) > 3 && Date.now() - seek_at < 4000) return false;
+		seek_target = null;
+	}
+	$("#seektrack")[0].value = tm;
+	$("#seektrack-val").text(getHHMMSS(tm));
+	return true;
+}
+function seektick(tm){seekShow(tm);}
+function held(n){return Date.now() < (hold_until[n]||0);}
 var audiodelay_typing = false;
 var playspeed_typing = false;
 var subdelay_typing = false;
@@ -32,6 +59,7 @@ var isMobile = checkMobile();
 function getSemitonesLabel(value) {return value>0 ? ("+"+value+"{{getString1(91)}}"):(value + "{{getString1(91)}}");}
 function getHHMMSS(value) {return (new Date(value*1000)).toISOString().substr(11, 8)}
 function update(data){
+	last_update = data;
 	try{obj = JSON.parse(data);}
 	catch{console.log(`JSON parse error: ${data}`);return;}
 	if (obj.now_playing) {
@@ -39,13 +67,13 @@ function update(data){
 		<p class="has-text-success" style="margin-bottom: 5px"><i class="icon icon-adult" title="Current singer"></i>${obj.now_playing_user}</p>`;
 
 	if ($("#transpose")){
-		if(!transpose_seeking){
+		if(!held('transpose')){
 			$("#transpose").val( obj.transpose_value );
 			$("#semitones-label").html(getSemitonesLabel(obj.transpose_value));
 			set_reset_key(obj.transpose_value!=0);
 		}
 		
-		if(!playspeed_seeking){
+		if(!held('playspeed')){
 			$("#playspeed").val( Math.round(obj.play_speed*100) );
 			var spd_val = parseFloat(obj.play_speed).toFixed(2);
 			if(spd_val>=0.8 && spd_val<=1.2)$("#playspeed").show();
@@ -60,10 +88,9 @@ function update(data){
 	$("#now-playing").html(nowPlayingHtml);
 	$(".control-box").show();
 
-	if($("#seektrack") && !seektrack_seeking){
-		$("#seektrack").attr({'max':obj.seektrack_max, 'value':obj.seektrack_value});
-		$("#seektrack").val(obj.seektrack_value);
-		$("#seektrack-val").text(getHHMMSS(obj.seektrack_value));
+	if($("#seektrack").length){
+		$("#seektrack").attr({'max':obj.seektrack_max});
+		seekShow(obj.seektrack_value);
 		$("#seektrack-max").text(getHHMMSS(obj.seektrack_max));
 	}
 
@@ -141,13 +168,13 @@ var slider_prev_value = 0;
 var output = document.getElementById("semitones-label");
 if (slider) {
 	// Update the current slider value (each time you drag the slider handle)
-	slider.oninput = () => {output.innerHTML = getSemitonesLabel(slider.value);}
+	slider.oninput = () => {hold("transpose",2500); output.innerHTML = getSemitonesLabel(slider.value);}
 	slider.oninput();
 	slider_prev_value = slider.value;
 }
 
 $("#transpose").change(() => {
-	var value = slider?slider.value:0;
+	var value = slider?slider.value:0; hold("transpose",2500);
 	if ( value != slider_prev_value ){
 		$.get("/transpose/" + value);
 		output.innerHTML = getSemitonesLabel(slider.value);
@@ -156,12 +183,12 @@ $("#transpose").change(() => {
 });
 
 seektrack = $("#seektrack")[0];
-seektrack.onchange = () => { $.get("/seek/" + seektrack.value); }
+seektrack.onchange = () => { seek_target = +seektrack.value; seek_at = Date.now(); $.get("/seek/" + seektrack.value); }
 seektrack.oninput = () => {$("#seektrack-val").text(getHHMMSS(seektrack.value));}
 
 var speedtrack = document.getElementById("playspeed");
-speedtrack.onchange = () => {$.get("/play_speed/" + speedtrack.value/100);};
-speedtrack.oninput = () => {$("#playspeed-val").text(speedtrack.value/100);};
+speedtrack.onchange = () => {hold("playspeed",2500); $.get("/play_speed/" + speedtrack.value/100);};
+speedtrack.oninput = () => {hold("playspeed",2500); $("#playspeed-val").text(speedtrack.value/100);};
 
 $("#pause-resume").click(() => {
 	$.get("/pause", function (is_paused) {
@@ -228,8 +255,10 @@ $("#subdelay-val").blur(function () {
 $("#subtitle-sel").click(() => {$.get("/toggle_subtitle");});
 $("#delay-inc").click(() => {$.get("/audio_delay/+", function(data){$("#delay-val").text(parseFloat(data).toFixed(2))});});
 $("#delay-dec").click(() => {$.get("/audio_delay/-", function(data){$("#delay-val").text(parseFloat(data).toFixed(2))});});
+$("#delay-reset").click(function () {$.get("/audio_delay/0", function(data){$("#delay-val").text(parseFloat(data).toFixed(2))});});
 $("#subdelay-inc").click(() => {$.get("/subtitle_delay/+", function(data){$("#subdelay-val").text(parseFloat(data).toFixed(1))});});
 $("#subdelay-dec").click(() => {$.get("/subtitle_delay/-", function(data){$("#subdelay-val").text(parseFloat(data).toFixed(1))});});
+$("#subdelay-reset").click(function () {$.get("/subtitle_delay/0", function(data){$("#subdelay-val").text(parseFloat(data).toFixed(1))});});
 $("#audiodelay-info").click(() => {showNotification("{{getString1(60)}}","is-info",8000)});
 $("#subdelay-info").click(() => {showNotification("{{getString1(61)}}","is-info",8000)});
 $("#semitones-info").click(() => {showNotification("{{getString1(62)}}","is-info",10000)});
@@ -315,8 +344,9 @@ body {
 		<div class="is-flex" style="justify-content: space-between">
 			<h4><span title="{{getString1(198)}}" id="subtitle-sel" style="cursor:pointer">{{getString1(78)}}</span><a id="subdelay-info"> <i class="icon icon-info-circled-1" title="Info"></i></a>:</h4>
 			<h4 title="{{getString1(85)}}" id="subdelay-dec" class="tabs hand" style="margin:0; color:red; font-weight: bold; font-size:x-large;" >&#x2296;</h4>
-			<h4 title="{{getString1(86)}}" id="subdelay-val" class="tabs hand" style="padding-top:2px; margin:0; contenteditable="true" onfocus="subdelay_typing=true">0</h4>
+			<h4 title="{{getString1(86)}}" id="subdelay-val" class="tabs hand" style="padding-top:2px; margin:0; cursor: pointer" contenteditable="true" onfocus="subdelay_typing=true">0</h4>
 			<h4 title="{{getString1(87)}}" id="subdelay-inc" class="tabs hand" style="margin:0; color:green; font-weight:bold;font-size:x-large;" >&#x2295;</h4>
+			<h4 title="{{getString1(248)}}" id="subdelay-reset" class="tabs hand" style="margin:0 0 0 4px; color:#3273dc; font-weight:bold; font-size:x-large;" >&#x21BB;</h4>
 		</div>
 	</div>
 
@@ -325,6 +355,7 @@ body {
 		<h4 title="{{getString1(88)}}" id="delay-dec" class="tabs hand" style="margin:0; color:red; font-weight: bold; font-size:x-large;" >&#x2296;</h4>
 		<h4 title="{{getString1(89)}}" id="delay-val" class="tabs hand" style="padding-top:2px; margin:0;" contenteditable="true" onfocus="audiodelay_typing=true">0</h4>
 		<h4 title="{{getString1(90)}}" id="delay-inc" class="tabs hand" style="margin:0; color:green; font-weight:bold;font-size:x-large;" >&#x2295;</h4>
+		<h4 title="{{getString1(248)}}" id="delay-reset" class="tabs hand" style="margin:0 0 0 4px; color:#3273dc; font-weight:bold; font-size:x-large;" >&#x21BB;</h4>
 	</div>
 
 	<div class="is-flex" style="justify-content: space-between">
@@ -344,10 +375,10 @@ body {
 				width="300px"
 				class="transpose-slider"
 				style="width: 100%"
-				onmousedown="seektrack_seeking=true"
-				onmouseup="seektrack_seeking=false"
-				ontouchstart="seektrack_seeking=true"
-				ontouchend="seektrack_seeking=false"
+				onmousedown="hold('seektrack',30000)" onpointerdown="hold('seektrack',30000)"
+				onmouseup="hold('seektrack',0)" onpointerup="hold('seektrack',0)" onpointercancel="hold('seektrack',0)"
+				ontouchstart="hold('seektrack',30000)"
+				ontouchend="hold('seektrack',0)" ontouchcancel="hold('seektrack',0)"
 			/>
 		</div>
 	</div>
@@ -376,10 +407,10 @@ body {
 				width="300px"
 				class="transpose-slider"
 				style="width: 100%"
-				onmousedown="transpose_seeking=true"
-				onmouseup="transpose_seeking=false"
-				ontouchstart="transpose_seeking=true"
-				ontouchend="transpose_seeking=false"
+				onmousedown="hold('transpose',30000)" onpointerdown="hold('transpose',30000)"
+				onmouseup="hold('transpose',2500)" onpointerup="hold('transpose',2500)" onpointercancel="hold('transpose',2500)" oninput="hold('transpose',2500)"
+				ontouchstart="hold('transpose',30000)"
+				ontouchend="hold('transpose',2500)" ontouchcancel="hold('transpose',2500)"
 			/>
 		</div>
 	</div>
@@ -405,10 +436,10 @@ body {
 				width="300px"
 				class="transpose-slider"
 				style="width: 100%"
-				onmousedown="playspeed_seeking=true"
-				onmouseup="playspeed_seeking=false"
-				ontouchstart="playspeed_seeking=true"
-				ontouchend="playspeed_seeking=false"
+				onmousedown="hold('playspeed',30000)" onpointerdown="hold('playspeed',30000)"
+				onmouseup="hold('playspeed',2500)" onpointerup="hold('playspeed',2500)" onpointercancel="hold('playspeed',2500)" oninput="hold('playspeed',2500)"
+				ontouchstart="hold('playspeed',30000)"
+				ontouchend="hold('playspeed',2500)" ontouchcancel="hold('playspeed',2500)"
 			/>
 		</div>
 	</div>

@@ -1,4 +1,4 @@
-isiXhosa
+IsiXhosa
 Igama eliyimfihlo lomlawuli alichanekanga!
 Uphumile kwimowudi yomlawuli!
 Kongezwe i-%s iingoma ezingaqhelekanga
@@ -19,7 +19,7 @@ Ekugqityweni kwayo, iya kuvela kuluhlu "lweengoma ezikhoyo".
 Imposiso: Ayinakuyicima le ngoma kuba ikumgca wangoku:
 Ingoma icinyiwe:
 Imposiso: Akukho parameter yengoma ixeliweyo!
-Impazamo: Ayinakuhlela le ngoma kuba idlalwa ngoku:
+Imposiso: Ayinakuyihlela le ngoma kuba idlalwa ngoku:
 Hlela iFayile yeeNgoma
 Ifayili ethiywa ngokutsha ngemposiso: '%s' ukuya kwi-'%s'. Igama lefayile sele likhona.
 Ifayili ethiywe ngokutsha: '%s' ukuya kwi-'%s'
@@ -27,8 +27,8 @@ Imposiso: Akukho zipharamitha zegama lefayile zichaziweyo!
 Akwaziwa
 Ukubaleka
 Kumisiwe
- (CPU kuphela)
- (GPU iyasebenza)
+(CPU kuphela)
+(GPU iyasebenza)
 Ukuhlaziya i-youtube-dl! Ithathe umzuzu okanye emibini...
 Awunayo imvume yokuhlaziya i-youtube-dl
 Awunayo imvume yokuvala
@@ -40,7 +40,7 @@ Iqala ngokutsha inkqubo ngoku!
 Awunayo imvume yokuQalisa kwakhona
 Ukwandisa inkqubo yefayile kunye nenkqubo yokuqalisa ngokutsha ngoku!
 Ayikwazi ukwandisa fs kwi izixhobo non-raspberry pi!
-Awunayo imvume yokwenza ubungakanani bendlela yefayile
+Awunayo imvume yokwenza ubungakanani kwakhona kwisixokelelwano sefayile
 Indlela ye-Youtube-dl ayifumanekanga kwaye ipip ayiphumelelanga ukuyifaka!
 Indlela yeVLC ayifunyenwanga!
 indlela ye-omxplayer ayifunyenwanga!
@@ -55,12 +55,12 @@ Qhagamshela esinye isixhobo/i-smartphone kwiWifi AP: '%s'
 Emva koko yalathe isikhangeli sayo ku: '%s://%s%s' kwaye ulandele imiyalelo.
 Okulandelayo:
 Yongezwe ngu:
-Ngoku Iyadlala:
+Iyadlala ngoku:
 Imo yolawulo inikezelwe!
 Ukonyusa ukulibaziseka komsindo kuya kukunika ixesha elingakumbi lokufunda amazwi ngaphambi kokuba ucule isivakalisi esilandelayo.
 Ukucutha ukulibaziseka kwemibhalo engezantsi kuya kukunika ixesha elingakumbi lokufunda amagama ngaphambi kokuba ucule isivakalisi esilandelayo.
 I-semitone ikwabizwa ngokuba yi-half-step. Lelona thuba lincinci lisetyenziswa kumculo weklasiki waseNtshona, elilingana neshumi elinesibini le-octave okanye isiqingatha sethoni.
-Isahluli selizwi esekwe kwi-DNN sivuliwe. I-OpenHomeKaraoke isebenzisa i-PyTorch (ngu-Facebook) ukuqhuba inethiwekhi ye-neural enzulu ukwahlula isixhobo kunye nesandi selizwi kwingoma nganye evelisa isandi se-stereo.
+Isahluli selizwi esekwe kwi-DNN sivuliwe. I-OpenHomeKaraoke isebenzisa i-PyTorch (ngoFacebook) ukuqhuba inethiwekhi ye-neural enzulu ukwahlula izixhobo kunye nesandi selizwi kwingoma nganye evelisa isandi se-stereo.
 Ulawulo lomdlali
 Umculo
 Ixutyiwe
@@ -71,7 +71,7 @@ Akukho ngoma ibekwe emgceni.
 Le ngoma ayongezwa nguwe. Uqinisekile ufuna ukuyiqala kwakhona le ngoma?
 Le ngoma ayongezwa nguwe. Uqinisekile ufuna ukuyitsiba le ngoma?
 Ulawulo lomdlali
-Ngoku Iyadlala
+Iyadlala Ngoku
 Ingoma elandelayo
 Funa Uku:
 Ulibaziseko lweAudio (umzuzwana)
@@ -88,7 +88,7 @@ Yandisa Ukulibaziseka kweSihlokwana
 Nciphisa ulibaziseko lweAudio
 Cwangcisa Ukulibaziseka komsindo
 Yandisa Ukulibaziseka komsindo
- iisemitones
+iisemitones
 Nceda ufake igama lakho. Oku kuya kuvela ecaleni kweengoma ozimise emgceni kwesi sixhobo.
 Ingoma yongezwe emgceni:
 Ingoma esele isemgceni:
@@ -107,7 +107,7 @@ Yehla emgceni
 Uqinisekile ukuba ufuna ukucima emgceni
 Uqinisekile ufuna ukucima umgca OWONKE?
 Yongeza iingoma ezi-3 ezingaqhelekanga
-Yicime yonke
+Sula konke
 Umgca awunanto
 Umgca
 Cima
@@ -178,7 +178,7 @@ Ukuba usandula ukufaka umfanekiso we-OpenHomeKaraoke pi owakhelwe ngaphambili kw
 Cima imo yolawulo
 Vula imo yolawulo
 phuma
-Ngema
+ngena
 Ulwazi lweNkqubo
 Ekhaya
 Guqula ulwimi
@@ -192,7 +192,7 @@ Ingoma yongezwe emgceni!
 Ayiphumelelanga ukufola ingoma!
 Ulwazi lweNkqubo & Izicwangciso
 Ukwenziwa kweVolume Normalization
-Iingoma ezahlukeneyo zihlala zinevolumu eyahlukileyo. Ukuvumela ivolumu yesiqhelo iya kuqala <i>ffmpeg</i> ukubala umthamo wehlabathi wengoma kunye nokulungelelanisa ngokuzenzekelayo umthamo womdlali ukuze ingoma nganye ivakale ngokulinganayo.
+Iingoma ezahlukeneyo zihlala zinevolumu eyahlukileyo. Ukuvumela ivolumu yesiqhelo iya kuqala <i>ffmpeg</i> ukubala umthamo wehlabathi wengoma kunye nokulungelelanisa ngokuzenzekelayo umthamo womdlali ukuze ingoma nganye ivakalise ngokulinganayo.
 Indlela yokukhuphela ilayibrari yeengoma
 Lilonke inani leengoma
 Bonisa/Fihla iSihlokwana
@@ -205,27 +205,49 @@ Seta kwakhona iqhosha
 Lungisa kwakhona isantya
 Umgangatho ophezulu
 Yongeza ingoma kumgca wokucula emva kokuba ukhuphelo lugqityiwe
-Khuphela izihlokwana (zifakwe kuphela) kuzo zonke iilwimi ukuba zikhona
+Khuphela izihlokwana (zifakwe kuphela) kuzo zonke iilwimi ukuba ziyafumaneka
 Ukukhuphela iividiyo ezikumgangatho ophezulu kunokuthatha ixesha elide kakhulu
 Gcina Useto lokudlala
 Gcina useto lokudlala lwengoma nganye, oku kubandakanya: ukulibaziseka komsindo, ukulibaziseka kwemibhalo engezantsi, kunye nokuba ubonise izihlokwana.
 Yongeza ingoma ngokuthetha isihloko sengoma
 Nceda uthethe isihloko sengoma kwaye ucofe u-Kulungile!
-Iiwebhusayithi ze-HTTPS kuphela ezinokufikelela kwimakrofoni, ngaba ufuna ukuqondisa kwakhona kwiwebhusayithi yeHTTPS?
+Iiwebhusayithi ze-HTTPS kuphela ezinokufikelela kumakrofoni, ngaba ufuna ukuqondisa kwakhona kwiwebhusayithi ye-HTTPS?
 Nceda unike imvume yokufikelela kumakrofoni!
 Hlela Igama Lengoma:
 Gcina
 Cima le ngoma
-Uqinisekile ufuna ukucima le ngoma kwithala leencwadi?
+Ngaba uqinisekile ukuba ufuna ukucima le ngoma kwithala leencwadi?
 Cela impazamo yeparameter!
 Nciphisa ingoma:
 Lungisa umthamo wengoma:
 Ixesha lokuqalisa:
 Ixesha lokuphela:
-Umthamo wokuqala (dB):
+Umthamo wokuqala (dBFS):
 Ayinakufumana nayiphi na ingoma ehambelanayo "%s".
 Kongezwe "%s" emgceni.
 Nceda ukhethe ingoma(ii) onokuyidibanisa:
 YINTONI
 Vala
 Yongeza
+Ubude bevidiyo:
+Khangela ingoma ngokuthetha isihloko sayo
+Usebenzisa isikhangeli seChrome esixhasa ukuphatha-ukungakhuselekanga-imvelaphi-njengokhuseleko iflegi, uyafuna ukongeza i-URL yangoku kuyo?
+Nceda ukope 'i-chrome://flags/#unsafely-treat-insecure-origin-as-secure' kwibhodi eqhotyoshwayo kwaye uyincamathisele kwithebhu entsha.
+Kufuneka utshintshe useto lokhuseleko kwiFirefoxbrowser ukuze uvumele ukufikelela kwemakrofoni kwiwebhusayithi yeHTTP, uyafuna ukuqhubeka?
+Nceda uvule 'malunga:ulungiselelo' kwithebhu entsha kwaye usete i-'media.getusermedia.insecure.enabled' kunye ne-'media.devices.insecure.enabled'.
+Umkhangeli weKTV umdlali
+I-AUTO isebenzisa i-mpv xa ifakiwe (i-pitch-shift/i-audio-track utshintsho ngaphandle kokuqalisa umdlali), kungenjalo i-VLC. IWEBHU ivala GUI KTV umdlali kwaye ukusingatha kwiphepha lewebhu. Isebenza kwingoma elandelayo.
+Umkhangeli weTV audio
+Umgangatho unquma iingoma kwi-browser ye-TV kwaye udibanise iingoma zezwi / ezingenalizwi (zifuna imemori engaphezulu kunye ne-CPU). Ukukhanya kudlala ingoma enye ngexesha (kwiTV ezibuthathaka). Isebenza kwingoma elandelayo.
+Tshintshela kwisidlali sebrawuza yeTV
+Vula le dilesi kwibhrawuza yewebhu yeTV:
+Kwakhona uyiqalise kwisikhangeli kumatshini wekaraoke ngoku? (Ifestile yomdlali wasekhaya iya kuvalwa nokuba yeyiphi na indlela.)
+Ewe
+Hayi
+Rhoxisa
+Phinda umisele u-0
+NGOKUZENZAKALELAYO
+IWEBHU (Ibhrawuza yeTV)
+Umgangatho
+Ukukhanya
+Bonisa zonke iingoma

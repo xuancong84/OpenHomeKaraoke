@@ -1,7 +1,8 @@
 <header class="title">
 <h1>
   {% if letter %}
-    {{title}}: "{{ letter.upper() }}"
+    {{title}}: "{{ '#' if letter == 'numeric' else letter.upper() }}"
+    <a class="is-size-6" style="margin-left:0.6em" onclick="switch_pane('/f_browse')">[{{getString1(253)}}]</a>
   {% else %}
     {{title}}
   {% endif %}
@@ -40,10 +41,10 @@
 <p>
   {{ sort_order_text }} |
   {% if sort_order == "Alphabetical" %}
-  <a onclick="Cookies.set('sort', 'date');switch_pane('/f_browse')">{{getString1(95)}}</a>
+  <a onclick="Cookies.set('sort', 'date');switch_pane('/f_browse{% if letter %}?letter={{letter}}{% endif %}')">{{getString1(95)}}</a>
   {% endif %}
   {% if sort_order == "Date" %}
-  <a onclick="Cookies.set('sort', 'alpha');switch_pane('/f_browse')">{{getString1(96)}}</a>
+  <a onclick="Cookies.set('sort', 'alpha');switch_pane('/f_browse{% if letter %}?letter={{letter}}{% endif %}')">{{getString1(96)}}</a>
   {% endif %}
 </p>
 

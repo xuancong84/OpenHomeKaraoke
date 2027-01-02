@@ -235,7 +235,19 @@ You are using Chrome browser which supports treat-insecure-origin-as-secure flag
 Please copy 'chrome://flags/#unsafely-treat-insecure-origin-as-secure' into clipboard and paste it in new tab.
 You need to change the security setting in Firefox browser to allow microphone access in HTTP website, do you want to proceed?
 Please open 'about:config' in a new tab and set 'media.getusermedia.insecure.enabled' and 'media.devices.insecure.enabled'.
-Video player
-AUTO uses mpv when installed (live pitch/audio-track changes without restarting playback), otherwise VLC. Takes effect from the next song.
+Browser KTV player
+AUTO uses mpv when installed (pitch-shift/audio-track change without restarting player), otherwise VLC. WEB closes GUI KTV player and host it on a webpage. Takes effect from the next song.
 TV browser audio
-Quality decodes the tracks in the TV browser (vocal/non-vocal blending, but needs more memory and CPU). Light plays one track at a time (for weak TVs). Takes effect from the next song.
+Quality decodes the tracks in the TV browser and blends vocal/non-vocal tracks (needs more memory and CPU). Light plays one track at a time (for weak TVs). Takes effect from the next song.
+Switch to the TV browser player
+Open this address in the TV's web browser:
+Also launch it in a browser on the karaoke machine now? (The local player window will be closed either way.)
+Yes
+No
+Cancel
+Reset to 0
+AUTO
+WEB (TV browser)
+Quality
+Light
+Show all songs
